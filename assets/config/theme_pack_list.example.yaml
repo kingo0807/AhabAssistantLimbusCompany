@@ -58,6 +58,7 @@ theme_pack_list:
   sweep: -5 # 深夜清扫；原版/复刻共用权重，仅展示复刻封面
   Hatred: -5 # 绝望骑士
   Wander: -5 # 提灯、乘客、蜈蚣、黑檀
+  dawn: -5 # 黎明后贯穿而来之楔（瓦尔普吉斯之夜）；OCR 原文常带 DAWN/Walpurgis 拼写不一
   dusk: -5 # BunBun虫子
   thread: -5 # 讲解员
   compassion: -5 # 明日方舟联动（善意的巡礼）
@@ -210,3 +211,4 @@ theme_pack_list_hard_cn:
   刀与作: -5 # 黑檀、莲、阿尔比娜
   割舍: -5 # 空
   教材: -5 # 卢西奥、火蛾
+  贯穿而: -5 # 黎明后贯穿而来之楔；中文 OCR 兜底
