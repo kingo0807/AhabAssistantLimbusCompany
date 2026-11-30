@@ -142,14 +142,23 @@ class Mirror:
             # M7（R-002）：本层四项增量。层秒 = 这四项 + 加载/过场，卡包统计要能扣掉
             # 商店（每层约 20 s）和寻路这类与卡包无关的固定开销。
             base = self._floor_time_base or (0.0, 0.0, 0.0, 0.0)
-            log.info(
-                f"[镜牢] 第{floor}层 战斗={round(self.battle_total_time - base[0], 1)} "
-                f"事件={round(self.event_total_time - base[1], 1)} "
-                f"商店={round(self.shop_total_time - base[2], 1)} "
-                f"寻路={round(self.find_road_total_time - base[3], 1)}"
-            )
+            d_battle = round(self.battle_total_time - base[0], 1)
+            d_event = round(self.event_total_time - base[1], 1)
+            d_shop = round(self.shop_total_time - base[2], 1)
+            d_road = round(self.find_road_total_time - base[3], 1)
+            log.info(f"[镜牢] 第{floor}层 战斗={d_battle} 事件={d_event} 商店={d_shop} 寻路={d_road}")
+            # 同一组数字也写进 CSV：日志只有 5MB×10 卷会轮转，长期统计只能靠落盘记录
             self.floor_records.append(
-                (floor, self.pack_by_floor.get(floor, ""), round(elapsed, 1), self.current_floor_time_complete)
+                (
+                    floor,
+                    self.pack_by_floor.get(floor, ""),
+                    round(elapsed, 1),
+                    self.current_floor_time_complete,
+                    d_battle,
+                    d_event,
+                    d_shop,
+                    d_road,
+                )
             )
 
     def _fight(self) -> None:

@@ -34,6 +34,10 @@ HEADER = [
     "卡包",
     "层秒",
     "层计时完整",
+    "层战斗秒",
+    "层事件秒",
+    "层商店秒",
+    "层寻路秒",
 ]
 
 
@@ -53,7 +57,8 @@ def append_floor_records(
 ):
     """按层追加一局的记录。
 
-    floors: [(层, 卡包, 秒, 计时完整)]，为空时直接返回，不创建文件。
+    floors: [(层, 卡包, 秒, 计时完整, 层战斗, 层事件, 层商店, 层寻路)]，为空时直接返回，不创建文件。
+    末尾四项是 R-002 的逐层增量；老调用若只给 4 元组，后四项按 0 写。
     任何异常都只记日志，绝不向上抛，避免影响跑图。
     """
     floors = list(floors or [])
@@ -68,7 +73,9 @@ def append_floor_records(
             if new_file:
                 f.write("\ufeff")  # BOM，让 Excel 认出 UTF-8
                 writer.writerow(HEADER)
-            for floor, pack, sec, complete in floors:
+            for item in floors:
+                floor, pack, sec, complete = item[:4]
+                d_battle, d_event, d_shop, d_road = (list(item[4:8]) + [0.0] * 4)[:4]
                 writer.writerow(
                     [
                         ts,
@@ -85,6 +92,10 @@ def append_floor_records(
                         pack,
                         round(float(sec), 1),
                         "是" if complete else "否",
+                        round(float(d_battle), 1),
+                        round(float(d_event), 1),
+                        round(float(d_shop), 1),
+                        round(float(d_road), 1),
                     ]
                 )
         return RECORD_FILE
