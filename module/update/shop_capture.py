@@ -25,6 +25,8 @@ SWITCH_FILE = "no_capture.txt"
 
 SHOP_PREFIX = "shop_"
 TEAM_PREFIX = "team_"
+STALL_PREFIX = "stall_"
+KEEP_STALL = 2          # 卡住现场最多留 2 张
 
 
 def _enabled() -> bool:
@@ -71,6 +73,26 @@ def capture_team(team_no: int, remark: str = "") -> str | None:
         return _save(image, tag, TEAM_PREFIX, KEEP_TEAM)
     except Exception as e:
         log.debug(f"队伍截图失败（已忽略）: {type(e).__name__}: {e}")
+        return None
+
+
+def capture_stall(tag: str = "battle") -> str | None:
+    """卡住时调一次，把当前画面存下来（失败或关闭时返回 None）。
+
+    用途：战斗超时/疑似战败时留一份现场，事后不用再问用户要截图。
+    只保留最近 2 张，避免把上传包撑大。
+    """
+    if not _enabled():
+        return None
+    try:
+        from module.automation.screenshot import ScreenShot
+
+        image = ScreenShot.take_screenshot(gray=False)
+        if image is None:
+            return None
+        return _save(image, f"stall_{tag}", STALL_PREFIX, KEEP_STALL)
+    except Exception as e:
+        log.debug(f"卡住截图失败（已忽略）: {type(e).__name__}: {e}")
         return None
 
 

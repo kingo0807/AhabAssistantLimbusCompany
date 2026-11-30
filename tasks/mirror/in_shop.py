@@ -193,11 +193,12 @@ class Shop:
             self._shop_money = money
 
     def _log_shelf_names(self):
-        """观测用：按 3 列固定网格读货架名字，打一行日志核对 OCR 准确率。
+        """观测用：按 4 列 × 2 行固定网格读货架名字，打一行日志核对 OCR 准确率。
 
-        坐标取自 2026-11-23 的真实商店截图（1280x720）：
-        商品区 **3 列 2 行**（不是 4 列），列距/行距均 170 px，首列左边缘 x=545，
-        名字条在卡片底部 y≈322、高 30、宽 125 px。
+        坐标取自 2026-11-25 的真实商店截图（1280x720，`shop_L1_*.png`）：
+        第一列名字条左边缘 x=545、列距 153.5；第一行名字条顶部 y=328、行距 150；
+        名字条 134×26 px（8 字名「替换堂吉诃德的技能」也放得下）。
+        **之前按 3 列标定是错的**（第 4 列永远读不到、前 3 列还右移），2026-11-30 改回 4 列。
         只读 2 行：第三行的 y 已超出商品区、会读到底部队伍栏的血量数字
         （2026-11-24 实测 slot 6~8 读出来是 `4523845`/`45307` 这种）。
         **不参与任何购买决策**，失败只记 debug。
@@ -205,17 +206,18 @@ class Shop:
         if auto.screenshot is None:
             return
         w, h = auto.screenshot.size
-        x0, y0 = 0.426 * w, 0.292 * h      # 545/1280, 210/720
-        cell_w = 0.133 * w                 # 170/1280 列距
-        cell_h = 0.236 * h                 # 170/720 行距（不是 145，实测第二行在 y≈380）
-        name_w = 0.098 * w                 # 125/1280，名字条宽度（8 字名「替换李箱的技能」要 125 才够）
+        x0, y0 = 0.4258 * w, 0.4556 * h    # 545/1280, 328/720（名字条左上角）
+        cell_w = 0.1199 * w                # 153.5/1280 列距
+        cell_h = 0.2083 * h                # 150/720 行距
+        name_w = 0.1047 * w                # 134/1280（8 字名「替换堂吉诃德的技能」要 134 才不切）
+        name_h = 0.0361 * h                # 26/720
         for r in range(2):
-            for c in range(3):
-                slot = r * 3 + c
+            for c in range(4):
+                slot = r * 4 + c
                 bx0 = int(x0 + c * cell_w)
-                by0 = int(y0 + r * cell_h + 0.68 * cell_h)    # 名字条顶部（第一行 y≈326）
+                by0 = int(y0 + r * cell_h)
                 bx1 = int(bx0 + name_w)
-                by1 = int(by0 + 0.17 * cell_h)                # 名字条高 ≈29 px
+                by1 = int(by0 + name_h)
                 if bx0 < 0 or by0 < 0 or bx1 > w or by1 > h:
                     continue
                 texts = auto.get_text_from_screenshot((bx0, by0, bx1, by1)) or []

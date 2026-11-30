@@ -248,6 +248,15 @@ class Battle:
             if infinite_battle is False and check_times(start_time, timeout=900 + 300 * combat_count, logs=False):
                 from tasks.base.back_init_menu import back_init_menu
 
+                # 战斗卡到超时：大概率是战败画面（battle/dead_all 两个模板 2026-11 起已 0 命中）
+                # 或者界面卡死。留一张现场图 + 一条 WARNING，下次不用再问用户要截图。
+                from module.update.shop_capture import capture_stall
+
+                shot = capture_stall("battle")
+                log.warning(
+                    f"战斗超过 {int((time.time() - start_time) / 60)} 分钟未结束，回落初始化菜单"
+                    + (f"，现场图 {shot}" if shot else "")
+                )
                 back_init_menu()
                 return False
 
