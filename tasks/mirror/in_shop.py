@@ -14,6 +14,48 @@ from tasks.mirror import fusion_result, must_be_abandoned, must_purchase
 from utils.image_utils import ImageUtils
 
 
+# 货架网格：4 列 × 2 行。坐标是 2026-11-25 的 1280×720 真实商店截图量出来的比例值
+SHELF_GRID_X0, SHELF_GRID_Y0 = 0.4922, 0.4417      # 第一格价格币的中心
+SHELF_GRID_DX, SHELF_GRID_DY = 0.1199, 0.2083      # 列距 / 行距
+SHELF_COIN_HALF = (0.0086, 0.0153)                 # 采样半框（宽按图宽、高按图高）
+
+
+def count_shelf_slots(image):
+    """按固定 4×2 网格数「这一店摆了几格商品」。
+
+    每格看价格币位置有没有亮橙黄色像素（金币图形）：有就算占了一格。
+    2026-11-25 五张真实截图实测：占用格 68~140 个像素、空格子 0 个，阈值 20 就能分开。
+    返回 (格数, 有币的格子数)；拿不到图或不是 RGB 时返回 (0, 0)。
+    """
+    if image is None:
+        return 0, 0
+    try:
+        import numpy as np
+
+        if getattr(image, "mode", "RGB") != "RGB":
+            image = image.convert("RGB")
+        arr = np.asarray(image).astype(int)
+        h, w = arr.shape[:2]
+        half_x = max(3, int(SHELF_COIN_HALF[0] * w))
+        half_y = max(3, int(SHELF_COIN_HALF[1] * h))
+        threshold = max(20.0 * (w / 1280.0) ** 2, 8)
+        hits = 0
+        for row in range(2):
+            for col in range(4):
+                cx = int((SHELF_GRID_X0 + col * SHELF_GRID_DX) * w)
+                cy = int((SHELF_GRID_Y0 + row * SHELF_GRID_DY) * h)
+                patch = arr[max(0, cy - half_y):cy + half_y, max(0, cx - half_x):cx + half_x]
+                if patch.size == 0:
+                    continue
+                r, g, b = patch[:, :, 0], patch[:, :, 1], patch[:, :, 2]
+                mask = (r > 170) & (g > 90) & (g < 200) & (b < 90) & (r - b > 110)
+                if mask.sum() >= threshold:
+                    hits += 1
+        return hits, hits
+    except Exception:
+        return 0, 0
+
+
 class Shop:
     def __init__(self, team_setting: TeamSetting):
         self.system = all_systems[team_setting.team_system]  # 队伍体系
@@ -239,25 +281,16 @@ class Shop:
         # 商店的收入 / 通货膨胀曲线会断档
         log.info(f"[商店] 进场 余额={self._shop_money if self._shop_money >= 0 else '未知'}")
         # 本店展出的栏位数（3~7 浮动：星之恩惠的「商店里展出的 E.G.O 饰品数量 +1/+2」会加），
-        # 刷新概率模型要按真实栏位算。金币图标在商品卡片、余额、刷新按钮上都有，
-        # 所以只数落在商品区（画面中右侧）的那些，并把总命中数一起打出来，方便事后按截图校准。
+        # 刷新概率模型要按真实栏位算。旧做法是找 shop_coins_assets，但那份模板的 bbox 是「余额币」
+        # （1280 下约 38 px），卡片价旁的金币只有约 18 px，永远只命中 1 个 → 三轮实跑全是 0。
+        # 现在改成按 4×2 固定网格逐格看有没有金币，五张真实截图验过（占用格 ≥68 像素、空格子 0）。
         try:
-            _shot = auto.take_screenshot()
-            _coins = auto.find_element(
-                "mirror/shop/shop_coins_assets.png",
-                find_type="image_with_multiple_targets",
-                take_screenshot=False,
-            ) or []
-            if _shot is not None:
-                _w, _h = _shot.size
+            _rgb = auto.take_screenshot(gray=False)
+            _slots, _cells = count_shelf_slots(_rgb)
+            if _slots:
+                log.info(f"[商店] 栏位={_slots}（网格 8 格，命中 {_cells} 格）")
             else:
-                _w, _h = cfg.set_win_size, cfg.set_win_size * 9 / 16
-            _slots = sum(
-                1
-                for _p in _coins
-                if 0.40 * _w <= _p[0] <= 0.90 * _w and 0.25 * _h <= _p[1] <= 0.75 * _h
-            )
-            log.info(f"[商店] 栏位={_slots}（金币图标命中 {len(_coins)} 个）")
+                log.info("[商店] 栏位=未知")
         except Exception:
             log.info("[商店] 栏位=未知")
         keyword_refresh_count = 0
