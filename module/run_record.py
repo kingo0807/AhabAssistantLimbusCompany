@@ -41,6 +41,38 @@ HEADER = [
 ]
 
 
+def _migrate_schema() -> None:
+    """旧文件的表头落后于当前 HEADER 时，读回来按新表头重写一遍。
+
+    追加模式不会重写表头，所以列数变过之后会出现「14 列表头 + 18 个值」的行
+    （2026-11-30 V1.6.35 实际发生过：257 行 14 列、15 行 18 列）。
+    旧行缺的列补空串（表示没有这个数据），多的截掉。
+    """
+    if not RECORD_FILE.exists() or RECORD_FILE.stat().st_size == 0:
+        return
+    with RECORD_FILE.open("r", encoding="utf-8-sig", newline="") as f:
+        rows = list(csv.reader(f))
+    if not rows or rows[0] == HEADER:
+        return
+    body = []
+    for row in rows[1:]:
+        if not row:
+            continue
+        if len(row) < len(HEADER):
+            row = row + [""] * (len(HEADER) - len(row))
+        elif len(row) > len(HEADER):
+            row = row[: len(HEADER)]
+        body.append(row)
+    tmp = RECORD_FILE.with_name(RECORD_FILE.name + ".tmp")
+    with tmp.open("w", encoding="utf-8", newline="") as f:
+        f.write("\ufeff")
+        writer = csv.writer(f)
+        writer.writerow(HEADER)
+        writer.writerows(body)
+    tmp.replace(RECORD_FILE)
+    log.info(f"mirror_runs.csv 表头已迁移到 {len(HEADER)} 列，共 {len(body)} 行")
+
+
 def append_floor_records(
     *,
     ts: str,
@@ -67,6 +99,7 @@ def append_floor_records(
 
     try:
         RECORD_DIR.mkdir(parents=True, exist_ok=True)
+        _migrate_schema()  # 列数变过之后先把表头对齐，再决定要不要写表头
         new_file = not RECORD_FILE.exists() or RECORD_FILE.stat().st_size == 0
         with RECORD_FILE.open("a", encoding="utf-8", newline="") as f:
             writer = csv.writer(f)
