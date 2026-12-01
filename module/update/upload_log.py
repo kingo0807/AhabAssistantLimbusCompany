@@ -28,8 +28,6 @@ MAX_BYTES = 12 * 1024 * 1024
 # 文本压缩率高，10MB 原始日志进 zip 后通常只有 1MB 左右，不会挤掉截图。
 LOG_MAX_BYTES = 10 * 1024 * 1024
 BACKUP_LOG_MAX_BYTES = 5 * 1024 * 1024
-# 一局镜牢开始时日志里会出现这一行（module/decorator/decorator.py）
-RUN_START_MARKER = "开始执行 一次镜牢".encode("utf-8")
 # 截图张数：队伍先装（张数少，是核对人格的唯一依据），商店后装
 TEAM_CAPTURES = 2
 SHOP_CAPTURES = 5
@@ -107,19 +105,6 @@ def _read_records() -> bytes:
         return b""
 
 
-def _slice_backup_log(data: bytes) -> bytes:
-    """上一份日志只带最后一局：从最后一次「开始执行 一次镜牢」截到文件尾。
-
-    跑图跨轮转时，一局的起点就在 .1 里；这样截能保证起点一定被带上。
-    找不到标记（起点也在更早的文件里）时退回整份，由调用方按预算截尾。
-    """
-    start = data.rfind(RUN_START_MARKER)
-    if start < 0:
-        return data
-    line_start = data.rfind(b"\n", 0, start) + 1
-    return data[line_start:]
-
-
 def _capture_candidates() -> list[tuple[str, str]]:
     """[(路径, zip 内文件名)]：队伍截图在前、商店截图在后，各自最新的优先。"""
     try:
@@ -165,9 +150,15 @@ def collect_logs(max_bytes: int = MAX_BYTES, note: str = "") -> bytes:
                     backup_size = os.path.getsize(backup_path)
                     with open(backup_path, "rb") as f:
                         backup_raw = f.read()
-                    backup_blob = _slice_backup_log(backup_raw)
+                    # 整份带，不再按「最后一次开始执行」截：
+                    # 2026-11-30 那包上一份日志 5.2MB（含三局 21:33/22:00/22:11），
+                    # 但 rfind 命中的是第 4 局刚写进 .1 的那行（22:16:11），
+                    # 截出来只剩 31 行，三局全丢。预算够（log_budget 10MB，
+                    # .log 194KB + .1 5MB = 5.2MB），没必要为省空间切掉整局。
+                    backup_blob = backup_raw
                     limit = max(64 * 1024, min(rest, BACKUP_LOG_MAX_BYTES))
                     if len(backup_blob) > limit:
+                        # 超预算时只留尾部，并在 manifest 里能看出被截过
                         backup_blob = backup_blob[-limit:]
                     backup_name = log_name + ".1.tail"
             except OSError as e:
