@@ -9,7 +9,7 @@ on:
       version:
         description: "版本号（写进 assets/config/version.txt）"
         required: true
-        default: "V1.6.36-dev"
+        default: "V1.6.12-dev"
   push:
     branches:
       - dev-custom-update
