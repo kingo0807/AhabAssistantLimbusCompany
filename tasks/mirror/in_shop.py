@@ -97,6 +97,10 @@ class Shop:
         self.max_normal_refresh = team_setting.max_normal_refresh
         self.ignore_shop = team_setting.ignore_shop  # 忽略的商店楼层
 
+        # 礼物名索引（OCR 名字 → 礼物 + S/A/B 档位），第一次用到才加载；
+        # 数据缺了返回 None，商店照常跑，只是日志里没有档位。
+        self._gift_index = None
+
         self.aggressive_also_enhance = team_setting.aggressive_also_enhance  # 激进合成期间也升级饰品
 
         self.fuse_IV = False
@@ -222,7 +226,30 @@ class Shop:
                     continue
                 texts = auto.get_text_from_screenshot((bx0, by0, bx1, by1)) or []
                 name = "".join(t.strip() for t in texts).replace(" ", "")
-                log.info(f"[商店] 商品 slot={slot} 名字={name if name else '空'}")
+                label = self._shelf_label(name)
+                log.info(f"[商店] 商品 slot={slot} 名字={name if name else '空'} 档位={label or '-'}")
+
+    def _shelf_label(self, name: str) -> str | None:
+        """名字 → 礼物档位 S/A/B。拿不到（没数据 / 匹配不上 / 该礼物没评级）返回 None。"""
+        if not name or name == "空":
+            return None
+        if self._gift_index is None:
+            try:
+                from module.mirror.shop_gift_index import default_index
+
+                self._gift_index = default_index() or False
+            except Exception as e:
+                log.debug(f"加载礼物索引失败（已忽略）: {type(e).__name__}: {e}")
+                self._gift_index = False
+        if not self._gift_index:
+            return None
+        try:
+            hits = self._gift_index.match(name)
+            if not hits:
+                return None
+            return self._gift_index.label_of(hits[0][0])
+        except Exception:
+            return None
 
     def buy_gifts(self):
         # 观测：读一次货架名字（只为核对 OCR 准确率，不参与购买决策）

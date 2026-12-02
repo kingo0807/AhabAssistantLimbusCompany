@@ -1,0 +1,7626 @@
+{
+ "schema": 2,
+ "source": "kb/limbus-wiki/data/D/Data_Giftchoose.tabx.md",
+ "source_note": "表头第 6 列写的是「效果」，实际存的是体系标签；按位置解析",
+ "filters": "出现地点含「镜像」且有花费经费；限定地点含「合成」的标记 limited_synth",
+ "stats": {
+  "total": 447,
+  "buyable": 389,
+  "synth_only": 58,
+  "by_system": {
+   "(泛用)": 115,
+   "流血": 52,
+   "震颤": 44,
+   "破裂": 38,
+   "沉沦": 37,
+   "充能": 36,
+   "呼吸": 34,
+   "烧伤": 31,
+   "斩击": 25,
+   "打击": 21,
+   "突刺": 14
+  },
+  "skipped": 122
+ },
+ "gifts": [
+  {
+   "id": "9001",
+   "name": "地狱蝶之梦",
+   "system": "烧伤",
+   "system_raw": "烧伤",
+   "tier": 2,
+   "price": 198,
+   "sin": "暴怒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "通过技能效果使已带有烧伤／4=负面或特殊烧伤的敌方单位增加烧伤／4=负面或施加特殊烧伤时，随机使敌方单位增加共计3级烧伤／4=负面强度。 激活暴怒完全共鸣时，战斗开始时，随机使敌方单位增加共计5级烧伤／4=负面强度。",
+   "icons": [
+    "icons/9001.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9002",
+   "name": "倒错症",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 1,
+   "price": 157,
+   "sin": "暴怒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "通过攻击技能击杀不低于1名敌方单位时，下回合开始时获得1个击杀技能所对应的罪孽碎片。 若该技能为暴怒技能，则改为下回合获得击杀者所有技能对应的罪孽碎片各1个。",
+   "icons": [
+    "icons/9002.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9003",
+   "name": "尘归尘",
+   "system": "烧伤",
+   "system_raw": "烧伤",
+   "tier": 1,
+   "price": 148,
+   "sin": "暴怒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "战斗开始时，若全体敌方单位（或所有异想体部位）都带有烧伤／4=负面，则使全体敌方单位（或所有异想体部位）增加2级烧伤／4=负面强度。",
+   "icons": [
+    "icons/9003.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9004",
+   "name": "采血包",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 1,
+   "price": 142,
+   "sin": "暴怒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "友方单位通过技能对敌方单位造成伤害时，使该友方单位恢复已损失体力12.5%的体力(每回合每名人格最多1次）。  若该技能为暴怒技能，则改为恢复已失去体力25%的体力。",
+   "icons": [
+    "icons/9004.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9005",
+   "name": "拟伤虫",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 2,
+   "price": 202,
+   "sin": "暴怒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "使用增加流血／4=负面强度或施加特殊流血的技能对敌方单位造成伤害时，使目标增加4级流血／4=负面强度。",
+   "icons": [
+    "icons/9005.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9006",
+   "name": "咖啡与纸鹤",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 2,
+   "price": 186,
+   "sin": "色欲",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "回合开始时，随机获得1个上回合使用的攻击技能属性以外的1种E.G.O资源。  若上回合使用了色欲技能，则改为获得上回合使用的攻击技能属性以外的所有E.G.O资源各1个。",
+   "icons": [
+    "icons/9006.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9007",
+   "name": "朱红蛾群",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 2,
+   "price": 220,
+   "sin": "色欲",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "回合开始时，随机对1名敌方单位造成首次对敌方单位造成伤害的攻击技能伤害量50%的固定伤害。  若该技能为色欲技能，则改为随机对2名敌方单位造成固定伤害。",
+   "icons": [
+    "icons/9007.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9008",
+   "name": "染血铁钉",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 1,
+   "price": 147,
+   "sin": "色欲",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "使用单硬币技能造成伤害时，使目标增加1级流血／4=负面强度并对其施加2层防御等级降低／4=负面直到下回合结束。 若目标带有流血／4=负面或特殊流血，则增加的流血／4=负面强度改为3级。",
+   "icons": [
+    "icons/9008.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9009",
+   "name": "炽热的羽毛",
+   "system": "烧伤",
+   "system_raw": "烧伤",
+   "tier": 2,
+   "price": 203,
+   "sin": "色欲",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "使用增加烧伤／4=负面强度或施加特殊烧伤的技能或色欲技能对敌方单位造成伤害时，使目标增加3级烧伤／4=负面强度。 回合开始时，使烧伤／4=负面强度不低于20级的全体敌方单位的烧伤／4=负面强度变为2倍。",
+   "icons": [
+    "icons/9009.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9010",
+   "name": "鲜血装饰",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 1,
+   "price": 163,
+   "sin": "色欲",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "回合开始时，随机使1名友方单位获得2层伤害强化。 优先选取拥有色欲攻击技能的友方单位，且该情况下使其额外获得1层伤害强化。",
+   "icons": [
+    "icons/9010.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9011",
+   "name": "狐雨",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 3,
+   "price": 252,
+   "sin": "怠惰",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "激活怠惰完全共鸣或使用攻击容量不低于2的技能时：  战斗开始时，使全体友方单位技能威力+2。",
+   "icons": [
+    "icons/9011.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9012",
+   "name": "此刻的神色",
+   "system": "打击",
+   "system_raw": "打击",
+   "tier": 2,
+   "price": 189,
+   "sin": "怠惰",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "怠惰技能或打击技能攻击后，若敌方单位阵亡，则在除本回合以外的下2回合内使该友方单位的打击技能威力+2",
+   "icons": [
+    "icons/9012.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9013",
+   "name": "成捆的符咒",
+   "system": "破裂",
+   "system_raw": "破裂",
+   "tier": 1,
+   "price": 143,
+   "sin": "怠惰",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "使用单个技能造成不低于12点体力伤害时，使目标增加2级破裂／4=负面强度。 若该技能为斩击技能，则改为增加4级破裂／4=负面强度。",
+   "icons": [
+    "icons/9013.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9014",
+   "name": "锈蚀的纪念币",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 3,
+   "price": 270,
+   "sin": "怠惰",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "战斗开始时，若友方单位使用的首个单硬币攻击技能未能击杀敌方单位，则重复使用该技能。 使用怠惰技能或单硬币攻击技能击杀敌方单位时，使击杀者下回合技能威力+1。",
+   "icons": [
+    "icons/9014.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9015",
+   "name": "膏血",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 2,
+   "price": 200,
+   "sin": "怠惰",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "技能对陷入混乱的敌方单位造成的伤害+10%。 若技能为增加震颤／4=负面强度，施加震颤／4=负面层数，造成振幅转换／4=特殊，造成震颤引爆／4=负面或造成振幅纠缠／4=特殊的技能，或该技能为怠惰技能，则加成改为+20%",
+   "icons": [
+    "icons/9015.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9016",
+   "name": "绿光果实",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 1,
+   "price": 146,
+   "sin": "暴食",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "使用暴食技能对未陷入混乱的敌方单位造成伤害，或通过技能效果增加震颤／4=负面强度时，随机使全体敌方单位（或所有异想体部位）增加共计4级震颤／4=负面强度。",
+   "icons": [
+    "icons/9016.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9017",
+   "name": "石版字符",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 1,
+   "price": 165,
+   "sin": "暴食",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "敌方单位陷入混乱时，使现存体力最低的人格恢复该人格体力上限5%的体力。  若该人格拥有暴食攻击技能，则改为恢复体力上限10%的体力。",
+   "icons": [
+    "icons/9017.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9018",
+   "name": "玫瑰王冠",
+   "system": "破裂",
+   "system_raw": "破裂",
+   "tier": 1,
+   "price": 144,
+   "sin": "暴食",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "回合开始时，随机使1名敌方单位（或所有异想体部位）增加4级破裂／4=负面强度。 激活暴食完全共鸣时，在战斗开始时使全体敌方单位增加2级破裂／4=负面强度。",
+   "icons": [
+    "icons/9018.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9019",
+   "name": "黏性淤浆",
+   "system": "突刺",
+   "system_raw": "突刺",
+   "tier": 1,
+   "price": 156,
+   "sin": "暴食",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "使用暴食技能或突刺技能造成伤害时，对目标施加2层防御等级降低／4=负面。",
+   "icons": [
+    "icons/9019.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9020",
+   "name": "白棉花",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 2,
+   "price": 201,
+   "sin": "暴食",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "回合开始时，解除敌方单位的混乱，使其增加(8+混乱阶段×4)级流血／4=负面强度并在本回合与下回合对其施加 (8+混乱阶段×4)/2层攻击等级降低／4=负面。(每场战斗每名敌方单位最多1次，不对不能解除混乱的特定敌方单位生效)",
+   "icons": [
+    "icons/9020.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9021",
+   "name": "蓝色芝宝牌打火机",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 1,
+   "price": 163,
+   "sin": "忧郁",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "回合开始时，获得忧郁E.G.O资源和随机2种其他E.G.O资源各1个。",
+   "icons": [
+    "icons/9021.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9022",
+   "name": "幻痛",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 3,
+   "price": 266,
+   "sin": "忧郁",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "攻击容量为1的技能造成的伤害+15%。 激活忧郁完全共鸣时，战斗开始时，使全体友方单位获得2层攻击等级提升。",
+   "icons": [
+    "icons/9022.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9023",
+   "name": "雷击木",
+   "system": "破裂",
+   "system_raw": "破裂",
+   "tier": 3,
+   "price": 252,
+   "sin": "忧郁",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "通过技能效果增加破裂／4=负面强度时，使目标增加1级破裂／4=负面强度并施加1层破裂／4=负面。",
+   "icons": [
+    "icons/9023.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9024",
+   "name": "融化的眼球",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 3,
+   "price": 248,
+   "sin": "忧郁",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "敌方单位被震颤引爆／4=负面时，下回合对其施加5层攻击等级降低／4=负面与5层防御等级降低／4=负面。（每回合最多3次）",
+   "icons": [
+    "icons/9024.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9025",
+   "name": "灰色大衣",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 2,
+   "price": 192,
+   "sin": "忧郁",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "使用攻击容量不低于2的技能时，使其造成的伤害+20%。 使用忧郁技能或攻击容量不低于2的技能造成伤害时，恢复该友方单位伤害量20%的体力。",
+   "icons": [
+    "icons/9025.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9026",
+   "name": "刺青：大器晚成",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 2,
+   "price": 183,
+   "sin": "傲慢",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "使用傲慢技能或单硬币技能造成伤害时，下回合使该友方单位获得2层攻击等级提升与2层防御等级提升。（最多5层）",
+   "icons": [
+    "icons/9026.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9027",
+   "name": "谷底之星",
+   "system": "打击",
+   "system_raw": "打击",
+   "tier": 2,
+   "price": 185,
+   "sin": "傲慢",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "使用打击技能或傲慢技能命中敌方单位时，对目标造成2点固定理智伤害。  理智值不高于0点的友方单位造成的伤害+10%",
+   "icons": [
+    "icons/9027.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9028",
+   "name": "偏见",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 1,
+   "price": 152,
+   "sin": "傲慢",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "关卡的首个回合开始时，现存体力最低的友方单位恢复其体力上限15%的体力。 激活傲慢完全共鸣时，战斗开始时，使现存体力最低的友方单位恢复已失去体力12.5%的体力。",
+   "icons": [
+    "icons/9028.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9029",
+   "name": "又小又可能很坏的玩偶",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 2,
+   "price": 191,
+   "sin": "傲慢",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "对战斗开始时带有流血／4=负面或特殊流血的敌方单位造成的伤害+10% 受到来自战斗开始时带有流血／4=负面或特殊流血的敌方单位的伤害-20% 拥有傲慢攻击技能的友方单位改为对带有流血／4=负面或特殊流血的敌方单位造成的伤害+20% 拥有傲慢攻击技能的友方单位改为受到来自带有流血／4=负面或特殊流血的敌方单位的伤害-30%。",
+   "icons": [
+    "icons/9029.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9030",
+   "name": "头骨收藏",
+   "system": "突刺",
+   "system_raw": "突刺",
+   "tier": 2,
+   "price": 194,
+   "sin": "傲慢",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "傲慢技能或突刺技能攻击后，若敌方单位阵亡，则在除本回合以外的下2回合内使该友方单位的突刺技能威力+2",
+   "icons": [
+    "icons/9030.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9031",
+   "name": "辉光变动仪",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 1,
+   "price": 145,
+   "sin": "嫉妒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "关卡的首个回合开始时，使全体敌方单位（或所有异想体部位）增加4级震颤／4=负面强度，并对其施加4层震颤／4=负面。 使用嫉妒技能造成伤害时，使目标增加2级震颤／4=负面强度。",
+   "icons": [
+    "icons/9031.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9032",
+   "name": "梦中的电子羊",
+   "system": "斩击",
+   "system_raw": "斩击",
+   "tier": 2,
+   "price": 198,
+   "sin": "嫉妒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "嫉妒技能或斩击技能攻击后，若敌方单位阵亡，则在除本回合以外的下2回合内使该友方单位的斩击技能威力+2 激活嫉妒完全共鸣时，战斗开始时，使全体友方单位获得2层攻击等级提升与2层防御等级提升。",
+   "icons": [
+    "icons/9032.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9033",
+   "name": "标准负载电池",
+   "system": "破裂",
+   "system_raw": "破裂",
+   "tier": 3,
+   "price": 269,
+   "sin": "嫉妒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "使用技能命中敌方单位时，使其增加3级破裂／4=负面强度。  若该技能为嫉妒技能，则改为使其增加5级破裂／4=负面强度。",
+   "icons": [
+    "icons/9033.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9034",
+   "name": "单点打击逻辑电路",
+   "system": "烧伤",
+   "system_raw": "烧伤",
+   "tier": 2,
+   "price": 204,
+   "sin": "嫉妒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "增加烧伤／4=负面强度或施加特殊烧伤的技能或嫉妒技能命中敌方单位时，使目标增加(技能硬币总数/2)级烧伤／4=负面强度（向上取整） - [不可重复触发] 迁居申请 希斯克利夫 E.G.O被动“电路连接”触发时，该效果不会触发  命中时，若目标的烧伤／4=负面强度为99级，则对其施加1层居民登记微芯片／4=负面(每个敌方单位最多1次，每回合最多3次)",
+   "icons": [
+    "icons/9034.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9035",
+   "name": "巫毒娃娃",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 1,
+   "price": 149,
+   "sin": "嫉妒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "回合开始时，对全体敌方单位造成3点固定嫉妒伤害。 对现存体力不高于33%的敌方单位施加1层威力降低／4=负面。",
+   "icons": [
+    "icons/9035.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9036",
+   "name": "卡蜜拉",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 2,
+   "price": 217,
+   "sin": "暴怒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "非集中遭遇战开始时，对全体敌方单位造成其体力上限20%的固定伤害。",
+   "icons": [
+    "icons/9036.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9037",
+   "name": "瓶中婴孩",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 2,
+   "price": 212,
+   "sin": "色欲",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "关卡开始时，所有E.G.O资源+1。 战斗胜利时，获得持有量最少的2种E.G.O资源各2个",
+   "icons": [
+    "icons/9037.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9038",
+   "name": "异想狩猎",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 3,
+   "price": 264,
+   "sin": "忧郁",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "集中遭遇战开始时，使全体友方单位获得2层伤害强化。",
+   "icons": [
+    "icons/9038.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9039",
+   "name": "归途",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 2,
+   "price": 193,
+   "sin": "暴食",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "关卡开始时，使全体友方单位恢复其体力上限12%的体力。",
+   "icons": [
+    "icons/9039.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9040",
+   "name": "明日的运势",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 1,
+   "price": 140,
+   "sin": "傲慢",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "遭遇战奖励卡中的第一张变为其可能出现的最高等级。",
+   "icons": [
+    "icons/9040.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9041",
+   "name": "赤色指令",
+   "system": "沉沦",
+   "system_raw": "沉沦",
+   "tier": 2,
+   "price": 188,
+   "sin": "暴怒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "友方单位通过技能效果使敌方单位增加沉沦／4=负面强度，对敌方单位施加沉沦／4=负面层数或对敌方单位施加特殊沉沦时，下回合使该人格增加1级攻击等级（最多增加3级）。  若该友方单位拥有忧郁或暴怒攻击技能，则改为每次增加沉沦／4=负面强度或施加沉沦／4=负面层数时，下回合使该人格增加2级攻击等级（最多增加4级）。",
+   "icons": [
+    "icons/9041.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9042",
+   "name": "烟霾与铁丝网",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 3,
+   "price": 261,
+   "sin": "暴怒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "友方单位通过技能效果使敌方单位增加的流血／4=负面强度变为2倍。  回合结束时带有流血／4=负面或特殊流血的敌方单位在下回合速度值-2。",
+   "icons": [
+    "icons/9042.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9043",
+   "name": "员工证",
+   "system": "充能",
+   "system_raw": "充能",
+   "tier": 2,
+   "price": 195,
+   "sin": "暴怒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "激活暴怒完全共鸣或使用获得充能层数或特殊充能的技能时，下回合开始时使全体友方单位获得3层充能。(每回合最多1次)",
+   "icons": [
+    "icons/9043.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9044",
+   "name": "震荡手环",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 2,
+   "price": 208,
+   "sin": "暴怒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "使用技能命中敌方单位时，下回合使其增加1级震颤／4=负面强度。  若该技能为暴怒技能，则改为使其增加2级震颤／4=负面强度。",
+   "icons": [
+    "icons/9044.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9045",
+   "name": "炎鳞",
+   "system": "烧伤",
+   "system_raw": "烧伤",
+   "tier": 4,
+   "price": 379,
+   "sin": "暴怒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "回合结束时，使带有烧伤／4=负面的敌方单位消耗一半烧伤／4=负面层数并对其额外造成（其烧伤／4=负面强度×消耗的烧伤／4=负面层数）点暴怒伤害。（最多消耗5层烧伤／4=负面） 下回合使其防御等级减少（炎鳞消耗的烧伤／4=负面层数）级（最多减少3级）",
+   "icons": [
+    "icons/9045.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9046",
+   "name": "烟斗",
+   "system": "呼吸",
+   "system_raw": "呼吸法",
+   "tier": 2,
+   "price": 197,
+   "sin": "色欲",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "回合开始时，使带有呼吸法的友方单位获得1层威力提升。 带有不低于5层呼吸法的友方单位改为获得2层威力提升。",
+   "icons": [
+    "icons/9046.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9047",
+   "name": "荆棘套索",
+   "system": "破裂",
+   "system_raw": "破裂",
+   "tier": 2,
+   "price": 187,
+   "sin": "色欲",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "回合结束时，使全体敌方单位增加与其速度值相等的破裂／4=负面强度。 激活色欲完全共鸣时，在战斗开始时随机使1名敌方单位增加3级破裂／4=负面强度并对其施加3层破裂／4=负面。",
+   "icons": [
+    "icons/9047.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9048",
+   "name": "锈蚀的美工刀",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 3,
+   "price": 244,
+   "sin": "色欲",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "通过技能效果使未陷入混乱的敌方单位增加流血／4=负面强度或施加特殊流血时，使目标增加1级流血／4=负面强度并对其施加1层流血／4=负面。  若该技能为色欲技能，则改为使目标增加3级流血／4=负面强度并对其施加1层流血／4=负面。",
+   "icons": [
+    "icons/9048.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9049",
+   "name": "荆棘之路",
+   "system": "沉沦",
+   "system_raw": "沉沦",
+   "tier": 1,
+   "price": 160,
+   "sin": "色欲",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "使用增加沉沦／4=负面强度或特殊沉沦的技能对敌方单位造成体力伤害时，回合结束时额外使其增加3级沉沦／4=负面强度并对其施加2层沉沦／4=负面。(每个回合，每名敌方单位最多1次) 若激活忧郁或色欲完全共鸣，则在战斗开始时，使全体敌方单位（若是异想体，则随机对一个部位）增加2级沉沦／4=负面强度并对其施加3层沉沦／4=负面。",
+   "icons": [
+    "icons/9049.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9050",
+   "name": "红染棉花",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 4,
+   "price": 382,
+   "sin": "色欲",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "关卡的首个回合开始时，使全体敌方单位(若是异想体，则改为所有部位)增加1级流血／4=负面强度并对其施加15层流血／4=负面。  回合开始时，带有流血／4=负面的敌方单位在本回合减少(其流血／4=负面强度/3)级攻击等级与防御等级。（流血／4=负面强度积累至30级时效果最高）",
+   "icons": [
+    "icons/9050.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9051",
+   "name": "石冢",
+   "system": "呼吸",
+   "system_raw": "呼吸法",
+   "tier": 2,
+   "price": 196,
+   "sin": "怠惰",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "友方单位通过技能效果获得的呼吸法强度变为1.5倍。  若友方单位使用了怠惰技能击杀了敌方单位，则下回合开始时使其增加2级呼吸法强度并获得2层呼吸法。(每回合最多1次)",
+   "icons": [
+    "icons/9051.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9052",
+   "name": "便携式电源插座",
+   "system": "充能",
+   "system_raw": "充能",
+   "tier": 2,
+   "price": 190,
+   "sin": "怠惰",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "回合开始时，随机使2名友方单位获得2层充能（优先选取拥有获得充能层数或特殊充能的技能的友方单位）。 激活怠惰完全共鸣时，战斗开始时随机使1名友方单位获得3层充能。",
+   "icons": [
+    "icons/9052.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9053",
+   "name": "土归土",
+   "system": "烧伤",
+   "system_raw": "烧伤",
+   "tier": 3,
+   "price": 231,
+   "sin": "怠惰",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "波次的首个回合开始时，使全体敌方单位（若是异想体，则随机对一个部位）增加5级烧伤／4=负面强度并对其施加3层烧伤／4=负面。 激活怠惰完全共鸣时，战斗开始时使全体敌方单位（若是异想体，则随机对一个部位）增加3级烧伤／4=负面强度并对其施加2层烧伤／4=负面。",
+   "icons": [
+    "icons/9053.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9054",
+   "name": "融化的时钟发条",
+   "system": "沉沦",
+   "system_raw": "沉沦",
+   "tier": 2,
+   "price": 206,
+   "sin": "怠惰",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "回合开始时，带有沉沦／4=负面的敌方单位攻击等级和防御等级在本回合内减少3级。",
+   "icons": [
+    "icons/9054.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9055",
+   "name": "暴雨",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 4,
+   "price": 381,
+   "sin": "怠惰",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "回合开始时，使全体敌方单位（或所有异想体部位）增加(当前回合数×2)级震颤／4=负面强度并对其施加2层震颤／4=负面。 回合结束时，使全体敌方单位（或所有异想体部位）震颤引爆／4=负面。",
+   "icons": [
+    "icons/9055.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9056",
+   "name": "四叶草",
+   "system": "呼吸",
+   "system_raw": "呼吸法",
+   "tier": 3,
+   "price": 260,
+   "sin": "暴食",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "当战斗开始时带有呼吸法的友方单位使用技能对敌方单位造成暴击时，下回合开始时使该友方单位增加5级呼吸法强度并获得2层呼吸法。(每回合最多1次) 若技能为暴食技能，则改为下回合开始时增加7级呼吸法强度并获得3层呼吸法。",
+   "icons": [
+    "icons/9056.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9057",
+   "name": "夜视镜",
+   "system": "充能",
+   "system_raw": "充能",
+   "tier": 2,
+   "price": 184,
+   "sin": "暴食",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "回合开始时，若有人格的充能层数不低于15层，则发动效果。（包括特殊充能）  战斗开始时，该人格消耗3层充能并在本回合内增加5级攻击等级。",
+   "icons": [
+    "icons/9057.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9058",
+   "name": "星象盘碎片",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 3,
+   "price": 265,
+   "sin": "暴食",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "回合开始时，上回合每使用一个暴食以外属性的E.G.O技能，随机获得1个E.G.O资源。  若上回合使用了暴食属性E.G.O技能，则改为上一回合每使用一个暴食属性的E.G.O技能，随机获得3个E.G.O资源。",
+   "icons": [
+    "icons/9058.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9059",
+   "name": "仲冬夜之噩梦",
+   "system": "沉沦",
+   "system_raw": "沉沦",
+   "tier": 3,
+   "price": 259,
+   "sin": "暴食",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "使用技能对敌方单位造成体力伤害时，使目标增加3级沉沦／4=负面强度。 若该技能为暴食技能，则改为使目标增加5级沉沦／4=负面强度。",
+   "icons": [
+    "icons/9059.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9060",
+   "name": "快感",
+   "system": "破裂",
+   "system_raw": "破裂",
+   "tier": 4,
+   "price": 384,
+   "sin": "暴食",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "回合开始时，使全体敌方单位（若是异想体，则改为所有部位）增加3级破裂／4=负面强度并对其施加3层破裂／4=负面。 回合结束时，对全体敌方单位（若是异想体，则改为所有部位）造成(其破裂／4=负面强度×破裂／4=负面层数)点暴食伤害。（最多计入5层破裂／4=负面）",
+   "icons": [
+    "icons/9060.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9061",
+   "name": "遗骸碎片",
+   "system": "沉沦",
+   "system_raw": "沉沦",
+   "tier": 2,
+   "price": 205,
+   "sin": "忧郁",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "对战斗开始时带有沉沦／4=负面的敌方单位造成的伤害+12.5%，受到来自以上单位的伤害-12.5%。 对于拥有忧郁攻击技能的友方单位，则改为对带有沉沦／4=负面的敌方单位造成的伤害+20%，受到来自以上单位的伤害-20%。",
+   "icons": [
+    "icons/9061.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9062",
+   "name": "简历",
+   "system": "充能",
+   "system_raw": "充能",
+   "tier": 1,
+   "price": 155,
+   "sin": "忧郁",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "回合结束时，充能与特殊充能层数不低于7层的友方单位在下回合获得1层迅捷。 若该友方单位拥有忧郁攻击技能，则改为获得2层迅捷与1层威力提升。",
+   "icons": [
+    "icons/9062.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9063",
+   "name": "追忆吊坠",
+   "system": "呼吸",
+   "system_raw": "呼吸法",
+   "tier": 1,
+   "price": 145,
+   "sin": "忧郁",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "战斗开始时，随机使1名友方单位增加3级呼吸法强度。（优先选取拥有获得呼吸法层数的攻击技能的友方单位） 优先选取拥有忧郁攻击技能的友方单位，且该情况下改为使其增加3级呼吸法强度并获得2层呼吸法。",
+   "icons": [
+    "icons/9063.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9064",
+   "name": "损坏的左轮手枪",
+   "system": "破裂",
+   "system_raw": "破裂",
+   "tier": 1,
+   "price": 209,
+   "sin": "忧郁",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "回合开始时，带有破裂／4=负面的敌方单位（若是异想体，则改为部位）攻击等级与防御等级在本回合内减少2级。",
+   "icons": [
+    "icons/9064.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9065",
+   "name": "美感",
+   "system": "沉沦",
+   "system_raw": "沉沦",
+   "tier": 4,
+   "price": 373,
+   "sin": "傲慢",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "对由于理智值降低而获得负面效果（士气低落，恐慌）的敌方单位造成的伤害+35%。  增加沉沦／4=负面强度或施加沉沦／4=负面层数的技能造成的伤害额外+10%  (包括特殊沉沦)对没有理智值的敌方单位触发沉沦／4=负面效果时，不对其造成忧郁伤害，而是以所有罪孽属性中最有效的属性伤害进行替代。",
+   "icons": [
+    "icons/9065.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9066",
+   "name": "雾化吸入器",
+   "system": "呼吸",
+   "system_raw": "呼吸法",
+   "tier": 2,
+   "price": 218,
+   "sin": "傲慢",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "关卡的首个回合开始时，使全体友方单位增加4级呼吸法强度并获得4层呼吸法。 激活傲慢完全共鸣时，战斗开始时，使全体友方单位增加2级呼吸法强度并获得2层呼吸法。 - [不可重复触发] [[胸痛-良秀／胸痛 良秀]]E.G.O被动“息”触发时，该效果不会触发",
+   "icons": [
+    "icons/9066.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9067",
+   "name": "特别合约",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 3,
+   "price": 250,
+   "sin": "傲慢",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "战斗中通过技能伤害使敌方单位陷入混乱时，额外造成相当于目标体力上限33%（若是异想体，则为相应的部位）的伤害，并在下回合对其施加2层易损／4=负面。(每场战斗最多1次)",
+   "icons": [
+    "icons/9067.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9068",
+   "name": "盛情款待",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 3,
+   "price": 267,
+   "sin": "傲慢",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "关卡开始时，获得5个傲慢属性罪孽碎片。 敌方单位阵亡时，获得2个傲慢属性罪孽碎片，并随机获得2种其余属性的罪孽碎片各1个。",
+   "icons": [
+    "icons/9068.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9069",
+   "name": "护腕",
+   "system": "充能",
+   "system_raw": "充能",
+   "tier": 1,
+   "price": 161,
+   "sin": "傲慢",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "回合开始时，充能与特殊充能层数之和不低于5层的友方单位获得1层伤害强化。 若该友方单位拥有傲慢攻击技能，则改为获得2层伤害强化。",
+   "icons": [
+    "icons/9069.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9070",
+   "name": "明镜止水",
+   "system": "呼吸",
+   "system_raw": "呼吸法",
+   "tier": 4,
+   "price": 390,
+   "sin": "嫉妒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "友方单位的暴击倍率从1.2倍增加至1.7倍 若因暴击消耗了呼吸法层数，则下回合使该单位获得10层攻击等级提升。（每回合每名友方单位最多生效1次）",
+   "icons": [
+    "icons/9070.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9071",
+   "name": "烧焦的圆盘",
+   "system": "烧伤",
+   "system_raw": "烧伤",
+   "tier": 3,
+   "price": 248,
+   "sin": "嫉妒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "带有烧伤／4=负面的敌方单位阵亡时（若是异想体，则在本体阵亡时），将剩余烧伤／4=负面强度的一半在下回合开始时施加给烧伤／4=负面强度最低的1名敌方单位。 回合开始时，本回合对带有烧伤／4=负面的敌方单位施加4层攻击等级降低／4=负面。",
+   "icons": [
+    "icons/9071.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9072",
+   "name": "避雷针",
+   "system": "充能",
+   "system_raw": "充能",
+   "tier": 3,
+   "price": 247,
+   "sin": "嫉妒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "关卡开始时，使全体友方单位获得3层充能。 若参与战斗的拥有嫉妒攻击技能的友方单位不低于2名，则改为获得5层充能。",
+   "icons": [
+    "icons/9072.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9073",
+   "name": "内啡肽试剂组",
+   "system": "呼吸",
+   "system_raw": "呼吸法",
+   "tier": 3,
+   "price": 251,
+   "sin": "嫉妒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "通过技能增加呼吸法强度时，额外增加1级呼吸法强度并获得1层呼吸法。 若该技能的属性为嫉妒，则改为额外增加2级呼吸法强度并获得2层呼吸法。",
+   "icons": [
+    "icons/9073.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9074",
+   "name": "无头肖像",
+   "system": "沉沦",
+   "system_raw": "沉沦",
+   "tier": 1,
+   "price": 151,
+   "sin": "嫉妒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "战斗开始时，使全体理智值低于0点的敌方单位（若是异想体，则随机对一个部位）增加2级沉沦／4=负面强度。 每当使用嫉妒属性技能时，都会于下回合随机使敌方单位（若是异想体，则随机对一个部位）增加共计1级沉沦／4=负面强度。",
+   "icons": [
+    "icons/9074.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9075",
+   "name": "充能式手套",
+   "system": "充能",
+   "system_raw": "充能",
+   "tier": 4,
+   "price": 394,
+   "sin": "嫉妒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "最大充能层数+10 关卡开始时，使全体友方单位获得5层充能。 回合开始时，使全体友方单位获得2层充能。 [第1顺位友方单位专属] 关卡开始时，获得1层超亚光蓄能",
+   "icons": [
+    "icons/9075.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9076",
+   "name": "便携式急救包",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 3,
+   "price": 230,
+   "sin": "暴怒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "回合开始时，使现存体力不高于50%的1名友方单位恢复其体力上限25%的体力(单位阵亡时不触发，每场战斗最多1次)",
+   "icons": [
+    "icons/9076.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9077",
+   "name": "止痛药",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 2,
+   "price": 183,
+   "sin": "忧郁",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "回合开始时，若有陷入混乱的友方单位，则使其恢复体力上限12.5%的体力并在本回合获得3层守护。",
+   "icons": [
+    "icons/9077.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9078",
+   "name": "贪婪之锤",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 2,
+   "price": 213,
+   "sin": "色欲",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "战斗胜利后，获得(阵亡敌方单位数量×3)点经费。",
+   "icons": [
+    "icons/9078.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9079",
+   "name": "金瓮",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 2,
+   "price": 180,
+   "sin": "怠惰",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "战斗胜利后获得的经费增加20%（不受开局增益与其他E.G.O饰品的影响）",
+   "icons": [
+    "icons/9079.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9080",
+   "name": "生存的里程标",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 2,
+   "price": 182,
+   "sin": "暴食",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "通过阶层头目时，额外获得(80+该战斗参战人格数×5)点经费(不受通过战斗时获得经费增加的效果影响)。",
+   "icons": [
+    "icons/9080.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9081",
+   "name": "信念",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 4,
+   "price": 424,
+   "sin": "傲慢",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "使用硬币类型为加算的技能后，在下回合开始时使该单位的理智值变为最大值（侵蚀状态除外）。",
+   "icons": [
+    "icons/9081.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9082",
+   "name": "缘分残片",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 4,
+   "price": 422,
+   "sin": "嫉妒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "获得该饰品时，编队中的所有人格提升5级。",
+   "icons": [
+    "icons/9082.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9083",
+   "name": "月之记忆",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 5,
+   "price": 600,
+   "sin": "嫉妒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "全体敌方单位（异想体则为所有部位）的物理抗性及罪孽抗性全部变为“致命”。",
+   "icons": [
+    "icons/9083.png"
+   ],
+   "prototype_strength": 10.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9084",
+   "name": "古代雕像",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 4,
+   "price": 397,
+   "sin": "暴食",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "回合开始时，使速度值最高的1名友方单位在下回合获得5层迅捷 下回合开始时，使未受古代雕像影响的速度值最高的1名友方单位获得该效果(若没有可选择的单位，则解除该效果) 若自身的速度值不低于10，则使自身增加(与目标的速度值之差/2)级攻击等级(最多5级，向下取整)",
+   "icons": [
+    "icons/9084.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9085",
+   "name": "保密协议",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 4,
+   "price": 395,
+   "sin": "忧郁",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "回合开始时，随机使1名友方单位造成的伤害+10%并使其获得其体力上限49%的护盾(直到保密协议的效果被移除) 每当该友方单位使用技能对敌方单位造成体力伤害，使其造成的伤害额外+10%(最多+40%) 当该友方单位受到体力伤害时，移除该效果。下回合开始时，随机使另一名友方单位获得该效果。(保留额外增加的伤害；若没有可选择的单位，则移除该效果)",
+   "icons": [
+    "icons/9085.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9086",
+   "name": "残响",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 2,
+   "price": 216,
+   "sin": "忧郁",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "回合结束时，对震颤／4=负面强度不低于10级的全体敌方单位（或异想体的对应部位）在下回合施加2层束缚／4=负面。若该单位的震颤／4=负面强度不低于20级，则改为施加2层束缚／4=负面与1层麻痹／4=负面。",
+   "icons": [
+    "icons/9086.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9087",
+   "name": "炽热的智慧",
+   "system": "烧伤",
+   "system_raw": "烧伤",
+   "tier": 1,
+   "price": 141,
+   "sin": "怠惰",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "通过烧伤／4=负面效果击杀敌方单位后，下回合开始时使拥有增加烧伤／4=负面强度的技能的2名友方单位获得1层伤害强化。",
+   "icons": [
+    "icons/9087.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9088",
+   "name": "镇魂",
+   "system": "烧伤",
+   "system_raw": "烧伤",
+   "tier": 4,
+   "price": 421,
+   "sin": "傲慢",
+   "limited": "合成",
+   "limited_synth": true,
+   "effect": "回合开始时，若拥有增加烧伤／4=负面强度，施加烧伤／4=负面层数或施加特殊烧伤的攻击技能的人格不低于5名，则在本场战斗期间触发该效果。(不包括E.G.O技能，不包括待命人员) 回合开始时，对全体敌方单位(或异想体的所有部位)施加6层烧伤／4=负面并随机使全体敌方单位增加共计15级烧伤／4=负面强度。(每个波次最多1次) ",
+   "icons": [
+    "icons/9088.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9089",
+   "name": "锈蚀的笼头",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 1,
+   "price": 164,
+   "sin": "嫉妒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "使用单个技能造成不低于12点体力伤害时，使目标增加2级流血／4=负面强度。 若该技能为斩击技能，则改为增加4级流血／4=负面强度。",
+   "icons": [
+    "icons/9089.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9090",
+   "name": "血雾",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 4,
+   "price": 421,
+   "sin": "怠惰",
+   "limited": "合成",
+   "limited_synth": true,
+   "effect": "回合开始时，若拥有增加流血／4=负面强度，施加流血／4=负面层数或施加特殊流血的攻击技能的人格不低于5名，则在本场战斗期间触发该效果。(不包括E.G.O技能，不包括待命人员) 全体友方单位通过技能效果使敌方单位增加的流血／4=负面强度与对敌方单位施加的流血／4=负面层数变为2倍。",
+   "icons": [
+    "icons/9090.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9091",
+   "name": "真理之钟",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 3,
+   "price": 268,
+   "sin": "嫉妒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "使敌方单位震颤引爆／4=负面时，本回合对目标施加1层易损／4=负面（每个震颤引爆／4=负面的攻击技能最多1次）",
+   "icons": [
+    "icons/9091.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9092",
+   "name": "震颤耦合",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 4,
+   "price": 419,
+   "sin": "色欲",
+   "limited": "合成",
+   "limited_synth": true,
+   "effect": "回合开始时，若拥有增加震颤／4=负面强度或施加震颤／4=负面层数的攻击技能的人格不低于5名，则在本场战斗期间触发该效果。(不包括E.G.O技能，不包括待命人员) 回合开始时，使全体敌方单位(若是异想体，则改为所有部位)增加5级震颤／4=负面强度并对其施加5层震颤／4=负面。(每个波次最多1次) ",
+   "icons": [
+    "icons/9092.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9093",
+   "name": "荧光灯",
+   "system": "破裂",
+   "system_raw": "破裂",
+   "tier": 2,
+   "price": 219,
+   "sin": "傲慢",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "回合结束时，若有敌方单位或异想体部位带有破裂／4=负面，则下回合随机使1名友方单位获得1层伤害强化或1层迅捷。重复（带有破裂／4=负面的敌方单位或异想体部位数量+1）次。",
+   "icons": [
+    "icons/9093.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9094",
+   "name": "恍惚镜",
+   "system": "破裂",
+   "system_raw": "破裂",
+   "tier": 4,
+   "price": 416,
+   "sin": "暴怒",
+   "limited": "合成",
+   "limited_synth": true,
+   "effect": "回合开始时，若拥有增加破裂／4=负面强度或施加破裂／4=负面层数的攻击技能的人格不低于5名，则在本场战斗期间触发该效果。(不包括E.G.O技能，不包括待命人员) 技能命中敌方单位时，使其增加5级破裂／4=负面强度 - 令增加破裂／4=负面强度或施加破裂／4=负面层数的攻击技能额外增加3级破裂／4=负面强度并施加1层破裂／4=负面(每个技能最多1次) ",
+   "icons": [
+    "icons/9094.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9095",
+   "name": "破碎罗盘",
+   "system": "沉沦",
+   "system_raw": "沉沦",
+   "tier": 3,
+   "price": 263,
+   "sin": "傲慢",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "波次的首个回合开始时，随机对全体敌方单位（或所有异想体部位）施加共计（5+敌方单位数量×3）层沉沦／4=负面。（若是异想体，仅其本体算作1名敌方单位）",
+   "icons": [
+    "icons/9095.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9096",
+   "name": "黑色乐谱",
+   "system": "沉沦",
+   "system_raw": "沉沦",
+   "tier": 4,
+   "price": 427,
+   "sin": "暴食",
+   "limited": "合成",
+   "limited_synth": true,
+   "effect": "回合开始时，若拥有增加沉沦／4=负面强度，施加沉沦／4=负面层数或施加特殊沉沦的攻击技能的人格不低于5名，则在本场战斗期间触发该效果。(不包括E.G.O技能，不包括待命人员) 使用技能命中敌方单位时，使其增加5级沉沦／4=负面强度。 回合开始时，对全体敌方单位或所有部位重新施加(其上回合因受到攻击而消耗的沉沦／4=负面层数/2)层沉沦／4=负面。 ",
+   "icons": [
+    "icons/9096.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9097",
+   "name": "马蹄铁饰物",
+   "system": "呼吸",
+   "system_raw": "呼吸法",
+   "tier": 1,
+   "price": 154,
+   "sin": "暴怒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "回合开始时，随机使未带有呼吸法强度的1名友方单位增加2级呼吸法强度。 若全体友方单位都带有呼吸法强度，则改为使全体友方单位获得1层呼吸法。",
+   "icons": [
+    "icons/9097.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9098",
+   "name": "福袋",
+   "system": "呼吸",
+   "system_raw": "呼吸法",
+   "tier": 4,
+   "price": 410,
+   "sin": "忧郁",
+   "limited": "合成",
+   "limited_synth": true,
+   "effect": "回合开始时，若拥有增加呼吸法强度或获得呼吸法层数的攻击技能的人格不低于5名，则在本场战斗期间触发该效果。(不包括E.G.O技能，不包括待命人员) 随机1名战斗开始时带有呼吸法的友方单位通过技能对敌方单位造成暴击时，下回合开始时使全体友方单位增加7级呼吸法强度并获得7层呼吸法。(每回合最多1次) ",
+   "icons": [
+    "icons/9098.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9099",
+   "name": "物理屏蔽力场",
+   "system": "充能",
+   "system_raw": "充能",
+   "tier": 3,
+   "price": 262,
+   "sin": "怠惰",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "波次的首个回合开始时，使全体友方单位获得3层充能力场。",
+   "icons": [
+    "icons/9099.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9100",
+   "name": "第一类永动机",
+   "system": "充能",
+   "system_raw": "充能",
+   "tier": 4,
+   "price": 406,
+   "sin": "色欲",
+   "limited": "合成",
+   "limited_synth": true,
+   "effect": "回合开始时，若拥有获得充能层数或特殊充能的攻击技能的人格不低于5名，则在本场战斗期间触发该效果。(不包括E.G.O技能，不包括待命人员) 回合开始时，使全体友方单位获得7层充能力场。(每个波次最多1次) 回合开始时，使全体人格获得(其充能层数/5 +1)层伤害强化。(最多9层，向上取整；包括特殊充能) ",
+   "icons": [
+    "icons/9100.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9101",
+   "name": "熔化的石蜡",
+   "system": "烧伤",
+   "system_raw": "烧伤",
+   "tier": 1,
+   "price": 150,
+   "sin": "色欲",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "增加烧伤／4=负面强度，施加烧伤／4=负面层数或施加特殊烧伤的技能拼点胜利时，使目标增加（剩余硬币数/2）级烧伤／4=负面强度",
+   "icons": [
+    "icons/9101.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9102",
+   "name": "偏振光",
+   "system": "烧伤",
+   "system_raw": "烧伤",
+   "tier": 1,
+   "price": 158,
+   "sin": "忧郁",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "若友方单位的理智值高于目标至少30点，则使该友方单位增加烧伤／4=负面强度，施加烧伤／4=负面层数或施加特殊烧伤的技能造成的伤害+7.5%(没有理智值的敌方单位以理智值为0点计算)",
+   "icons": [
+    "icons/9102.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9103",
+   "name": "郁火",
+   "system": "烧伤",
+   "system_raw": "烧伤",
+   "tier": 2,
+   "price": 199,
+   "sin": "暴食",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "通过技能效果对带有烧伤／4=负面或特殊烧伤的敌方单位施加烧伤／4=负面或特殊烧伤时，下回合使自身获得1层迅捷。（每个技能最多1次，每回合最多2次）  若该友方单位带有迅捷，则改为获得1层迅捷与2层攻击等级提升。",
+   "icons": [
+    "icons/9103.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9104",
+   "name": "火光花",
+   "system": "烧伤",
+   "system_raw": "烧伤",
+   "tier": 3,
+   "price": 246,
+   "sin": "傲慢",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "若暴怒共鸣数不低于3，则使增加烧伤／4=负面强度，施加烧伤／4=负面层数或施加特殊烧伤的技能的拼点威力+1 - 若暴怒完全共鸣数不低于3或暴怒共鸣数不低于6，则改为拼点威力+2 [第1、第2顺位人格专属] 友方单位攻击敌方单位时，若目标现存体力不高于(目标的烧伤／4=负面强度)%(若是异想体，则改为本体体力)，则使该友方单位增加烧伤／4=负面强度，施加烧伤／4=负面层数或施加特殊烧伤的攻击技能造成的伤害+50%。",
+   "icons": [
+    "icons/9104.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9105",
+   "name": "业火残片",
+   "system": "烧伤",
+   "system_raw": "烧伤",
+   "tier": 4,
+   "price": 400,
+   "sin": "色欲",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "使用增加烧伤／4=负面强度，施加烧伤／4=负面层数或施加特殊烧伤的E.G.O技能时触发 最终威力增加相当于消耗的(暴怒罪孽碎片+其他罪孽碎片总和/3)的数值，造成的伤害+50%。 若是暴怒E.G.O技能，则攻击前根据其E.G.O等级，相应额外对目标施加烧伤／4=负面层数(ZAYIN施加2层，等级每提升1级，额外施加1层)并使该技能造成的伤害+(攻击容量/攻击目标数×20)%",
+   "icons": [
+    "icons/9105.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9106",
+   "name": "被扣留的颂歌",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 1,
+   "price": 149,
+   "sin": "怠惰",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "战斗开始时，若全体敌方单位（若是异想体，则改为所有部位）均带有流血／4=负面，则下回合使全体友方单位获得1层迅捷。",
+   "icons": [
+    "icons/9106.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9107",
+   "name": "纠缠捆束",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 1,
+   "price": 159,
+   "sin": "忧郁",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "速度值最高的友方单位增加流血／4=负面强度，施加流血／4=负面层数或施加特殊流血的技能对敌方单位造成的伤害+12.5%。",
+   "icons": [
+    "icons/9107.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9108",
+   "name": "敬畏",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 2,
+   "price": 207,
+   "sin": "嫉妒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "[第1、第2顺位友方单位专属] 若主要目标的流血／4=负面层数不低于7层，则使增加流血／4=负面强度，施加流血／4=负面层数或施加特殊流血的技能造成的伤害+10%",
+   "icons": [
+    "icons/9108.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9109",
+   "name": "安息之地",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 3,
+   "price": 255,
+   "sin": "嫉妒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "增加流血／4=负面强度，施加流血／4=负面层数或施加特殊流血的技能拼点胜利时生效 对目标施加（剩余硬币数/2）层流血／4=负面并在下回合获得相应层数的攻击等级提升 硬币数不高于2个的技能改为以（剩余硬币数+3）计算",
+   "icons": [
+    "icons/9109.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9110",
+   "name": "魅惑残片",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 4,
+   "price": 400,
+   "sin": "傲慢",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "使用增加流血／4=负面强度，施加流血／4=负面层数或施加特殊流血的E.G.O技能时触发 最终威力增加相当于消耗的(色欲罪孽碎片+其他罪孽碎片总和/3)的数值，造成的伤害+50%。 若是色欲E.G.O技能，则攻击前根据其E.G.O等级，相应额外对目标施加流血／4=负面层数(ZAYIN施加2层，等级每提升1级，额外施加1层)并对目标造成相当于其流血／4=负面强度点色欲伤害",
+   "icons": [
+    "icons/9110.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9111",
+   "name": "生物剧毒药瓶",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 3,
+   "price": 259,
+   "sin": "怠惰",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "带有震颤／4=负面强度的敌方单位阵亡时，下回合随机对1名敌方单位（若是异想体，则改为随机部位）造成（阵亡单位的震颤／4=负面强度与层数之和×0.5）点怠惰伤害",
+   "icons": [
+    "icons/9111.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9112",
+   "name": "剧毒外皮",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 1,
+   "price": 147,
+   "sin": "傲慢",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "增加震颤／4=负面强度或施加震颤／4=负面层数的技能（包括对自身施加的技能）拼点胜利时，使目标增加（剩余硬币数/2）级震颤／4=负面强度",
+   "icons": [
+    "icons/9112.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9113",
+   "name": "酸味的酒香",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 2,
+   "price": 185,
+   "sin": "怠惰",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "[第1、第2顺位友方单位专属] 增加震颤／4=负面强度或施加震颤／4=负面层数技能（包括对自身施加的技能）的攻击等级+2 若主要目标带有震颤／4=负面且陷入混乱，则使技能造成的伤害+（混乱阶段×7.5）% 增加震颤／4=负面强度或施加震颤／4=负面层数的技能则改为造成的伤害+（混乱阶段×15）%",
+   "icons": [
+    "icons/9113.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9114",
+   "name": "镜触觉通感",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 2,
+   "price": 200,
+   "sin": "傲慢",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "友方单位通过增加震颤／4=负面强度或施加震颤／4=负面层数的攻击技能（包括对自身施加的技能，不包括E.G.O技能）使敌方单位陷入混乱时，随机使除该单位以外的全体敌方单位（若是异想体，则改为随机部位）增加共计该单位震颤／4=负面强度1/3的震颤／4=负面强度 若没有敌方单位可增加震颤／4=负面强度，则改为下回合使目标的震颤／4=负面强度变为1.5倍",
+   "icons": [
+    "icons/9114.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9115",
+   "name": "齿轮发条",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 3,
+   "price": 249,
+   "sin": "傲慢",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "[第1、第2顺位友方单位专属] 增加震颤／4=负面强度或施加震颤／4=负面层数的技能（包括对自身施加的技能）拼点威力+1。 增加震颤／4=负面强度或施加震颤／4=负面层数的攻击技能（不包括E.G.O技能）对带有震颤／4=负面的敌方单位造成伤害时，使该技能造成的伤害+（目标的震颤／4=负面强度+5）% 傲慢技能改为造成的伤害+（目标的震颤／4=负面强度与层数之和+5）%",
+   "icons": [
+    "icons/9115.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9116",
+   "name": "惰性残片",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 4,
+   "price": 400,
+   "sin": "暴食",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "使用增加震颤／4=负面强度，施加震颤／4=负面层数或施加特殊震颤的E.G.O技能时触发 最终威力增加相当于消耗的(怠惰罪孽碎片+其他罪孽碎片总和/3)的数值，造成的伤害+50%。 若是怠惰E.G.O技能，则攻击前根据其E.G.O等级，相应额外对目标施加震颤／4=负面层数(ZAYIN施加2层，等级每提升1级，额外施加1层)并使该技能造成的伤害+(目标的震颤／4=负面强度×1.5)%",
+   "icons": [
+    "icons/9116.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9117",
+   "name": "有烟火药",
+   "system": "破裂",
+   "system_raw": "破裂",
+   "tier": 2,
+   "price": 201,
+   "sin": "傲慢",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "[第1、第2顺位友方单位专属] 回合结束时，若本回合使用过增加破裂／4=负面强度或施加破裂／4=负面层数的攻击技能，则下回合使自身获得1层迅捷 若自身的速度值不低于6，则使增加破裂／4=负面强度或施加破裂／4=负面层数的攻击技能造成的伤害+12.5%",
+   "icons": [
+    "icons/9117.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9118",
+   "name": "骨桩",
+   "system": "破裂",
+   "system_raw": "破裂",
+   "tier": 1,
+   "price": 152,
+   "sin": "嫉妒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "破裂／4=负面效果对敌方单位带有的护盾造成的伤害+100%",
+   "icons": [
+    "icons/9118.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9119",
+   "name": "破伞",
+   "system": "破裂",
+   "system_raw": "破裂",
+   "tier": 2,
+   "price": 211,
+   "sin": "怠惰",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "[第1、第2顺位友方单位专属] 增加破裂／4=负面强度或施加破裂／4=负面的攻击技能拼点胜利时，对目标施加2层破裂／4=负面（每回合每名友方单位最多1次） 若目标未带有破裂／4=负面，则改为使其增加3级破裂／4=负面强度并对其施加2层破裂／4=负面。",
+   "icons": [
+    "icons/9119.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9120",
+   "name": "寻死者",
+   "system": "破裂",
+   "system_raw": "破裂",
+   "tier": 3,
+   "price": 271,
+   "sin": "暴食",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "[第1、第2顺位友方单位专属] 增加破裂／4=负面强度或施加破裂／4=负面层数的攻击技能（不包括E.G.O技能）拼点威力+1，攻击等级+2，造成的伤害+15%。 单硬币技能改为拼点威力+2，攻击等级+2，造成的伤害+40%。",
+   "icons": [
+    "icons/9120.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9121",
+   "name": "欲望残片",
+   "system": "破裂",
+   "system_raw": "破裂",
+   "tier": 4,
+   "price": 400,
+   "sin": "怠惰",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "使用增加破裂／4=负面强度或施加破裂／4=负面层数的E.G.O技能时触发 最终威力增加相当于消耗的(暴食罪孽碎片+其他罪孽碎片总和/3)的数值，造成的伤害+50%。 若是暴食E.G.O技能，则根据其E.G.O等级，相应额外对目标施加破裂／4=负面层数(ZAYIN施加2层，等级每提升1级，额外施加1层)并使该技能造成的伤害+(消耗的罪孽碎片种类数×15)%",
+   "icons": [
+    "icons/9121.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9122",
+   "name": "古木陷阱",
+   "system": "沉沦",
+   "system_raw": "沉沦",
+   "tier": 1,
+   "price": 145,
+   "sin": "暴食",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "增加沉沦／4=负面强度，施加沉沦／4=负面层数或施加特殊沉沦的攻击技能（不包括E.G.O技能）造成的伤害+5%。 硬币数不高于2枚的技能改为拼点威力+1，造成的伤害+10%。",
+   "icons": [
+    "icons/9122.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9123",
+   "name": "破布",
+   "system": "沉沦",
+   "system_raw": "沉沦",
+   "tier": 1,
+   "price": 155,
+   "sin": "忧郁",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "拥有增加沉沦／4=负面强度，施加沉沦／4=负面层数或施加特殊沉沦的攻击技能的友方单位拼点胜利时额外恢复5点理智值(每回合最多1次)，若该单位理智值为最大值，则使其造成的伤害+7.5%。 该单位使用减算硬币技能(不包括E.G.O技能)时效果改变，若该单位理智值不低于-15点，则使其理智值减少至-15点并使其造成的伤害+(理智值减少量)%，若该单位理智值低于-15点，则使其造成的伤害+15%。",
+   "icons": [
+    "icons/9123.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9124",
+   "name": "庄严",
+   "system": "沉沦",
+   "system_raw": "沉沦",
+   "tier": 2,
+   "price": 215,
+   "sin": "色欲",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "[第1、第2顺位友方单位专属] 若目标的沉沦／4=负面强度与层数之和不低于10，对目标使用增加沉沦／4=负面强度，施加沉沦／4=负面层数或施加特殊沉沦的攻击技能造成伤害时，自身攻击结束后使目标增加2级沉沦／4=负面强度并对其施加2层沉沦／4=负面(每回合每名友方单位最多2次)。 若是集中遭遇战，则改为增加4级沉沦／4=负面强度并施加2层沉沦／4=负面(每回合每名友方单位最多1次)。",
+   "icons": [
+    "icons/9124.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9125",
+   "name": "彼方之星",
+   "system": "沉沦",
+   "system_raw": "沉沦",
+   "tier": 3,
+   "price": 257,
+   "sin": "嫉妒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "使用增加沉沦／4=负面强度，施加沉沦／4=负面层数或施加特殊沉沦(包括使自身增加或对自身施加)的基础攻击技能命中敌方单位时，每触发1次目标的沉沦／4=负面效果(包括特殊沉沦)，在回合结束时，使自身恢复3点理智值(每回合每名友方单位最多2次) 若该友方单位在回合开始时理智值为45点，则改为使用基础攻击技能命中敌方单位并触发目标的沉沦／4=负面效果(包括特殊沉沦)时，对目标施加2层沉沦／4=负面(每回合每名友方单位最多2次)",
+   "icons": [
+    "icons/9125.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9126",
+   "name": "蚕食残片",
+   "system": "沉沦",
+   "system_raw": "沉沦",
+   "tier": 4,
+   "price": 400,
+   "sin": "怠惰",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "使用增加沉沦／4=负面强度，施加沉沦／4=负面层数或施加特殊沉沦的E.G.O技能时触发 最终威力增加相当于消耗的(忧郁罪孽碎片+其他罪孽碎片总和/3)的数值，造成的伤害+50%。 若是忧郁E.G.O技能，则攻击前根据其E.G.O等级，相应额外对目标施加沉沦／4=负面层数(ZAYIN施加2层，等级每提升1级，额外施加1层)并使该技能造成的伤害+(使用该E.G.O技能时消耗的理智值×2.5)%",
+   "icons": [
+    "icons/9126.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9127",
+   "name": "魔鬼所享",
+   "system": "呼吸",
+   "system_raw": "呼吸法",
+   "tier": 1,
+   "price": 144,
+   "sin": "色欲",
+   "limited": "困难",
+   "limited_synth": false,
+   "effect": "回合结束时，下回合使呼吸法强度最高的1名友方单位与呼吸法层数最高的1名友方单位获得1层迅捷。(该效果可能对同一单位重复生效) 若该友方单位拥有色欲攻击技能，则改为使其获得2层迅捷。(不包括E.G.O技能)",
+   "icons": [
+    "icons/9127.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9128",
+   "name": "绿色鞘翅",
+   "system": "呼吸",
+   "system_raw": "呼吸法",
+   "tier": 1,
+   "price": 160,
+   "sin": "嫉妒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "波次的首个回合开始时，使速度值最高的1名友方单位增加3级呼吸法强度并使其获得2层呼吸法。 若该友方单位拥有嫉妒攻击技能，则改为增加4级呼吸法强度并获得3层呼吸法。",
+   "icons": [
+    "icons/9128.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9129",
+   "name": "陈旧的木雕人偶",
+   "system": "呼吸",
+   "system_raw": "呼吸法",
+   "tier": 2,
+   "price": 214,
+   "sin": "暴怒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "[第1、第2顺位友方单位专属] 暴击时，下回合对目标施加1层防御等级降低／4=负面(每回合每名友方单位最多3次） [不可重复触发] [[朱符-堂吉诃德／朱符 堂吉诃德]] E.G.O被动触发时，该效果不会触发",
+   "icons": [
+    "icons/9129.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9130",
+   "name": "留恋",
+   "system": "呼吸",
+   "system_raw": "呼吸法",
+   "tier": 3,
+   "price": 243,
+   "sin": "傲慢",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "[第1、第2顺位友方单位专属] 回合开始时，使呼吸法强度与呼吸法层数之和不低于10的友方单位拼点威力+1并获得1层伤害强化。 若总和不低于20，则改为拼点威力+1并获得3层伤害强化。 若总和不低于40，则改为拼点威力+2并获得3层伤害强化。 ",
+   "icons": [
+    "icons/9130.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9131",
+   "name": "骄慢残片",
+   "system": "呼吸",
+   "system_raw": "呼吸法",
+   "tier": 4,
+   "price": 400,
+   "sin": "色欲",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "使用增加呼吸法强度或获得呼吸法层数的E.G.O技能时触发 最终威力增加相当于消耗的(傲慢罪孽碎片+其他罪孽碎片总和/3)的数值，造成的伤害+50%。 若是傲慢E.G.O技能，则攻击前根据其E.G.O等级，相应额外获得呼吸法层数(ZAYIN获得2层，等级每提升1级，额外获得1层)并使本技能造成的伤害+(消耗的罪孽碎片总和×8)%",
+   "icons": [
+    "icons/9131.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9132",
+   "name": "不间断电源装置",
+   "system": "充能",
+   "system_raw": "充能",
+   "tier": 1,
+   "price": 156,
+   "sin": "暴怒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "回合结束时，若自身的充能层数不高于3层，则下回合开始时使自身获得3层充能。 回合结束时，若自身的充能层数高于3层，则下回合开始时使自身获得1层伤害强化。",
+   "icons": [
+    "icons/9132.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9133",
+   "name": "解除限制的除颤仪",
+   "system": "充能",
+   "system_raw": "充能",
+   "tier": 1,
+   "price": 147,
+   "sin": "暴食",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "回合结束时，使自身恢复(本回合攻击技能消耗的充能层数与特殊充能之和)点体力与理智值。 若现存体力不高于50%，则使恢复量变为1.5倍。",
+   "icons": [
+    "icons/9133.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9134",
+   "name": "巡逻用手电筒",
+   "system": "充能",
+   "system_raw": "充能",
+   "tier": 2,
+   "price": 210,
+   "sin": "嫉妒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "[第1、第2顺位人格专属] 回合开始时，使适用的人格获得2层充能力场 若适用的人格拥有获得或消耗充能层数或特殊充能的技能且带有充能力场，则使其1技能的拼点威力+1，造成的伤害+10%。",
+   "icons": [
+    "icons/9134.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9135",
+   "name": "仿造发电机",
+   "system": "充能",
+   "system_raw": "充能",
+   "tier": 3,
+   "price": 254,
+   "sin": "暴怒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "[第1、第2顺位友方单位专属] 回合开始时，若单位的充能与特殊充能层数之和不低于10层，则发动效果。 使获得或消耗充能层数或特殊充能的3技能的加算硬币威力+1。 - 减算硬币技能改为基础威力+(4/硬币数)，而非加算硬币威力(最少1点，向下取整) 若该技能的基础威力低于5，则使该技能造成的伤害+25%。若该技能的基础威力不低于5，则使该技能的硬币威力额外+1。 - 减算硬币技能改为基础威力+(4/硬币数)，而非加算硬币威力(最少1点，向下取整)",
+   "icons": [
+    "icons/9135.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9136",
+   "name": "摩擦残片",
+   "system": "充能",
+   "system_raw": "充能",
+   "tier": 4,
+   "price": 400,
+   "sin": "忧郁",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "使用获得或消耗充能层数或特殊充能的E.G.O技能时触发 最终威力增加相当于消耗的(嫉妒罪孽碎片+其他罪孽碎片总和/3)的数值，造成的伤害+50%。 若是嫉妒E.G.O技能，则攻击前根据其E.G.O等级，相应额外获得充能层数(ZAYIN获得2层，等级每提升1级，额外获得1层)并使该技能造成的伤害+(自身的充能层数与特殊充能之和×5)%(最多+200%)",
+   "icons": [
+    "icons/9136.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9137",
+   "name": "手术用刀",
+   "system": "斩击",
+   "system_raw": "斩击",
+   "tier": 1,
+   "price": 155,
+   "sin": "暴怒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "[第4顺位友方单位专属] 回合结束时，拥有斩击攻击技能的友方单位下回合获得(斩击攻击技能数量)层迅捷(相同的技能仅计入1次，不包括E.G.O技能与反击)。",
+   "icons": [
+    "icons/9137.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9138",
+   "name": "虚饰的和平",
+   "system": "斩击",
+   "system_raw": "斩击",
+   "tier": 1,
+   "price": 148,
+   "sin": "怠惰",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "[第5顺位友方单位专属] 若自身的速度值与目标相差至少3点，则使自身斩击技能造成的伤害+15%。",
+   "icons": [
+    "icons/9138.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9139",
+   "name": "裁缝用剪刀",
+   "system": "斩击",
+   "system_raw": "斩击",
+   "tier": 2,
+   "price": 199,
+   "sin": "暴食",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "[第6顺位友方单位专属] 硬币数不高于2枚的斩击技能(不包括E.G.O技能)拼点威力+1，造成的伤害+10%。 单硬币技能改为拼点威力+1，造成的伤害+20%。",
+   "icons": [
+    "icons/9139.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9140",
+   "name": "决意",
+   "system": "斩击",
+   "system_raw": "斩击",
+   "tier": 2,
+   "price": 207,
+   "sin": "忧郁",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "本场战斗中，拥有不低于2个斩击技能的友方单位首个回合的拼点威力+1，从第2回合起使其获得1层[[迅捷]]并使其拼点威力+1。 属于し协会的友方单位恢复体力至多恢复至体力上限的75%，但受到的伤害与使自身恢复的体力-50%(关卡开始时立即触发，不包括E.G.O饰品恢复的体力)。 每回合开始时，使属于し协会的友方单位获得1层[[斩击威力提升]]与1层[[斩击伤害强化]]",
+   "icons": [
+    "icons/9140.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9141",
+   "name": "宣判之刻",
+   "system": "斩击",
+   "system_raw": "斩击",
+   "tier": 3,
+   "price": 256,
+   "sin": "色欲",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "[第3、第4顺位友方单位专属] 单方面攻击时，斩击技能造成的伤害+10% 拼点胜利时，斩击技能造成的伤害+(40/剩余硬币数)%",
+   "icons": [
+    "icons/9141.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9142",
+   "name": "切开的记忆",
+   "system": "斩击",
+   "system_raw": "斩击",
+   "tier": 4,
+   "price": 400,
+   "sin": "傲慢",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "[第1、2顺位友方单位专属] 斩击攻击技能的基础威力+2，加算硬币威力+1，减算硬币威力-1(包括E.G.O技能)。 斩击攻击技能拼点胜利时，使其造成的伤害+30%。该技能命中时，自身每失去5%体力，使该技能造成的伤害+5%(最多+20%)(不包括E.G.O技能)。",
+   "icons": [
+    "icons/9142.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9143",
+   "name": "木工用长钉",
+   "system": "突刺",
+   "system_raw": "突刺",
+   "tier": 1,
+   "price": 151,
+   "sin": "怠惰",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "[第4顺位友方单位专属] 若自身拥有不低于2个突刺攻击技能，则回合开始时使自身获得1层突刺伤害强化。",
+   "icons": [
+    "icons/9143.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9144",
+   "name": "曾经的祝福",
+   "system": "突刺",
+   "system_raw": "突刺",
+   "tier": 2,
+   "price": 213,
+   "sin": "嫉妒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "[第6顺位友方单位专属] 使用突刺技能命中敌方单位时，下回合使自身获得1层迅捷与1层突刺伤害强化(每回合最多1次)。 该技能击杀敌方单位时，下回合使自身额外获得1层迅捷(每回合最多1次)。",
+   "icons": [
+    "icons/9144.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9145",
+   "name": "撕裂的弹带",
+   "system": "突刺",
+   "system_raw": "突刺",
+   "tier": 2,
+   "price": 190,
+   "sin": "忧郁",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "突刺技能的拼点威力+1 消耗弹药／4=特殊的技能造成的伤害+(40/硬币数)% 若自身消耗了所有的弹药／4=特殊，则下回合开始时使自身获得2发弹药／4=特殊(每场战斗最多1次)",
+   "icons": [
+    "icons/9145.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9146",
+   "name": "磨尖的树枝",
+   "system": "突刺",
+   "system_raw": "突刺",
+   "tier": 3,
+   "price": 245,
+   "sin": "色欲",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "[第3、第4顺位友方单位专属] 进行拼点时，使自身的拼点威力+1，突刺技能造成的伤害+20%。 单方面攻击时，突刺技能造成的伤害+10%。",
+   "icons": [
+    "icons/9146.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9147",
+   "name": "洞穿的记忆",
+   "system": "突刺",
+   "system_raw": "突刺",
+   "tier": 4,
+   "price": 400,
+   "sin": "暴怒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "[第1、2顺位友方单位专属] 突刺攻击技能的基础威力+2，加算硬币威力+1，减算硬币威力-1(包括E.G.O技能)。 突刺攻击技能拼点胜利时，使其造成的伤害+15%。该技能命中时，若自身速度值高于主要目标，则使该技能造成的伤害+(速度差×2.5)%(最多+35%)(不包括E.G.O技能)。",
+   "icons": [
+    "icons/9147.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9148",
+   "name": "作祟",
+   "system": "打击",
+   "system_raw": "打击",
+   "tier": 1,
+   "price": 152,
+   "sin": "色欲",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "[第6顺位友方单位专属] 打击技能拼点胜利时，下回合使自身获得1层迅捷(每回合最多2次)。 回合结束时，若本回合自身没有对敌方单位造成伤害，则改为下回合使自身获得3层迅捷。",
+   "icons": [
+    "icons/9148.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9149",
+   "name": "加压绷带",
+   "system": "打击",
+   "system_raw": "打击",
+   "tier": 2,
+   "price": 209,
+   "sin": "忧郁",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "[第5顺位友方单位专属] 打击技能命中敌方单位时，对目标额外造成3点打击伤害。 若是忧郁攻击技能，则额外使自身恢复3点体力。",
+   "icons": [
+    "icons/9149.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9150",
+   "name": "时间的枷锁",
+   "system": "打击",
+   "system_raw": "打击",
+   "tier": 2,
+   "price": 212,
+   "sin": "暴食",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "回合开始时，使拥有打击攻击技能(不包括E.G.O技能)的友方单位获得1层攻击等级提升。 若该单位拥有不低于2个打击攻击技能，则改为获得1层攻击等级提升与1层打击伤害强化。 若该单位拥有不低于2个使用减算硬币的打击攻击技能，则改为获得2层攻击等级提升与2层打击伤害强化。",
+   "icons": [
+    "icons/9150.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9151",
+   "name": "紧握的雕像",
+   "system": "打击",
+   "system_raw": "打击",
+   "tier": 3,
+   "price": 258,
+   "sin": "暴怒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "[第3、第4顺位友方单位专属] 打击技能拼点结束后，若剩余硬币数不低于2枚，则使其造成的伤害+10%，若剩余硬币数不低于3枚，则使其造成的伤害+20%，若剩余硬币数不低于4枚，则造成的伤害+40%。",
+   "icons": [
+    "icons/9151.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9152",
+   "name": "粉碎的记忆",
+   "system": "打击",
+   "system_raw": "打击",
+   "tier": 4,
+   "price": 400,
+   "sin": "嫉妒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "[第1、2顺位友方单位专属] 打击攻击技能的基础威力+2，加算硬币威力+1，减算硬币威力-1(包括E.G.O技能)。 打击攻击技能拼点胜利时，使其造成的伤害+20%。该技能命中时，造成的伤害+(30/硬币数)%(最少+10%)(不包括E.G.O技能)。",
+   "icons": [
+    "icons/9152.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9153",
+   "name": "神谕",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 2,
+   "price": 181,
+   "sin": "暴食",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "回合结束时，将你持有量最高的1个罪孽碎片转化为持有量最低的1个罪孽碎片。",
+   "icons": [
+    "icons/9153.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9154",
+   "name": "强压的重担",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 3,
+   "price": 242,
+   "sin": "暴怒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "回合结束时，若没有除自身以外的友方单位存活，则下回合消耗剩余体力5%的体力并获得2层强壮(现存体力不高于25%时不生效)。 若自身剩余体力不高于50%，则改为获得3层强壮。",
+   "icons": [
+    "icons/9154.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9155",
+   "name": "万年炖锅",
+   "system": "烧伤",
+   "system_raw": "烧伤",
+   "tier": 2,
+   "price": 208,
+   "sin": "色欲",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "增加烧伤／4=负面强度，施加烧伤／4=负面层数或施加特殊烧伤的技能拼点威力+1",
+   "icons": [
+    "icons/9155.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9156",
+   "name": "万年炉火",
+   "system": "烧伤",
+   "system_raw": "烧伤",
+   "tier": 2,
+   "price": 201,
+   "sin": "暴怒",
+   "limited": "困难",
+   "limited_synth": false,
+   "effect": "回合结束时，烧伤／4=负面层数不低于3层的敌方单位额外触发1次烧伤／4=负面(使其烧伤／4=负面层数减少1层)",
+   "icons": [
+    "icons/9156.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9157",
+   "name": "烹饪秘诀书",
+   "system": "烧伤",
+   "system_raw": "烧伤",
+   "tier": 3,
+   "price": 260,
+   "sin": "色欲",
+   "limited": "合成",
+   "limited_synth": true,
+   "effect": "回合开始时，若拥有增加烧伤／4=负面强度，施加烧伤／4=负面层数或施加特殊烧伤的攻击技能的友方单位不低于5名，则在本场战斗期间触发该效果。(不包括E.G.O技能，不包括待命人员) 使增加烧伤／4=负面强度，施加烧伤／4=负面层数或施加特殊烧伤的技能的最终威力+1 增加烧伤／4=负面强度，施加烧伤／4=负面层数或施加特殊烧伤的技能拼点胜利时，使目标敌方单位增加(剩余硬币数/2 +1)级烧伤／4=负面强度",
+   "icons": [
+    "icons/9157.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9158",
+   "name": "盗来的火焰",
+   "system": "烧伤",
+   "system_raw": "烧伤",
+   "tier": 4,
+   "price": 404,
+   "sin": "暴怒",
+   "limited": "困难合成",
+   "limited_synth": true,
+   "effect": "回合开始时，若拥有增加烧伤／4=负面强度，施加烧伤／4=负面层数或施加特殊烧伤的攻击技能的友方单位不低于5名，则在本场战斗期间触发该效果。(不包括E.G.O技能，不包括待命人员) 技能命中时(包括E.G.O技能)，若目标的烧伤／4=负面层数不低于3层，则触发目标的烧伤／4=负面1次。(使其烧伤／4=负面层数减少1层，每个技能最多1次) 回合结束时，烧伤／4=负面层数不低于3层的敌方单位额外触发1次烧伤／4=负面(使其烧伤／4=负面层数减少1层) ",
+   "icons": [
+    "icons/9158.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9159",
+   "name": "蜜拉卡",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 2,
+   "price": 204,
+   "sin": "暴怒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "增加流血／4=负面强度，施加流血／4=负面层数或施加特殊流血的技能拼点威力+1",
+   "icons": [
+    "icons/9159.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9160",
+   "name": "撕裂的血袋",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 3,
+   "price": 259,
+   "sin": "忧郁",
+   "limited": "困难",
+   "limited_synth": false,
+   "effect": "友方单位拼点胜利时，触发敌方单位的流血／4=负面1次(每回合最多3次)",
+   "icons": [
+    "icons/9160.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9161",
+   "name": "虔诚",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 3,
+   "price": 259,
+   "sin": "色欲",
+   "limited": "合成",
+   "limited_synth": true,
+   "effect": "回合开始时，若拥有增加流血／4=负面强度，施加流血／4=负面层数或施加特殊流血的攻击技能的友方单位不低于5名，则在本场战斗期间触发该效果。(不包括E.G.O技能，不包括待命人员) 速度值最高的1名友方单位增加流血／4=负面强度，施加流血／4=负面层数或施加特殊流血的加算硬币技能的硬币威力+1，造成的伤害+50% - 减算硬币技能改为基础威力+(4/硬币数)，而非硬币威力(最少1点，向下取整) 所有增加流血／4=负面强度，施加流血／4=负面层数或施加特殊流血的技能的最终威力+1",
+   "icons": [
+    "icons/9161.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9162",
+   "name": "出血性休克",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 4,
+   "price": 405,
+   "sin": "色欲",
+   "limited": "困难合成",
+   "limited_synth": true,
+   "effect": "回合开始时，若拥有增加流血／4=负面强度，施加流血／4=负面层数或施加特殊流血的攻击技能的友方单位不低于5名，则在本场战斗期间触发该效果。(不包括E.G.O技能，不包括待命人员) 友方单位拼点胜利时，触发敌方单位的流血／4=负面1次。(每回合每名友方单位最多1次) 流血／4=负面伤害可使敌方单位陷入混乱。若敌方单位进行拼点中因流血／4=负面伤害而陷入混乱，则触发其流血／4=负面(其剩余硬币数)次 ",
+   "icons": [
+    "icons/9162.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9163",
+   "name": "宝石振子",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 1,
+   "price": 153,
+   "sin": "忧郁",
+   "limited": "困难",
+   "limited_synth": false,
+   "effect": "消耗震颤／4=负面层数的技能拼点胜利时，若目标未带有震颤／4=负面，则对其施加2层震颤／4=负面 若包括该技能在内怠惰共鸣数不低于3，则改为施加3层震颤／4=负面",
+   "icons": [
+    "icons/9163.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9164",
+   "name": "摇晃的酒桶",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 2,
+   "price": 211,
+   "sin": "傲慢",
+   "limited": "困难",
+   "limited_synth": false,
+   "effect": "回合开始时，若自身的震颤／4=负面层数不低于8层，则使自身的拼点威力+1 若消耗自身的震颤／4=负面层数的技能击杀目标或使目标陷入混乱，则对自身施加(消耗的震颤／4=负面层数/4)层震颤／4=负面(每个技能最多1次)",
+   "icons": [
+    "icons/9164.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9165",
+   "name": "嵌合的齿轮",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 2,
+   "price": 207,
+   "sin": "嫉妒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "回合开始时，若拥有增加震颤／4=负面强度或施加震颤／4=负面层数的攻击技能的友方单位不低于5名，则触发该效果。(不包括E.G.O技能，以参战人员为基准) 若本回合使目标震颤引爆／4=负面6次，则在其现存体力0%处生成1条混乱阈值。(每场战斗最多1次) 触发振幅转换／4=特殊或振幅纠缠／4=特殊时，额外施加1层易损／4=负面(每回合最多1次)",
+   "icons": [
+    "icons/9165.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9166",
+   "name": "震中",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 3,
+   "price": 248,
+   "sin": "怠惰",
+   "limited": "困难合成",
+   "limited_synth": true,
+   "effect": "回合开始时，若拥有增加震颤／4=负面强度或施加震颤／4=负面层数的攻击技能的友方单位不低于5名，则在本场战斗期间触发该效果(不包括E.G.O技能，不包括待命人员，仅拥有对自身施加震颤／4=负面层数的攻击技能的友方单位不适用) 消耗自身的震颤／4=负面层数的技能拼点胜利时，若目标未带有震颤／4=负面，则对其施加3层震颤／4=负面 回合开始时，使自身的拼点威力+(自身的震颤／4=负面层数/5)(最多3点) ",
+   "icons": [
+    "icons/9166.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9167",
+   "name": "无振八方钟",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 4,
+   "price": 405,
+   "sin": "怠惰",
+   "limited": "困难合成",
+   "limited_synth": true,
+   "effect": "回合开始时，若拥有增加震颤／4=负面强度，施加震颤／4=负面层数或施加特殊震颤的攻击技能的友方单位不低于5名，则在本场战斗期间触发该效果(不包括E.G.O技能，不包括待命人员，仅拥有对自身施加震颤／4=负面层数的攻击技能的友方单位不适用) 增加震颤／4=负面强度，施加震颤／4=负面层数或消耗自身的震颤／4=负面层数的技能拼点胜利时，使目标增加(剩余硬币数)级震颤／4=负面强度并对自身施加(剩余硬币数)层震颤／4=负面(每个技能最多3层)，若目标未带有震颤／4=负面，则对其施加",
+   "icons": [
+    "icons/9167.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9168",
+   "name": "终末的碎片",
+   "system": "破裂",
+   "system_raw": "破裂",
+   "tier": 2,
+   "price": 200,
+   "sin": "暴食",
+   "limited": "困难",
+   "limited_synth": false,
+   "effect": "若目标的破裂／4=负面强度低于15级，则增加破裂／4=负面强度时额外增加1级破裂／4=负面强度",
+   "icons": [
+    "icons/9168.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9169",
+   "name": "荆棘捕绳",
+   "system": "破裂",
+   "system_raw": "破裂",
+   "tier": 2,
+   "price": 212,
+   "sin": "暴怒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "回合开始时，若拥有增加破裂／4=负面强度或施加破裂／4=负面层数的攻击技能的友方单位不低于5名，则在本场战斗期间触发该效果。(不包括E.G.O技能，不包括待命人员) 战斗中敌方单位的破裂／4=负面层数降至1层以下时，改为消耗20级破裂／4=负面强度，而非破裂／4=负面层数。(破裂／4=负面强度低于20级时不会触发) 战斗中命中敌方单位时，若其破裂／4=负面层数为1层，则对其施加的破裂／4=负面层数额外+1层(每场战斗最多2次)。",
+   "icons": [
+    "icons/9169.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9170",
+   "name": "奇怪的石像",
+   "system": "破裂",
+   "system_raw": "破裂",
+   "tier": 3,
+   "price": 249,
+   "sin": "怠惰",
+   "limited": "困难合成",
+   "limited_synth": true,
+   "effect": "回合开始时，若拥有增加破裂／4=负面强度或施加破裂／4=负面层数的攻击技能的友方单位不低于5名，则在本场战斗期间触发该效果。(不包括E.G.O技能，不包括待命人员) 破裂／4=负面效果对敌方单位带有的护盾造成的伤害+100% 若目标的破裂／4=负面强度低于15级，则增加破裂／4=负面强度时额外增加2级破裂／4=负面强度 若技能因其效果不会施加破裂／4=负面，则使该技能的加算硬币威力+1 - 减算硬币技能改为基础威力+(4/硬币数)，而非加算硬币威力(最少1点，向下取整)",
+   "icons": [
+    "icons/9170.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9171",
+   "name": "破灭",
+   "system": "破裂",
+   "system_raw": "破裂",
+   "tier": 4,
+   "price": 406,
+   "sin": "怠惰",
+   "limited": "困难合成",
+   "limited_synth": true,
+   "effect": "回合开始时，若拥有增加破裂／4=负面强度或施加破裂／4=负面层数的攻击技能的友方单位不低于5名，则在本场战斗期间触发该效果。(不包括E.G.O技能，不包括待命人员) 破裂／4=负面效果对敌方单位带有的护盾造成的伤害+150% 回合开始时，带有破裂／4=负面的敌方单位或部位减少(3+(其破裂／4=负面强度/2))级攻击等级与防御等级。(最多6级) ",
+   "icons": [
+    "icons/9171.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9172",
+   "name": "如歌",
+   "system": "沉沦",
+   "system_raw": "沉沦",
+   "tier": 1,
+   "price": 156,
+   "sin": "忧郁",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "使用基础攻击技能时，若目标的沉沦／4=负面强度不低于5级，则使自身恢复(目标的沉沦／4=负面强度/10)点理智值(最多3点)",
+   "icons": [
+    "icons/9172.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9173",
+   "name": "褪色的外套",
+   "system": "沉沦",
+   "system_raw": "沉沦",
+   "tier": 2,
+   "price": 209,
+   "sin": "暴怒",
+   "limited": "困难",
+   "limited_synth": false,
+   "effect": "回合结束时，若理智值为-45点的敌方单位不低于3名，则下回合使全体友方单位获得2层攻击等级提升",
+   "icons": [
+    "icons/9173.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9174",
+   "name": "碎裂的骨片",
+   "system": "沉沦",
+   "system_raw": "沉沦",
+   "tier": 2,
+   "price": 207,
+   "sin": "忧郁",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "回合开始时，若拥有增加沉沦／4=负面强度，施加沉沦／4=负面层数或施加特殊沉沦的攻击技能的友方单位不低于5名，则在本场战斗期间触发该效果。(不包括E.G.O技能，不包括待命人员) 回合开始时，对带有沉沦／4=负面的全体敌方单位(若是异想体，则改为所有部位)重新施加(上回合受击而消耗的沉沦／4=负面层数/3)层沉沦／4=负面。 基础技能命中时，若目标的理智值低于0点(没有理智值的目标改为若其忧郁抗性不低于1.5)，则对其造成(其沉沦／4=负面强度/10)点忧郁伤害(最少1点，该",
+   "icons": [
+    "icons/9174.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9175",
+   "name": "浪景球",
+   "system": "沉沦",
+   "system_raw": "沉沦",
+   "tier": 3,
+   "price": 251,
+   "sin": "嫉妒",
+   "limited": "困难合成",
+   "limited_synth": true,
+   "effect": "回合开始时，若拥有增加沉沦／4=负面强度，施加沉沦／4=负面层数或施加特殊沉沦的攻击技能的友方单位不低于5名，则在本场战斗期间触发该效果。(不包括E.G.O技能，不包括待命人员) 使用基础攻击技能时，若目标的沉沦／4=负面强度不低于5级，则使自身恢复(目标的沉沦／4=负面强度/10)点理智值(最多5点) 回合结束时，每有1名敌方单位理智值为-45点，下回合使全体友方单位获得1层攻击等级提升(最多3层)",
+   "icons": [
+    "icons/9175.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9176",
+   "name": "袭来的浪潮",
+   "system": "沉沦",
+   "system_raw": "沉沦",
+   "tier": 4,
+   "price": 401,
+   "sin": "嫉妒",
+   "limited": "困难合成",
+   "limited_synth": true,
+   "effect": "回合开始时，若拥有增加沉沦／4=负面强度，施加沉沦／4=负面层数或施加特殊沉沦的攻击技能的友方单位不低于5名，则在本场战斗期间触发该效果。(不包括E.G.O技能，不包括待命人员) 回合开始时，随机对1名敌方单位施加1层逆流／4=负面 击杀带有逆流／4=负面的敌方单位时，在下回合开始时将其逆流／4=负面层数施加给逆流／4=负面层数最高但未达到最大值的1名敌方单位 增加沉沦／4=负面强度，施加沉沦／4=负面层数或施加特殊沉沦的技能命中敌方单位并对其造成体力伤害时，在回合结束时使其",
+   "icons": [
+    "icons/9176.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9177",
+   "name": "某日的记忆",
+   "system": "呼吸",
+   "system_raw": "呼吸法",
+   "tier": 2,
+   "price": 213,
+   "sin": "忧郁",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "拥有增加呼吸法强度或获得呼吸法层数的技能(不包括E.G.O技能)的友方单位的3技能最终威力+2",
+   "icons": [
+    "icons/9177.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9178",
+   "name": "天使所私",
+   "system": "呼吸",
+   "system_raw": "呼吸法",
+   "tier": 2,
+   "price": 211,
+   "sin": "傲慢",
+   "limited": "困难",
+   "limited_synth": false,
+   "effect": "回合结束时，呼吸法强度高于20级的友方单位消耗1级呼吸法强度并获得1层呼吸法",
+   "icons": [
+    "icons/9178.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9179",
+   "name": "追忆",
+   "system": "呼吸",
+   "system_raw": "呼吸法",
+   "tier": 3,
+   "price": 261,
+   "sin": "忧郁",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "回合开始时，若拥有增加呼吸法强度或获得呼吸法层数的攻击技能的友方单位不低于5名，则在本场战斗期间触发该效果。(不包括E.G.O技能，不包括待命人员) 使拥有增加呼吸法强度或获得呼吸法层数的技能(不包括E.G.O技能)的友方单位3技能的加算硬币威力+1。 - 减算硬币技能改为基础威力+(4/硬币数)，而非加算硬币威力(最少1点，向下取整) 战斗开始时，随机使1名友方单位增加3级呼吸法强度(优先选取拥有增加呼吸法强度或获得呼吸法层数的攻击技能的友方单位)。优先选取拥有忧郁攻击技能",
+   "icons": [
+    "icons/9179.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9180",
+   "name": "桶装烈酒",
+   "system": "呼吸",
+   "system_raw": "呼吸法",
+   "tier": 4,
+   "price": 402,
+   "sin": "傲慢",
+   "limited": "困难合成",
+   "limited_synth": true,
+   "effect": "回合开始时，若拥有增加呼吸法强度或获得呼吸法层数的攻击技能的友方单位不低于5名，则在本场战斗期间触发该效果。(不包括E.G.O技能，不包括待命人员) 回合结束时，呼吸法强度高于20级的友方单位消耗1级呼吸法强度并获得1层呼吸法 回合结束时，使呼吸法强度最高的1名友方单位与呼吸法层数最高的1名友方单位获得2层迅捷与1层攻击等级提升(可能重复使1名友方单位获得) ",
+   "icons": [
+    "icons/9180.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9181",
+   "name": "微缩电线杆",
+   "system": "充能",
+   "system_raw": "充能",
+   "tier": 2,
+   "price": 205,
+   "sin": "傲慢",
+   "limited": "困难",
+   "limited_synth": false,
+   "effect": "消耗自身不低于7层充能的技能攻击后，若击杀目标，则使自身获得(该技能消耗的充能层数/4)层充能",
+   "icons": [
+    "icons/9181.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9182",
+   "name": "1B型八角螺栓",
+   "system": "充能",
+   "system_raw": "充能",
+   "tier": 2,
+   "price": 198,
+   "sin": "怠惰",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "回合开始时，若拥有获得充能层数或特殊充能的攻击技能的友方单位不低于5名，则在本场战斗期间触发该效果。(不包括E.G.O技能，不包括待命人员) 回合开始时，使全体友方单位获得(其充能层数之和/10)层伤害强化(最多2层，向上取整；包括特殊充能) 回合结束时，使未带有充能力场的友方单位获得1层充能力场。 每当1名友方单位累计消耗20层充能时，使其增加1级充能强度。(每场战斗每名友方单位最多2次，不包括固定强度的特殊充能)",
+   "icons": [
+    "icons/9182.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9183",
+   "name": "绝缘子",
+   "system": "充能",
+   "system_raw": "充能",
+   "tier": 3,
+   "price": 254,
+   "sin": "色欲",
+   "limited": "困难合成",
+   "limited_synth": true,
+   "effect": "回合开始时，若拥有获得充能层数或特殊充能的攻击技能的友方单位不低于5名，则在本场战斗期间触发该效果。(不包括E.G.O技能，不包括待命人员) 消耗自身的充能层数的技能攻击后，若击杀目标，则使自身获得(该技能消耗的充能层数/3)层充能 回合开始时，若自身的充能层数低于3层，则使自身获得3层充能。回合开始时，若自身的充能层数不低于3层，则使自身获得1层伤害强化。",
+   "icons": [
+    "icons/9183.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9184",
+   "name": "第五类永动机",
+   "system": "充能",
+   "system_raw": "充能",
+   "tier": 4,
+   "price": 410,
+   "sin": "色欲",
+   "limited": "困难合成",
+   "limited_synth": true,
+   "effect": "回合开始时，若拥有获得充能层数或特殊充能的攻击技能的友方单位不低于5名，则在本场战斗期间触发该效果。(不包括E.G.O技能，不包括待命人员) 回合开始时，若自身的充能层数低于3层，则使自身获得5层充能。回合开始时，若自身的充能层数不低于5层，则使自身的最小与最大速度值+2并获得1层强壮与2层伤害强化。(包括特殊充能) ",
+   "icons": [
+    "icons/9184.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9185",
+   "name": "返利礼券",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 2,
+   "price": 200,
+   "sin": "暴怒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "在商店进行强化时，有20%概率返还消耗的经费。",
+   "icons": [
+    "icons/9185.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9186",
+   "name": "新品小册",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 2,
+   "price": 200,
+   "sin": "色欲",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "在商店进行刷新时，有20%概率返还消耗的经费。",
+   "icons": [
+    "icons/9186.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9187",
+   "name": "特别目录",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 2,
+   "price": 200,
+   "sin": "怠惰",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "遭遇战奖励卡选择数+1",
+   "icons": [
+    "icons/9187.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9188",
+   "name": "预约优惠券",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 3,
+   "price": 250,
+   "sin": "暴食",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "商店一般刷新所需经费减少30%",
+   "icons": [
+    "icons/9188.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9189",
+   "name": "翻新的商品",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 3,
+   "price": 250,
+   "sin": "忧郁",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "商店强化E.G.O饰品所需经费减少30%",
+   "icons": [
+    "icons/9189.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9190",
+   "name": "试用计划指南",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 3,
+   "price": 250,
+   "sin": "傲慢",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "商店技能替换所需经费减少30%(不包括技能观测的消耗)",
+   "icons": [
+    "icons/9190.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9191",
+   "name": "声望卡",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 3,
+   "price": 250,
+   "sin": "嫉妒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "商店购买E.G.O饰品所需经费减少30%",
+   "icons": [
+    "icons/9191.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9192",
+   "name": "重叠的创可贴",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 1,
+   "price": 150,
+   "sin": "忧郁",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "回合结束时，使带有流血／4=负面且现存体力最低的1名友方单位恢复其体力上限5%的体力。",
+   "icons": [
+    "icons/9192.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9193",
+   "name": "磨损的砥石",
+   "system": "斩击",
+   "system_raw": "斩击",
+   "tier": 1,
+   "price": 148,
+   "sin": "嫉妒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "[第3顺位友方单位专属] 斩击技能的攻击等级+(该友方单位拥有的斩击基本攻击技能数)(同技能不重复计数，最多+3)。 攻击斩击抗性为脆弱(抗性高于1.0，陷入混乱的单位不计入)的敌方单位时，造成的斩击伤害+(5+目标的斩击抗性×10)%(最多+25%)。",
+   "icons": [
+    "icons/9193.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9194",
+   "name": "拐杖短剑",
+   "system": "斩击",
+   "system_raw": "斩击",
+   "tier": 2,
+   "price": 207,
+   "sin": "暴食",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "斩击基础攻击技能拼点胜利时，下回合对目标施加2层防御等级降低／4=负面。(每回合每名友方单位最多1次，不会对同一名敌方单位叠加) - 对于属于Seven协会的友方单位，该效果同样适用于突刺与打击基础攻击技能 关卡开始时，使属于Seven协会的友方单位获得(除自身外属于Seven协会的友方单位数/2)层拼点威力提升。(向下取整，最多2层)",
+   "icons": [
+    "icons/9194.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9195",
+   "name": "云纹鹤颈瓶",
+   "system": "斩击",
+   "system_raw": "斩击",
+   "tier": 3,
+   "price": 264,
+   "sin": "暴食",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "斩击1技能的拼点威力+1，命中时对目标施加2层攻击等级降低／4=负面。 - 对于属于黑云会的友方单位，该效果同样适用于所有斩击基础攻击技能 回合开始时，使属于黑云会的友方单位获得1层威力提升，基础攻击技能命中并增加流血／4=负面强度或施加流血／4=负面层数时，使自身增加1级呼吸法强度(每回合每名友方单位最多4次)。",
+   "icons": [
+    "icons/9195.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9196",
+   "name": "破碎的大剑",
+   "system": "斩击",
+   "system_raw": "斩击",
+   "tier": 4,
+   "price": 420,
+   "sin": "忧郁",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "斩击基础攻击技能的拼点威力+2。战斗开始时，本回合除自身以外每有1名友方单位使用了斩击基础攻击技能，使自身获得1层攻击等级提升。(最多3层) 回合开始时，使拥有的基础攻击技能全部为斩击技能的友方单位获得2层斩击伤害强化。(不包括强化技能或需要特殊条件的技能) 使用防御技能(不包括强化防御)时，使自身获得1层守护与3层防御等级提升(每回合每名友方单位最多1次)。单个回合内，友方单位每因敌方单位的单目标攻击技能攻击并受到2次体力或护盾体力伤害，下回合使该友方单位获得1层防御等级提",
+   "icons": [
+    "icons/9196.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9197",
+   "name": "高弹性钢鞋",
+   "system": "突刺",
+   "system_raw": "突刺",
+   "tier": 1,
+   "price": 148,
+   "sin": "怠惰",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "[第3顺位友方单位专属] 突刺技能的攻击等级+(该友方单位拥有的突刺基本攻击技能数)(同技能不重复计数，最多+3)。 带有的迅捷层数不低于3层时，攻击敌方单位时造成的突刺伤害+(10+自身的迅捷层数×3)%(最多25%)。",
+   "icons": [
+    "icons/9197.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9198",
+   "name": "见证的羽饰",
+   "system": "突刺",
+   "system_raw": "突刺",
+   "tier": 2,
+   "price": 203,
+   "sin": "傲慢",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "突刺基础攻击技能拼点胜利后命中时，下回合对目标施加1层束缚／4=负面。(每回合每名友方单位最多1次，不会对同一名敌方单位叠加) - 对于属于Cinq协会的友方单位，下回合额外使自身获得1层迅捷(每回合每名友方单位最多1次) 属于Cinq协会的友方单位使用基础攻击技能与带有该单位施加的决斗宣告／4=负面或集中攻击／4=负面的敌方单位(若是异想体，则改为部位)拼点胜利后命中时，使该友方单位增加2级呼吸法强度(每回合每名友方单位最多1次)。",
+   "icons": [
+    "icons/9198.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9199",
+   "name": "磨破的衣袖",
+   "system": "突刺",
+   "system_raw": "突刺",
+   "tier": 3,
+   "price": 251,
+   "sin": "暴食",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "突刺2技能的攻击等级+2，硬币数不高于2枚的技能改为攻击等级+2，拼点威力+(2/硬币数)。 - 对于属于技术解放联盟的友方单位，该效果同样适用于所有突刺基础攻击技能 回合开始时，使属于技术解放联盟的友方单位获得(其带有的负面状态数)层攻击等级提升(最多3层)。",
+   "icons": [
+    "icons/9199.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9200",
+   "name": "决斗教材第三卷",
+   "system": "突刺",
+   "system_raw": "突刺",
+   "tier": 4,
+   "price": 407,
+   "sin": "色欲",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "突刺基础攻击技能的拼点威力+2。战斗开始时，本回合除自身以外每有1名友方单位使用了突刺基础攻击技能，使自身获得1层攻击等级提升。(最多3层) 回合开始时，使拥有的基础攻击技能全部为突刺技能的友方单位获得2层突刺伤害强化。(不包括强化技能或需要特殊条件的技能) 闪避技能的威力+2。 单个回合内，友方单位每闪避成功2次，下回合使该友方单位获得1层伤害强化(最多3层) 回合开始时，使属于Cinq协会的友方单位获得1层突刺威力提升与2层突刺伤害强化，属于Cinq协会的友方单位攻击命中",
+   "icons": [
+    "icons/9200.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9201",
+   "name": "次元分类回收箱",
+   "system": "打击",
+   "system_raw": "打击",
+   "tier": 1,
+   "price": 148,
+   "sin": "暴怒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "[第3顺位友方单位专属] 打击技能的攻击等级+(该友方单位拥有的打击基本攻击技能数)(同技能不重复计数，最多+3)。 使用技能攻击敌方单位时，若丢弃／4=特殊了其他技能，则使造成的打击伤害+(10+被丢弃技能的级别×5)%(以最高级别计算，最多+25%)。",
+   "icons": [
+    "icons/9201.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9202",
+   "name": "口袋助记卡",
+   "system": "打击",
+   "system_raw": "打击",
+   "tier": 2,
+   "price": 201,
+   "sin": "忧郁",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "打击基础攻击技能拼点胜利时，下回合对目标施加2层防御等级降低／4=负面。(每回合每名友方单位最多1次，不会对同一名敌方单位叠加) - 对于属于Dieci协会的友方单位，该效果同样适用于斩击与突刺基础攻击技能，并额外施加1层防御等级降低／4=负面 若属于Dieci协会的友方单位通过丢弃／4=特殊技能丢弃／4=特殊了自身的技能，则下回合开始时使其获得(被丢弃技能的级别)层攻击等级提升。(以最高级别计算，最多3层)",
+   "icons": [
+    "icons/9202.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9203",
+   "name": "次元知觉变体",
+   "system": "打击",
+   "system_raw": "打击",
+   "tier": 3,
+   "price": 250,
+   "sin": "怠惰",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "打击1技能与2技能的攻击等级+(硬币数-1)(最多+2) - 拥有丢弃 效果的技能改为攻击等级+(硬币数)(最多+4) 友方单位通过丢弃／4=特殊技能丢弃／4=特殊了自身的技能时，下回合使其获得1层伤害强化与(被丢弃技能的级别)层攻击等级提升(每回合每名友方单位最多1次，以最高级别计算，最多3层)。",
+   "icons": [
+    "icons/9203.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9204",
+   "name": "复仇账簿",
+   "system": "打击",
+   "system_raw": "打击",
+   "tier": 4,
+   "price": 416,
+   "sin": "嫉妒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "打击基础攻击技能的拼点威力+2。战斗开始时，本回合除自身以外每有1名友方单位使用了打击基础攻击技能，使自身获得1层攻击等级提升。(最多3层) 回合开始时，使拥有的基础攻击技能全部为打击技能的友方单位获得2层打击伤害强化。(不包括强化技能或需要特殊条件的技能) 使用反击技能(不包括强化反击)时，使自身获得体力上限7.5%的护盾并使该技能造成的伤害+20%。使用反击技能时，自身不会因受到伤害而陷入混乱(每场战斗每名友方单位最多1次)。 回合开始时，使属于中指的友方单位获得1层打击",
+   "icons": [
+    "icons/9204.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9205",
+   "name": "全血烧瓶",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 2,
+   "price": 199,
+   "sin": "色欲",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "击杀敌方单位时，获得(其体力上限/10)层血宴／4=特殊(最多50层) 回合结束时，若本回合有友方单位阵亡，则下回合使全体友方单位获得2层强壮",
+   "icons": [
+    "icons/9205.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9206",
+   "name": "血香降临",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 3,
+   "price": 251,
+   "sin": "色欲",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "战斗开始前体力最低的1名友方单位的施加流血／4=负面或特殊流血的攻击技能命中时，使其恢复体力上限3%的体力(每回合最多2次) 使用施加流血／4=负面或特殊流血的技能与带有流血／4=负面或特殊流血的敌方单位进行拼点时，使该技能的拼点威力+1 - 若拥有施加流血／4=负面或特殊流血的攻击技能的友方单位不低于5名，则改为拼点威力+1，造成的伤害+10%(包括编队中全体单位) - 若不低于10名，则改为拼点威力+2，造成的伤害+15%",
+   "icons": [
+    "icons/9206.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9207",
+   "name": "概率与选择",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 4,
+   "price": 396,
+   "sin": "暴食",
+   "limited": "特殊事件",
+   "limited_synth": false,
+   "effect": "随机使最左侧行动槽装备的E.G.O技能造成的伤害-50%或+150%(每回合最多1次)",
+   "icons": [
+    "icons/9207.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9208",
+   "name": "纠缠的缘分",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 4,
+   "price": 396,
+   "sin": "色欲",
+   "limited": "解放的暴怒，束缚的色欲，停滞的怠惰，漫溢的暴食，沉溺的忧郁，自以为是的傲慢，凄惨的嫉妒",
+   "limited_synth": false,
+   "effect": "战斗开始时，若完全共鸣数不低于7，则本回合使全体友方单位的最终威力+5(每场战斗最多1次)",
+   "icons": [
+    "icons/9208.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9209",
+   "name": "献给热爱都市的你",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 4,
+   "price": 400,
+   "sin": "傲慢",
+   "limited": "虚张声势的傲慢，永劫的枷锁",
+   "limited_synth": false,
+   "effect": "若友方单位受到攻击时现存体力低于30%，则下回合使其恢复80%的体力并使其他友方单位恢复40%的体力(每场战斗最多1次) - 超过体力上限的溢出恢复量改为获得相应的护盾 - 若通过该效果恢复了不低于50点体力，则使该友方单位获得3层攻击等级提升并对其施加3层防御等级降低／4=负面",
+   "icons": [
+    "icons/9209.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9210",
+   "name": "嫩肉锤",
+   "system": "打击",
+   "system_raw": "打击",
+   "tier": 1,
+   "price": 155,
+   "sin": "嫉妒",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "[第4顺位友方单位专属] 若自身拥有不低于2个打击攻击技能，则回合开始时使自身获得1层拼点威力提升",
+   "icons": [
+    "icons/9210.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9211",
+   "name": "乌云",
+   "system": "沉沦",
+   "system_raw": "沉沦",
+   "tier": 4,
+   "price": 404,
+   "sin": "忧郁",
+   "limited": "沉溺的忧郁，沉沦泛滥",
+   "limited_synth": false,
+   "effect": "回合开始时，若全体敌方单位的沉沦／4=负面强度与沉沦／4=负面层数之和不低于30点，则触发以下效果 - 增加沉沦／4=负面强度或施加沉沦／4=负面层数的技能的最终威力+1(包括特殊沉沦，不包括E.G.O技能) - 若拥有增加沉沦／4=负面强度，施加沉沦／4=负面层数或施加特殊沉沦的攻击技能的友方单位不低于6名，则使额外增加沉沦／4=负面强度或施加沉沦／4=负面层数的技能造成的伤害+20%(包括特殊沉沦与待命人员，不包括E.G.O技能) · 若目标的理智值为-45点，则使造成的",
+   "icons": [
+    "icons/9211.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9212",
+   "name": "万恶之终结",
+   "system": "呼吸",
+   "system_raw": "呼吸法",
+   "tier": 4,
+   "price": 399,
+   "sin": "傲慢",
+   "limited": "伏行深渊合成",
+   "limited_synth": true,
+   "effect": "若属于裴廓德号的友方单位不低于3名，则触发该效果(包括待命人员) 攻击技能命中带有流血／4=负面或特殊流血的敌方单位时，使自身增加3级呼吸法强度或获得2层呼吸法(每回合每名友方单位最多3次) 技能命中并触发暴击时，以80%的概率在下回合使自身获得1层突刺威力提升(每回合每名友方单位最多2次，包括E.G.O技能与反击技能) - 若该友方单位属于裴廓德号，则下回合使其额外获得1层加算硬币强化(每回合每名友方单位最多1次)",
+   "icons": [
+    "icons/9212.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9213",
+   "name": "微型摩天轮",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 4,
+   "price": 402,
+   "sin": "色欲",
+   "limited": "梦之终焉合成，重新开园的拉·曼却领合成，无尽的游行合成",
+   "limited_synth": true,
+   "effect": "使全体属于血魔的友方单位基础技能的硬币威力+1，自身技能造成的伤害+(自身的消耗血宴总数／4=特殊/10)% 回合结束时，使带有流血／4=负面的友方单位中现存体力最低的2名友方单位恢复其体力上限5%的体力并在下回合使其获得10层摇曳血魔（我方）／摇曳【血魔】／3=摇曳（血魔） 击杀敌方单位时，获得(其本体体力上限/10)层血宴／4=特殊(最多50层) 回合结束时，若本回合有友方单位阵亡，则下回合使全体友方单位获得2层强壮",
+   "icons": [
+    "icons/9213.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9214",
+   "name": "加热锤",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 3,
+   "price": 248,
+   "sin": "色欲",
+   "limited": "教材",
+   "limited_synth": false,
+   "effect": "若敌方单位带有震颤-灼热／4=负面，则触发以下效果 - 基础技能命中时，使其增加1级烧伤／4=负面强度(每个技能最多3次) - 基础技能命中时，若其震颤-灼热／4=负面强度不低于15级，则对其施加1层烧伤／4=负面(每个技能最多2次) - 其每带有3级烧伤／4=负面，使其受到震颤引爆／4=负面时造成的混乱阈值前移量+1%(最多+15%)",
+   "icons": [
+    "icons/9214.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9215",
+   "name": "红领带",
+   "system": "烧伤",
+   "system_raw": "烧伤",
+   "tier": 3,
+   "price": 250,
+   "sin": "暴怒",
+   "limited": "教材",
+   "limited_synth": false,
+   "effect": "使增加烧伤／4=负面强度，施加烧伤／4=负面层数或施加特殊烧伤的3技能拼点威力+2，造成的伤害+30%",
+   "icons": [
+    "icons/9215.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9216",
+   "name": "制式服装-六协会",
+   "system": "烧伤",
+   "system_raw": "烧伤",
+   "tier": 4,
+   "price": 398,
+   "sin": "暴怒",
+   "limited": "教材合成",
+   "limited_synth": true,
+   "effect": "回合开始时，若拥有增加烧伤／4=负面强度，施加烧伤／4=负面层数或施加特殊烧伤的攻击技能的友方单位不低于5名，则在本场战斗期间触发该效果(不包括E.G.O技能，不包括待命人员) 属于六协会的友方单位基础攻击技能的加算硬币威力+2(减算硬币技能改为基础威力+(8/硬币数)(最少+1，向下取整)) 增加烧伤／4=负面强度，施加烧伤／4=负面层数或施加特殊烧伤的3技能以外的技能造成的伤害+20%(包括E.G.O技能) 增加烧伤／4=负面强度，施加烧伤／4=负面层数或施加特殊烧伤的3",
+   "icons": [
+    "icons/9216.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9217",
+   "name": "某人的终端",
+   "system": "沉沦",
+   "system_raw": "沉沦",
+   "tier": 3,
+   "price": 252,
+   "sin": "傲慢",
+   "limited": "无割舍者",
+   "limited_synth": false,
+   "effect": "攻击结束时，若指令对象／4=特殊阵亡，则使击杀指令对象／4=特殊的友方单位在下回合获得1层忧郁威力提升；随机对1名存活的敌方单位施加3层沉沦／4=负面(每回合最多1次) - 若击杀指令对象／4=特殊的友方单位属于食指，则改为下回合获得1层强壮，而非忧郁威力提升(每回合最多1次)",
+   "icons": [
+    "icons/9217.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9218",
+   "name": "指令的庇护",
+   "system": "呼吸",
+   "system_raw": "呼吸法",
+   "tier": 3,
+   "price": 250,
+   "sin": "忧郁",
+   "limited": "无割舍者",
+   "limited_synth": false,
+   "effect": "上回合若通过技能效果增加沉沦／4=负面强度，施加沉沦／4=负面层数或施加特殊沉沦，则回合开始时使自身增加3级呼吸法强度并获得2层呼吸法(每回合每名友方单位最多1次) 本场战斗中，若有友方单位通过该效果获得了3次呼吸法，则从下回合起，使其暴击时造成的伤害+30%",
+   "icons": [
+    "icons/9218.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9219",
+   "name": "万能工具",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 3,
+   "price": 248,
+   "sin": "忧郁",
+   "limited": "无割舍者",
+   "limited_synth": false,
+   "effect": "相同攻击类型的技能命中敌方单位12次时，使其对应类型的物理抗性+0.1(若是异想体，则改为所有部位，每场战斗每个敌方单位最多3次，该效果不会使敌方单位的抗性高于2.0)",
+   "icons": [
+    "icons/9219.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9220",
+   "name": "被盗的收尾人杂志",
+   "system": "打击",
+   "system_raw": "打击",
+   "tier": 3,
+   "price": 247,
+   "sin": "嫉妒",
+   "limited": "魅惑、彷徨、猜疑",
+   "limited_synth": false,
+   "effect": "回合开始时，使自身获得1层打击威力提升 若激活嫉妒完全共鸣，则战斗开始时使自身获得1层打击伤害强化 若属于中指的友方单位不低于4名，则关卡开始时随机对1名敌方单位施加报复对象／4=负面",
+   "icons": [
+    "icons/9220.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9221",
+   "name": "热丝武器",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 3,
+   "price": 247,
+   "sin": "色欲",
+   "limited": "魅惑、彷徨、猜疑",
+   "limited_synth": false,
+   "effect": "嫉妒技能或反击技能命中时，对目标施加1层流血／4=负面或1层烧伤／4=负面(每回合最多3次) 战斗中，敌方单位的流血／4=负面层数降至1层以下时，若其烧伤／4=负面层数不低于2层，则改为减少烧伤／4=负面层数而非流血／4=负面层数(每回合最多3次)",
+   "icons": [
+    "icons/9221.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9222",
+   "name": "空白画布",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 2,
+   "price": 200,
+   "sin": "色欲",
+   "limited": "刀与作品",
+   "limited_synth": false,
+   "effect": "加算硬币攻击技能命中流血／4=负面强度不低于15级的敌方单位时，使自身恢复3点理智值(每回合每名友方单位最多1次) - 若自身或该敌方单位带有的负面状态不少于3种，则改为恢复6点理智值",
+   "icons": [
+    "icons/9222.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9223",
+   "name": "凡作",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 2,
+   "price": 200,
+   "sin": "色欲",
+   "limited": "刀与作品",
+   "limited_synth": false,
+   "effect": "使属于环指的友方单位获得灵感 带有灵感且属于环指的友方单位的色欲或斩击技能命中敌方单位时，下回合对该敌方单位施加探究对象／4=特殊 - 若敌方单位带有探究对象／4=特殊，则使其探究对象／4=特殊转化为绘画材料／4=负面 带有灵感且属于环指的友方单位击杀带有绘画材料／4=负面的敌方单位时，下回合使该友方单位获得1层加算硬币强化(每回合最多1次)",
+   "icons": [
+    "icons/9223.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9224",
+   "name": "杰作",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 4,
+   "price": 404,
+   "sin": "色欲",
+   "limited": "刀与作品合成",
+   "limited_synth": true,
+   "effect": "使属于环指的人格获得灵感 带有灵感且属于环指的人格的攻击技能命中敌方单位时，对该敌方单位施加探究对象／4=特殊 - 若敌方单位带有探究对象／4=特殊，则使其探究对象／4=特殊转化为绘画材料／4=负面 带有灵感且属于环指的人格击杀带有绘画材料／4=负面的敌方单位时， 使该人格失去灵感并获得卓越的美感",
+   "icons": [
+    "icons/9224.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9225",
+   "name": "蜘蛛网",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 1,
+   "price": 151,
+   "sin": "傲慢",
+   "limited": "刀与作品",
+   "limited_synth": false,
+   "effect": "使用守备技能时，下回合使自身3技能造成的伤害+10%(每回合最多1次)",
+   "icons": [
+    "icons/9225.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9226",
+   "name": "某人的青刀",
+   "system": "呼吸",
+   "system_raw": "呼吸法",
+   "tier": 2,
+   "price": 199,
+   "sin": "忧郁",
+   "limited": "刀与作品",
+   "limited_synth": false,
+   "effect": "战斗开始时，使带有护盾的友方单位获得1层暴击伤害强化 友方单位的技能暴击命中时，下回合使该友方单位在当回合获得(自身的呼吸法强度/5)点护盾(最多15点)",
+   "icons": [
+    "icons/9226.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9227",
+   "name": "寄宿鬼气的环刀",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 1,
+   "price": 149,
+   "sin": "傲慢",
+   "limited": "诅咒事件",
+   "limited_synth": false,
+   "effect": "本E.G.O饰品在6场战斗胜利后转化 全体友方单位受到的伤害+20%，拼点威力-1",
+   "icons": [
+    "icons/9227.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9228",
+   "name": "人剑合一",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 3,
+   "price": 250,
+   "sin": "傲慢",
+   "limited": "诅咒事件",
+   "limited_synth": false,
+   "effect": "全体友方单位造成的伤害+25%",
+   "icons": [
+    "icons/9228.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9229",
+   "name": "褪色的护手",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 1,
+   "price": 149,
+   "sin": "怠惰",
+   "limited": "诅咒事件",
+   "limited_synth": false,
+   "effect": "本E.G.O饰品在6场战斗胜利后转化 全体友方单位的最小与最大速度值-5(该效果不会使速度值低于1)",
+   "icons": [
+    "icons/9229.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9230",
+   "name": "黄金时间",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 3,
+   "price": 250,
+   "sin": "怠惰",
+   "limited": "诅咒事件",
+   "limited_synth": false,
+   "effect": "全体友方单位的最小与最大速度值+3 若目标的速度值低于自身至少4点，则使自身技能的最终威力+2 攻击命中敌方单位时，下回合对其施加1层束缚 (每回合最多4次)",
+   "icons": [
+    "icons/9230.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9231",
+   "name": "那一日的记录",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 1,
+   "price": 149,
+   "sin": "忧郁",
+   "limited": "诅咒事件",
+   "limited_synth": false,
+   "effect": "本E.G.O饰品在6场战斗胜利后转化 回合开始时，随机使1名未陷入混乱的友方单位陷入强制混乱",
+   "icons": [
+    "icons/9231.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9232",
+   "name": "可能性",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 3,
+   "price": 250,
+   "sin": "忧郁",
+   "limited": "诅咒事件",
+   "limited_synth": false,
+   "effect": "因受到伤害而陷入混乱时，解除自身的混乱。使自身获得自身体力上限50%的护盾，随机解除自身带有的1种可解除的负面状态 (不包括强制混乱，每场战斗最多2次) 触发以上效果后，下回合开始时使自身增加20级呼吸法强度(每回合最多1次)",
+   "icons": [
+    "icons/9232.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9233",
+   "name": "夹杂着噪音的对讲机",
+   "system": "沉沦",
+   "system_raw": "沉沦",
+   "tier": 3,
+   "price": 251,
+   "sin": "忧郁",
+   "limited": "琥珀色的黄昏",
+   "limited_synth": false,
+   "effect": "使用获得或消耗弹药／4=特殊的技能时，下回合使自身获得1层迅捷与2层攻击等级提升(每回合每名友方单位最多1次) - 增加沉沦／4=负面强度，施加沉沦／4=负面层数与施加特殊沉沦的技能造成的伤害+(20/硬币数)%",
+   "icons": [
+    "icons/9233.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9234",
+   "name": "喙形项链",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 3,
+   "price": 249,
+   "sin": "色欲",
+   "limited": "琥珀色的黄昏",
+   "limited_synth": false,
+   "effect": "使用获得或消耗弹药／4=特殊的技能时，下回合使自身获得1层迅捷与1层强壮(每回合每名友方单位最多1次) - 增加流血／4=负面强度，施加流血／4=负面层数与施加特殊流血的技能造成的伤害+(20/硬币数)%",
+   "icons": [
+    "icons/9234.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9235",
+   "name": "亡命之徒",
+   "system": "突刺",
+   "system_raw": "突刺",
+   "tier": 4,
+   "price": 400,
+   "sin": "傲慢",
+   "limited": "琥珀色的黄昏合成",
+   "limited_synth": true,
+   "effect": "根据编入的拥有获得或消耗弹药／4=特殊的攻击技能的友方单位数，相应强化本饰品效果(不包括E.G.O技能，包括编队中全体单位) - 不低于2名 使用获得或消耗弹药／4=特殊的技能时，下回合使自身获得2层迅捷与4层攻击等级提升(每回合每名友方单位最多1次) - 不低于5名 获得或消耗弹药／4=特殊的友方单位使用的技能拼点威力+1，造成的伤害+10% 获得或消耗弹药／4=特殊的技能造成的伤害+(100/硬币数)%",
+   "icons": [
+    "icons/9235.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9236",
+   "name": "泛音",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 3,
+   "price": 196,
+   "sin": "色欲",
+   "limited": "琥珀色的黄昏",
+   "limited_synth": false,
+   "effect": "本回合友方单位或敌方单位阵亡时，下回合对全体单位施加1层易损／4=负面(每个波次最多1次) - 触发该效果的下回合友方单位拼点胜利时，使全体友方单位的易损／4=负面层数减少1层，并使全体敌方单位增加4级流血／4=负面强度并对全体敌方单位施加2层流血／4=负面(每回合最多1次)",
+   "icons": [
+    "icons/9236.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9237",
+   "name": "行进贝斯",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 2,
+   "price": 200,
+   "sin": "色欲",
+   "limited": "琥珀色的黄昏",
+   "limited_synth": false,
+   "effect": "[第3顺位友方单位专属] 回合开始时，使自身获得1层亢奋／4=特殊 攻击命中时，以25%的概率使自身与随机1名友方单位获得1层亢奋／4=特殊 - 若该技能为增加流血／4=负面或烧伤／4=负面强度，或施加流血／4=负面或烧伤／4=负面层数的技能(包括特殊关键词)，则改为以50%的概率获得",
+   "icons": [
+    "icons/9237.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9238",
+   "name": "粉红花瓣",
+   "system": "沉沦",
+   "system_raw": "沉沦",
+   "tier": 3,
+   "price": 250,
+   "sin": "傲慢",
+   "limited": "琥珀色的黄昏",
+   "limited_synth": false,
+   "effect": "友方单位增加沉沦／4=负面强度，施加沉沦／4=负面层数与施加特殊沉沦的技能命中敌方单位时，对该敌方单位施加1层粉红花瓣／4=负面 - 该敌方单位每带有5级沉沦／4=负面，对该敌方单位额外施加1层粉红花瓣／4=负面(最多4层)",
+   "icons": [
+    "icons/9238.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9239",
+   "name": "粉红花束",
+   "system": "沉沦",
+   "system_raw": "沉沦",
+   "tier": 4,
+   "price": 400,
+   "sin": "傲慢",
+   "limited": "琥珀色的黄昏合成",
+   "limited_synth": true,
+   "effect": "突刺技能命中敌方单位时，下回合使自身获得1层迅捷与1层突刺伤害强化(每回合每名友方单位最多2次) - 该技能击杀敌方单位时，下回合使自身额外获得1层迅捷与2层突刺伤害强化(每回合每名友方单位最多1次) 增加沉沦／4=负面强度，施加沉沦／4=负面层数与施加特殊沉沦的技能命中敌方单位时，对其施加2层粉红花瓣／4=负面 - 其每带有5级沉沦／4=负面强度，对其额外施加1层粉红花瓣／4=负面(最多4层) - 若其粉红花瓣／4=负面层数不低于10层，则攻击命中时使其增加2级震颤／4=负",
+   "icons": [
+    "icons/9239.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9240",
+   "name": "蜂王浆香水",
+   "system": "烧伤",
+   "system_raw": "烧伤",
+   "tier": 3,
+   "price": 250,
+   "sin": "暴怒",
+   "limited": "琥珀色的黄昏",
+   "limited_synth": false,
+   "effect": "[第6顺位友方单位专属] 关卡开始时，使自身获得信息素 受到带有烧伤／4=负面的敌方单位的伤害-15% 回合结束时，下回合对对自身造成的伤害最多的敌方单位(若是集中遭遇战，则改为部位)施加信息素标记／4=负面 - 若未受到来自敌方单位的伤害，则下回合随机对1名敌方单位(若是集中遭遇战，则改为部位)施加信息素标记／4=负面",
+   "icons": [
+    "icons/9240.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9241",
+   "name": "尚且温热的咖啡",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 3,
+   "price": 150,
+   "sin": "傲慢",
+   "limited": "琥珀色的黄昏事件",
+   "limited_synth": false,
+   "effect": "[第1顺位友方单位专属] 使用攻击技能的回合结束时，使自身恢复5点理智值 - 若自身理智值为最大值且属于脑叶公司，则下回合使自身获得1层加算硬币强化",
+   "icons": [
+    "icons/9241.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9242",
+   "name": "小凤玩偶",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 4,
+   "price": 600,
+   "sin": "色欲",
+   "limited": "凤·皇",
+   "limited_synth": false,
+   "effect": "通过阶层时使拥有的经费变为1.5倍 - 每拥有1个饰品，使自身造成的伤害+0.5%(当前+{0}%，最多+100%) - 每拥有20个饰品，回合开始时使自身获得1层强壮(当前获得{1}层，最多10层)",
+   "icons": [
+    "icons/9242.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9243",
+   "name": "试验提取：红艳煞",
+   "system": "烧伤",
+   "system_raw": "烧伤",
+   "tier": 3,
+   "price": 246,
+   "sin": "暴怒",
+   "limited": "LCB定期体检复刻",
+   "limited_synth": false,
+   "effect": "增加烧伤／4=负面强度，施加烧伤／4=负面层数或施加特殊烧伤的攻击技能造成的伤害+10% - 若该技能对自身施加烧伤／4=负面层数，则额外使该技能的拼点威力+1 - 自身每失去2%的体力，使造成的伤害额外+1%(最多+15%)",
+   "icons": [
+    "icons/9243.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9244",
+   "name": "试验提取：提灯",
+   "system": "破裂",
+   "system_raw": "破裂",
+   "tier": 3,
+   "price": 248,
+   "sin": "暴食",
+   "limited": "LCB定期体检复刻",
+   "limited_synth": false,
+   "effect": "增加破裂／4=负面强度或施加破裂／4=负面层数的攻击技能造成的伤害+10% - 若自身已失去体力不低于体力上限的20%，则额外使该技能的拼点威力+1 - 自身所有行动槽的挑衅值／4=特殊之和每有1点，使攻击技能造成的伤害+1%(最多+15%)",
+   "icons": [
+    "icons/9244.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9245",
+   "name": "变形提取：AEDD",
+   "system": "充能",
+   "system_raw": "充能",
+   "tier": 3,
+   "price": 250,
+   "sin": "嫉妒",
+   "limited": "LCB定期体检复刻",
+   "limited_synth": false,
+   "effect": "若自身本回合获得充能层数或特殊充能超出上限，则每溢出2层，下回合使自身获得1层攻击等级提升(每回合每名友方单位最多2层) - 拥有获得或消耗充能层数或特殊充能的基础技能的友方单位改为每回合每名友方单位最多6层 - 若自身带有高压外壳，则额外使自身增加1级充能强度(每场战斗最多1次)",
+   "icons": [
+    "icons/9245.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9246",
+   "name": "某人遗落的员工证",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 4,
+   "price": 392,
+   "sin": "暴怒",
+   "limited": "LCB定期体检复刻",
+   "limited_synth": false,
+   "effect": "属于边狱公司的友方单位获得以下效果 - 回合开始时获得(参战且属于边狱公司的友方单位数/3)层拼点威力提升(最多2层；向下取整) 属于LCE的友方单位获得以下效果 - 使自身造成的伤害+(参战且身着E.G.O装备的友方单位数×10)%(最多+30%) - 与自身属于同一阵营的友方单位阵亡时，获得所有属性的E.G.O资源各1个；本场战斗中，回合开始时使自身获得1层加算硬币强化并对自身施加1层减算硬币强化／4=负面(每场战斗每名友方单位最多2次)",
+   "icons": [
+    "icons/9246.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9248",
+   "name": "山茶花、眼镜和送达的信",
+   "system": "破裂",
+   "system_raw": "破裂",
+   "tier": 4,
+   "price": 401,
+   "sin": "怠惰",
+   "limited": "落花，无改变者合成",
+   "limited_synth": true,
+   "effect": "[第1、第2、第3顺位友方单位专属] 增加破裂／4=负面强度或施加破裂／4=负面层数的攻击技能拼点胜利时，使目标增加5级破裂／4=负面强度并对其施加3层破裂／4=负面(每回合每名友方单位最多1次) 与速度值低于自身的敌方单位拼点时，使自身的最终威力+1，造成的伤害+25%。 与带有攻击等级提升的敌方单位拼点胜利时，下回合使自身获得3层攻击等级提升并对拼点失败的敌方单位施加3层攻击等级降低／4=负面(每回合每名友方单位最多3次)",
+   "icons": [
+    "icons/9248.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9249",
+   "name": "小巧而精致的小提琴",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 4,
+   "price": 402,
+   "sin": "怠惰",
+   "limited": "去·海·边，宅邸的副产物合成",
+   "limited_synth": true,
+   "effect": "[第5、第6顺位友方单位专属] 使自身恢复技能造成体力伤害量10%的体力(每个技能最多20点) 拼点胜利时，使自身获得1层攻击等级提升与1层体力恢复提升(每回合每名友方单位最多2次) 使用技能时，使自身获得1层攻击等级提升与1层体力恢复提升(每回合每名友方单位最多2次) 打击技能造成的伤害+10% 拼点胜利的技能造成的伤害+(拼点次数×6)%(最多+30%)",
+   "icons": [
+    "icons/9249.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9250",
+   "name": "量产型K公司安瓿",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 4,
+   "price": 400,
+   "sin": "暴食",
+   "limited": "极限模式节点-紫色编码",
+   "limited_synth": false,
+   "effect": "[第1顺位人格专属] 关卡开始时，使自身获得1层紧急用K公司安瓿（镜牢）／2=紧急用K公司安瓿／3=紧急用K公司安瓿／4=特殊",
+   "icons": [
+    "icons/9250.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9251",
+   "name": "燃烧的命运",
+   "system": "烧伤",
+   "system_raw": "烧伤",
+   "tier": 4,
+   "price": 400,
+   "sin": "暴怒",
+   "limited": "极限模式节点-身负重担的人们",
+   "limited_synth": false,
+   "effect": "最大烧伤／4=负面强度+30  与带有烧伤／4=负面的目标拼点胜利时，触发其烧伤／4=负面1次，并使其烧伤／4=负面层数减少1层(每名人格最多1次)  对带有烧伤／4=负面的敌方单位使用技能时，使该技能增加(主要目标的烧伤／4=负面强度/10)级攻击等级(最多8级)",
+   "icons": [
+    "icons/9251.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9252",
+   "name": "钉与锤",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 4,
+   "price": 400,
+   "sin": "色欲",
+   "limited": "极限模式节点-1号线 : 疯狂",
+   "limited_synth": false,
+   "effect": "属于N公司狂信徒的友方单位基础威力+3 属于N公司狂信徒的人格获得狂信（我方）／2=狂信／3=狂信时，使全体属于N公司狂信徒的人格获得相应层数的狂信（我方）／2=狂信／3=狂信(每回合最多1次；包括自身) - 激活色欲完全共鸣时，令获得的狂信（我方）／2=狂信／3=狂信层数变为3倍",
+   "icons": [
+    "icons/9252.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9253",
+   "name": "旋转木马模型",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 4,
+   "price": 400,
+   "sin": "色欲",
+   "limited": "极限模式节点-充满祝福的嘉年华",
+   "limited_synth": false,
+   "effect": "首个回合开始时，获得300层血宴／4=特殊 令流血／4=负面效果生成的血宴／4=特殊变为2倍 使用消耗血宴／4=特殊的技能时，在该技能攻击后额外消耗相应层数的血宴／4=特殊 [属于拉·曼却领的人格专属] 属于拉·曼却领的人格参战时，根据人格触发以下效果 - 拉·曼却领 总督 堂吉诃德：获得15层硬血（我方）／2=硬血／3=硬血 - 拉·曼却领 公主 罗佳：获得15层绽放荆棘（我方）／2=绽放荆棘／3=绽放的荆棘",
+   "icons": [
+    "icons/9253.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9254",
+   "name": "再来一杯！",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 4,
+   "price": 400,
+   "sin": "怠惰",
+   "limited": "极限模式节点-精灵童话",
+   "limited_synth": false,
+   "effect": "消耗震颤／4=负面层数或充能层数的基础技能造成的伤害+20%(包括特殊充能，不包括固定强度的特殊充能) 通过基础技能消耗震颤／4=负面层数或充能层数时，该技能结束时对自身重新施加相当于消耗层数一半的震颤／4=负面层数或充能层数(最少1层，向下取整；包括特殊充能，不包括固定强度的特殊充能)",
+   "icons": [
+    "icons/9254.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9255",
+   "name": "拍手啪啪！",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 4,
+   "price": 400,
+   "sin": "忧郁",
+   "limited": "极限模式节点-血腥味",
+   "limited_synth": false,
+   "effect": "使敌方单位增加震颤／4=负面强度，对敌方单位施加震颤／4=负面层数或对敌方单位施加特殊震颤的基础技能拼点胜利时，随机使目标以以下的特殊震颤振幅纠缠／4=特殊(每回合最多1次) - 震颤-灼热／4=负面 - 震颤-大出血／4=负面 - 震颤-回响／4=负面 - 震颤-崩坏／4=负面 - 震颤-锁链（我方）／2=震颤-锁链／3=震颤-锁链／4=负面",
+   "icons": [
+    "icons/9255.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9256",
+   "name": "不完善的预知眼",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 4,
+   "price": 400,
+   "sin": "色欲",
+   "limited": "隐藏节点-蜘蛛巢的拇指",
+   "limited_synth": false,
+   "effect": "全体友方单位的加算硬币技能的硬币威力+(8/硬币数)，减算硬币技能的最终威力+(8/硬币数)(最少+1，包括E.G.O技能，向下取整) [第1顺位友方单位专属] - 进行拼点时，每次拼点使自身获得1层瞬间的预知，使目标增加2级震颤／4=负面强度与烧伤／4=负面强度(每个技能最多10次)",
+   "icons": [
+    "icons/9256.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9257",
+   "name": "遗落的神谕",
+   "system": "沉沦",
+   "system_raw": "沉沦",
+   "tier": 4,
+   "price": 400,
+   "sin": "忧郁",
+   "limited": "隐藏节点-蜘蛛巢的食指",
+   "limited_synth": false,
+   "effect": "全体友方单位的加算硬币技能的硬币威力+(8/硬币数)，减算硬币技能的最终威力+(8/硬币数)(最少+1，包括E.G.O技能，向下取整) 进行拼点时，目标的沉沦／4=负面强度与自身的呼吸法强度之和每有30级，使自身的拼点威力+1(最多+5) 不可摧毁的硬币／4=特殊造成的伤害+25% 受到不可摧毁的硬币／4=特殊的伤害-25% [属于食指的友方单位专属] - 战斗中首次登场时，使自身获得6层指令加护 · 若该友方单位可获得解放，则使其额外获得解放-II - 对带有指令对象／4=",
+   "icons": [
+    "icons/9257.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9258",
+   "name": "复仇账簿：附录",
+   "system": "打击",
+   "system_raw": "打击",
+   "tier": 4,
+   "price": 400,
+   "sin": "嫉妒",
+   "limited": "隐藏节点-蜘蛛巢的中指",
+   "limited_synth": false,
+   "effect": "全体友方单位的加算硬币技能的硬币威力+(8/硬币数)，减算硬币技能的最终威力+(8/硬币数)(最少+1，包括E.G.O技能，向下取整) 关卡开始时，每有1名属于中指的友方单位，使全体友方单位获得50点护盾(不包括待命人员，通过该效果获得的护盾不会在回合结束时解除) 属于中指的友方单位的嫉妒或打击基础技能攻击结束时，使其恢复造成体力伤害量10%的体力 - 若该技能为反击技能，则改为恢复造成体力伤害量20%的体力 - 超过体力上限的溢出恢复量改为获得相应的护盾(通过该效果获得的护",
+   "icons": [
+    "icons/9258.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9259",
+   "name": "化为作品的大师指环",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 4,
+   "price": 400,
+   "sin": "色欲",
+   "limited": "隐藏节点-蜘蛛巢的环指",
+   "limited_synth": false,
+   "effect": "全体友方单位的加算硬币技能的硬币威力+(8/硬币数)，减算硬币技能的最终威力+(8/硬币数)(最少+1，包括E.G.O技能，向下取整) 属于环指的友方单位使用基础攻击技能时，根据目标带有的负面状态数获得以下效果 - 不少于2种：拼点威力+2 - 不少于4种：造成的伤害+15% - 不少于6种：硬币效果增加的负面状态强度与施加的负面状态层数额外+1 - 不少于7种：基础威力+2 - 不少于8种：造成的伤害+35%",
+   "icons": [
+    "icons/9259.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9260",
+   "name": "作品：跃动",
+   "system": "充能",
+   "system_raw": "充能",
+   "tier": 3,
+   "price": 246,
+   "sin": "嫉妒",
+   "limited": "绞丝结线",
+   "limited_synth": false,
+   "effect": "若自身在一回合内通过基础技能消耗了不低于10层充能，则下回合使自身基础技能造成的伤害+20%(不包括固定强度的特殊充能) - 若消耗的充能为特殊充能，则下回合令自身增加的流血／4=负面强度与施加的流血／4=负面层数额外+1",
+   "icons": [
+    "icons/9260.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9261",
+   "name": "作品：野性",
+   "system": "沉沦",
+   "system_raw": "沉沦",
+   "tier": 3,
+   "price": 246,
+   "sin": "忧郁",
+   "limited": "绞丝结线",
+   "limited_synth": false,
+   "effect": "打击技能对理智值不高于15点或沉沦／4=负面强度不低于35级的敌方单位造成的伤害+20%(沉沦 强度以部位判定) - 若该打击技能为增加流血／4=负面强度，施加流血／4=负面层数或施加特殊流血的技能或忧郁技能，且该打击技能命中，则下回合使自身获得1层强壮(每回合每名单位最多1次)",
+   "icons": [
+    "icons/9261.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9262",
+   "name": "万物的骨架",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 2,
+   "price": 200,
+   "sin": "色欲",
+   "limited": "绞丝结线",
+   "limited_synth": false,
+   "effect": "属于环指的人格攻击后，对目标施加1层随机物理属性的抗性弱化(每回合最多2次) 属于环指的人格造成的伤害+10%",
+   "icons": [
+    "icons/9262.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9263",
+   "name": "杰作：进化的跃动",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 4,
+   "price": 402,
+   "sin": "色欲",
+   "limited": "绞丝结线合成",
+   "limited_synth": true,
+   "effect": "回合开始时，若属于环指的人格不低于2名，则触发该效果(以参战人员为基准) 属于环指 人体派的人格基础技能命中时，对目标施加1层斩击抗性弱化／4=负面(每个技能最多1次，每回合最多2次) 属于环指的人格造成的伤害+20% 回合开始时，若全体敌方单位的流血／4=负面强度总计不低于99级，则使属于环指 人体派的人格获得1层肉体美",
+   "icons": [
+    "icons/9263.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9264",
+   "name": "杰作：剥制的野性",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 4,
+   "price": 402,
+   "sin": "色欲",
+   "limited": "绞丝结线合成",
+   "limited_synth": true,
+   "effect": "回合开始时，若属于环指的人格不低于2名，则触发该效果(以参战人员为基准) 属于环指 野兽派的人格基础技能命中时，对目标施加1层打击抗性弱化／4=负面(每个技能最多1次，每回合最多2次) 属于环指的人格造成的伤害+20% 回合开始时，若全体敌方单位的流血／4=负面强度总计不低于99级，则使属于环指 野兽派的人格获得1层野性美",
+   "icons": [
+    "icons/9264.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9265",
+   "name": "中指式指虎",
+   "system": "打击",
+   "system_raw": "打击",
+   "tier": 3,
+   "price": 243,
+   "sin": "怠惰",
+   "limited": "绞丝结线",
+   "limited_synth": false,
+   "effect": "若敌方单位的打击抗性不高于1.5，则使其打击抗性+0.3",
+   "icons": [
+    "icons/9265.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9266",
+   "name": "空荡的鸟笼",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 2,
+   "price": 198,
+   "sin": "暴怒",
+   "limited": "绞丝结线",
+   "limited_synth": false,
+   "effect": "攻击容量不低于2的攻击技能攻击后，获得该技能对应属性的(该技能命中敌方单位次数/2)个E.G.O资源(向下取整，每个技能最多5个) 攻击容量不低于2的技能触发暴击后，在攻击后获得(触发暴击的硬币数)个持有量最少的E.G.O资源(最多3个)",
+   "icons": [
+    "icons/9266.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9267",
+   "name": "灼热的铜管",
+   "system": "烧伤",
+   "system_raw": "烧伤",
+   "tier": 4,
+   "price": 403,
+   "sin": "怠惰",
+   "limited": "解放的暴怒，盛火时节",
+   "limited_synth": false,
+   "effect": "最大烧伤／4=负面强度+11 战斗中首次增加的烧伤／4=负面强度变为3倍(每场战斗最多1次) 敌方单位受到烧伤／4=负面伤害时，对其造成相当于其烧伤／4=负面强度的暴怒伤害 增加烧伤／4=负面强度，施加烧伤／4=负面层数或施加特殊烧伤的技能造成的伤害+20%",
+   "icons": [
+    "icons/9267.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9268",
+   "name": "万物的本能",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 2,
+   "price": 200,
+   "sin": "色欲",
+   "limited": "绞丝结线",
+   "limited_synth": false,
+   "effect": "回合结束时，使属于环指的(带有流血／4=负面的敌方单位数)名人格在下回合获得1层随机罪孽属性的伤害强化(每回合每名人格最多1次；若是集中遭遇战，则以部位判定) 属于环指的人格造成的伤害+10%",
+   "icons": [
+    "icons/9268.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9269",
+   "name": "登场专用音响",
+   "system": "打击",
+   "system_raw": "打击",
+   "tier": 2,
+   "price": 204,
+   "sin": "嫉妒",
+   "limited": "深夜清扫复刻",
+   "limited_synth": false,
+   "effect": "打击技能命中时，使该友方单位恢复造成伤害量5%的体力 反击技能命中时，使自身恢复5点理智值(每回合每名人格最多2次)",
+   "icons": [
+    "icons/9269.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9270",
+   "name": "幼·兄登场",
+   "system": "打击",
+   "system_raw": "打击",
+   "tier": 4,
+   "price": 397,
+   "sin": "嫉妒",
+   "limited": "深夜清扫复刻合成",
+   "limited_synth": true,
+   "effect": "友方单位受到攻击时，使该友方单位获得3层攻击等级提升并对攻击者施加4层流血／4=负面(每个技能最多1次) 属于中指的人格使用的基础技能基础威力+1，造成的伤害+(30/硬币数)% - 回合开始时，若属于中指的人格不低于3名，则改为基础威力+1，造成的伤害+(60/硬币数)% - 若不低于5名，则改为基础威力+2，造成的伤害+(90/硬币数)% 打击技能命中时，使该友方单位恢复造成伤害量10%的体力 反击技能命中时，使自身恢复5点理智值(每回合每名人格最多2次) 回合结束时，若",
+   "icons": [
+    "icons/9270.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9271",
+   "name": "黑兽丸 - 卯",
+   "system": "破裂",
+   "system_raw": "破裂",
+   "tier": 2,
+   "price": 201,
+   "sin": "暴食",
+   "limited": "深夜清扫复刻",
+   "limited_synth": false,
+   "effect": "属于黑兽 - 卯的人格首次登场时，1回合内使其最小速度值固定为10(若最小速度值不低于10，则不会触发该效果) 自身带有脚力【卯】时，使自身基础技能的拼点威力+1，造成的伤害+10%",
+   "icons": [
+    "icons/9271.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9272",
+   "name": "暗中行动",
+   "system": "破裂",
+   "system_raw": "破裂",
+   "tier": 4,
+   "price": 404,
+   "sin": "暴食",
+   "limited": "深夜清扫复刻合成",
+   "limited_synth": true,
+   "effect": "属于黑兽 - 卯的人格首次登场时，3回合内使其最小速度值固定为10(若最小速度值不低于10，则不会触发该效果) 自身每带有1层脚力【卯】，使自身基础技能的拼点威力+1，造成的伤害+10% 施加咒杀【迅捷】／4=负面时，额外对未带有咒杀【迅捷】／4=负面的2名敌方单位施加(每回合最多1次，若是集中遭遇战，则改为以部位判定)",
+   "icons": [
+    "icons/9272.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9273",
+   "name": "赤红纠缠的蜘蛛巢",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 3,
+   "price": 250,
+   "sin": "暴怒",
+   "limited": "魅惑、彷徨、猜疑，教材，刀与作品，无割舍者",
+   "limited_synth": false,
+   "effect": "每有1名友方人格阵亡，使全体友方单位增加1级攻击等级与1级防御等级(最多10级) 编入蜘蛛巢之刃 良秀时，除蜘蛛巢之刃 良秀以外的人格阵亡时不会在通过关卡后复活(头目与隐藏节点) [第1顺位人格专属] 回合开始时，若除自身以外的全体友方单位均阵亡，则使自身获得撕裂而出之蝶／4=正面 [蜘蛛巢之刃 良秀专属] 自身在战斗中首次登场时，每有1名属于蜘蛛巢的友方人格阵亡，使自身获得5层地慧星刀（良秀）／2=地慧星刀／3=地慧星刀／4=特殊 每有2名属于蜘蛛巢的友方人格阵亡，使自身的",
+   "icons": [
+    "icons/9273.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9274",
+   "name": "捕绳",
+   "system": "呼吸",
+   "system_raw": "呼吸法",
+   "tier": 3,
+   "price": 247,
+   "sin": "傲慢",
+   "limited": "经验记忆",
+   "limited_synth": false,
+   "effect": "暴击命中敌方单位时，下回合对其施加1层束缚／4=负面(每回合最多2次) 技能命中带有束缚／4=负面的敌方单位时，使自身增加1级呼吸法强度(每回合每名人格最多2次) 回合开始时，对带有流血／4=负面的全体敌方单位施加层数相当于其束缚／4=负面层数的攻击等级降低／4=负面(最多5层) 回合开始时，若全体敌方单位(若是集中遭遇战，则改为以部位判定)均带有束缚／4=负面，则使全体友方单位增加3级呼吸法强度",
+   "icons": [
+    "icons/9274.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9275",
+   "name": "N公司定格小队的包",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 2,
+   "price": 199,
+   "sin": "色欲",
+   "limited": "经验记忆",
+   "limited_synth": false,
+   "effect": "增加流血／4=负面强度，施加流血／4=负面层数或施加特殊流血的技能命中敌方单位时，对其施加1层尖钉（我方）／2=尖钉／3=尖钉／4=负面(每个技能最多1次) 对带有尖钉（我方）／2=尖钉／3=尖钉／4=负面的敌方单位触发震颤引爆／4=负面时，下回合对其施加2层束缚／4=负面(每回合最多3次)",
+   "icons": [
+    "icons/9275.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9276",
+   "name": "白瓷砚滴",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 3,
+   "price": 251,
+   "sin": "暴食",
+   "limited": "经验记忆",
+   "limited_synth": false,
+   "effect": "友方人格获得援护防御／3=援护防御（新）／4=特殊时，使其获得2层伤害强化与2层守护 [第1顺位友方单位专属] 回合结束时，下回合使自身获得2层迅捷 若人格的速度值高于敌方单位，则速度值每相差1点，使该人格造成的伤害+3%(最多+30%)",
+   "icons": [
+    "icons/9276.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9277",
+   "name": "菖蒲剑",
+   "system": "斩击",
+   "system_raw": "斩击",
+   "tier": 2,
+   "price": 201,
+   "sin": "忧郁",
+   "limited": "经验记忆",
+   "limited_synth": false,
+   "effect": "若友方单位在本回合未受到敌方单位攻击，则下回合使该友方单位获得1层斩击伤害强化 友方单位受到敌方单位攻击时，使该友方单位增加4级呼吸法强度并在本回合与下回合中使该友方单位获得1层暴击伤害强化(每回合每名人格最多1次) - 对于属于剑契组的人格，本饰品的效果变为2倍",
+   "icons": [
+    "icons/9277.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9278",
+   "name": "粉碎的木制刑具",
+   "system": "斩击",
+   "system_raw": "斩击",
+   "tier": 2,
+   "price": 202,
+   "sin": "嫉妒",
+   "limited": "经验记忆",
+   "limited_synth": false,
+   "effect": "使用斩击技能命中敌方单位时，下回合对其施加1层防御等级降低／4=负面(每个技能最多2次) 友方单位攻击速度值低于自身的敌方单位时，速度值每相差1点，使该友方单位基础攻击技能造成的伤害+3%(最多+12%) - 若敌方单位带有束缚／4=负面，则使增加的伤害与其最大值变为2倍",
+   "icons": [
+    "icons/9278.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9279",
+   "name": "无纹的刀镡",
+   "system": "斩击",
+   "system_raw": "斩击",
+   "tier": 1,
+   "price": 146,
+   "sin": "怠惰",
+   "limited": "经验记忆",
+   "limited_synth": false,
+   "effect": "自身每带有1级呼吸法强度，使自身斩击技能造成的伤害+1%(最多+15%)",
+   "icons": [
+    "icons/9279.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9280",
+   "name": "本国剑谱",
+   "system": "斩击",
+   "system_raw": "斩击",
+   "tier": 4,
+   "price": 381,
+   "sin": "傲慢",
+   "limited": "经验记忆合成",
+   "limited_synth": true,
+   "effect": "若敌方单位的斩击抗性不高于1.5，则使其斩击抗性+0.3 斩击技能的攻击等级+2 攻击斩击抗性为脆弱(抗性超过1.0；不包括陷入混乱)的敌方单位时，使自身造成的斩击伤害+(5+目标的斩击抗性×10)%(最多+25%) 自身每带有1级呼吸法强度，使自身斩击技能造成的伤害+1.5%(最多+30%) 使不属于剑契组且属于S公司的人格中最先编入的1名人格视作属于剑契组的人格并使其在每回合获得本国剑-传授击法 回合开始时，若属于剑契组的人格不低于3名，则触发该效果(以参战人员为基准) ",
+   "icons": [
+    "icons/9280.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9282",
+   "name": "翼形蜡烛",
+   "system": "烧伤",
+   "system_raw": "烧伤",
+   "tier": 3,
+   "price": 250,
+   "sin": "暴怒",
+   "limited": "解放的暴怒，盛火时节",
+   "limited_synth": false,
+   "effect": "回合开始时，若属于黎明事务所的人格不低于3名，则触发该效果(以编队人员为基准) 首个回合开始时，使全体友方单位获得2层迎接黎明 战斗开始时，使黎明事务所 收尾人 辛克莱恢复10点理智值，该人格通过被动“不稳定的自我外壳”进入不稳定E.G.O::蜡翼状态的理智值条件改为不低于25点  [属于黎明事务所的人格专属] 基础技能攻击命中时，使目标增加2级烧伤／4=负面强度与2级震颤／4=负面强度(每个技能最多1次)",
+   "icons": [
+    "icons/9282.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9283",
+   "name": "奉纳的雪茄",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 4,
+   "price": 390,
+   "sin": "怠惰",
+   "limited": "教材",
+   "limited_synth": false,
+   "effect": "回合开始时，若属于拇指的人格不低于3名，则触发该效果(以参战人员为基准) 回合开始时，使属于拇指的人格获得1层加算硬币强化与2层伤害强化 每有1名属于拇指的人格，使全体属于拇指的人格获得1层攻击等级提升(最多4层) 目标每带有1级震颤-灼热／4=负面强度，使自身造成的伤害+1%(最多+20%) - 消耗弹药／4=特殊的技能造成的伤害额外+1%(最多+20%) - 属于拇指的人格造成的伤害额外+1%(最多+20%) ",
+   "icons": [
+    "icons/9283.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9403",
+   "name": "黑檀胸针",
+   "system": "破裂",
+   "system_raw": "破裂",
+   "tier": 2,
+   "price": 192,
+   "sin": "暴食",
+   "limited": "无归属者",
+   "limited_synth": false,
+   "effect": "关卡的首个回合开始时，使全体敌方单位增加2级破裂／4=负面强度并对其施加2层破裂／4=负面。 3回合内，回合结束时对全体敌方单位施加2层束缚／4=负面",
+   "icons": [
+    "icons/9403.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9404",
+   "name": "封装蛆虫",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 3,
+   "price": 246,
+   "sin": "暴食",
+   "limited": "无归属者",
+   "limited_synth": false,
+   "effect": "色欲或暴食攻击技能命中敌方单位(不包括E.G.O技能)时，对其施加2层蛆虫／4=负面  若该技能为增加流血／4=负面强度，施加流血／4=负面层数或施加特殊流血的技能，则改为对目标施加3层蛆虫／4=负面",
+   "icons": [
+    "icons/9404.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9407",
+   "name": "定制",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 2,
+   "price": 190,
+   "sin": "傲慢",
+   "limited": "自动工厂",
+   "limited_synth": false,
+   "effect": "[第3顺位友方单位专属] 关卡开始时，对自身施加3层震颤／4=负面。 回合开始时，使自身获得1层守护，1层伤害强化与1层威力提升。",
+   "icons": [
+    "icons/9407.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9408",
+   "name": "鬼附鞋",
+   "system": "沉沦",
+   "system_raw": "沉沦",
+   "tier": 2,
+   "price": 193,
+   "sin": "色欲",
+   "limited": "自动工厂",
+   "limited_synth": false,
+   "effect": "[第2顺位友方单位专属] 关卡开始时，对自身施加3层沉沦／4=负面。 回合开始时，使自身获得1层守护，1层伤害强化与1层威力提升。",
+   "icons": [
+    "icons/9408.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9409",
+   "name": "冰封的哀嚎",
+   "system": "沉沦",
+   "system_raw": "沉沦",
+   "tier": 2,
+   "price": 220,
+   "sin": "忧郁",
+   "limited": "无法去爱",
+   "limited_synth": false,
+   "effect": "回合开始时，适用于速度值最低的1名友方单位。 该单位拼点胜利或受到敌方单位攻击时，使目标增加3级沉沦／4=负面强度。",
+   "icons": [
+    "icons/9409.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9410",
+   "name": "霜冻足迹",
+   "system": "沉沦",
+   "system_raw": "沉沦",
+   "tier": 4,
+   "price": 424,
+   "sin": "忧郁",
+   "limited": "自动工厂，无法去爱合成",
+   "limited_synth": true,
+   "effect": "波次的首个回合开始时，对全体友方单位施加3层沉沦／4=负面，使全体敌方单位(若是异想体，则改为所有部位)增加4级沉沦／4=负面强度并对其施加8层沉沦／4=负面。 带有沉沦／4=负面的敌方单位拼点威力-2，受到该效果的敌方单位与友方单位拼点失败时，使该敌方单位增加2级沉沦／4=负面强度；攻击友方单位时，使该敌方单位增加3级沉沦／4=负面强度。",
+   "icons": [
+    "icons/9410.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9413",
+   "name": "钉与锤之书",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 2,
+   "price": 214,
+   "sin": "暴怒",
+   "limited": "信仰与侵蚀",
+   "limited_synth": false,
+   "effect": "友方单位增加流血／4=负面强度，施加流血／4=负面层数或施加特殊流血的技能拼点胜利时，对目标施加1~2层尖钉／4=负面。 若该友方单位属于N公司狂信徒，则回合开始时使其获得1层狂信（我方）／狂信。",
+   "icons": [
+    "icons/9413.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9414",
+   "name": "血红鬃毛",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 2,
+   "price": 203,
+   "sin": "色欲",
+   "limited": "信仰与侵蚀",
+   "limited_synth": false,
+   "effect": "适用于全体拥有暴怒或色欲攻击技能的友方单位。 回合结束时，若本回合自身未受到敌方攻击技能的伤害，则下回合使自身获得2层迅捷与2层忍耐。 回合结束时，若本回合自身受到过敌方攻击技能的伤害，则下回合对自身施加2层束缚／4=负面并使自身的拼点威力+2。",
+   "icons": [
+    "icons/9414.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9415",
+   "name": "污秽",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 2,
+   "price": 217,
+   "sin": "怠惰",
+   "limited": "未曾面对",
+   "limited_synth": false,
+   "effect": "友方单位通过流血／4=负面强度，施加流血／4=负面层数或施加特殊流血的技能攻击带有流血／4=负面的敌方单位时，使该友方单位对目标造成的伤害+15%。 若目标现存体力不高于33%，则改为造成的伤害+25%。",
+   "icons": [
+    "icons/9415.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9416",
+   "name": "完全性",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 4,
+   "price": 404,
+   "sin": "傲慢",
+   "limited": "信仰与侵蚀，未曾面对合成",
+   "limited_synth": true,
+   "effect": "友方单位增加流血／4=负面强度，施加流血／4=负面层数或施加特殊流血的技能拼点胜利时，对目标施加2~3层尖钉（我方）／2=尖钉／3=尖钉／4=负面  属于N公司狂信徒的友方单位对敌方单位造成的伤害+25%并在回合开始时获得1层狂信（我方）／狂信。若该友方单位的理智值为最大值或上回合色欲共鸣数不低于3，则额外使该友方单位获得3层伤害强化  属于N公司狂信徒的友方单位的最终威力+2，加算硬币威力+1，减算硬币威力-1，攻击技能施加的尖钉（我方）／2=尖钉／3=尖钉／4=负面层数额",
+   "icons": [
+    "icons/9416.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9419",
+   "name": "山茶花枝",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 3,
+   "price": 252,
+   "sin": "怠惰",
+   "limited": "落花",
+   "limited_synth": false,
+   "effect": "本场战斗中，1技能，2技能与3技能均使用1次后，下回合触发效果。 回合开始时，获得1层迅捷与1层基础威力提升。（最多叠加3次）",
+   "icons": [
+    "icons/9419.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9420",
+   "name": "万花筒",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 3,
+   "price": 261,
+   "sin": "暴怒",
+   "limited": "落花",
+   "limited_synth": false,
+   "effect": "回合开始时，若有与自身属于同一阵营的友方单位，则获得层数相当于除自身以外属于同一阵营的友方单位数的攻击等级提升（最多4层） 属于技术解放联盟的友方单位拼点威力+1",
+   "icons": [
+    "icons/9420.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9423",
+   "name": "破碎的眼镜",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 2,
+   "price": 218,
+   "sin": "忧郁",
+   "limited": "无改变者",
+   "limited_synth": false,
+   "effect": "友方单位与速度值高于自身的敌方单位拼点时，使该友方单位拼点威力+1。 友方单位与速度值高于自身的敌方单位拼点胜利时，下回合使该友方单位获得2层攻击等级提升(最多4层)。",
+   "icons": [
+    "icons/9423.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9424",
+   "name": "未寄出的信",
+   "system": "破裂",
+   "system_raw": "破裂",
+   "tier": 4,
+   "price": 399,
+   "sin": "嫉妒",
+   "limited": "无改变者合成",
+   "limited_synth": true,
+   "effect": "[第1、第2顺位友方单位专属] 增加破裂／4=负面强度或施加破裂／4=负面层数的攻击技能拼点胜利时，使目标增加5级破裂／4=负面强度并对其施加3层破裂／4=负面(每回合每名友方单位最多1次)。 与速度值低于自身的敌方单位拼点时，使自身的最终威力+1，造成的伤害+25%。 与带有攻击等级提升的敌方单位拼点胜利时，下回合使自身获得3层攻击等级提升并对拼点失败的敌方单位施加3层攻击等级降低／4=负面(提升，降低最多9层)",
+   "icons": [
+    "icons/9424.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9427",
+   "name": "守镇鱼叉",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 2,
+   "price": 202,
+   "sin": "怠惰",
+   "limited": "伏行深渊",
+   "limited_synth": false,
+   "effect": "[第6顺位人格专属] 回合结束时，若现存体力低于体力上限的30%，则下回合使自身获得1层强壮",
+   "icons": [
+    "icons/9427.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9428",
+   "name": "鲸心",
+   "system": "呼吸",
+   "system_raw": "呼吸法",
+   "tier": 4,
+   "price": 389,
+   "sin": "傲慢",
+   "limited": "伏行深渊",
+   "limited_synth": false,
+   "effect": "使用攻击技能命中带有流血／4=负面或特殊流血的敌方单位时，使自身增加1级呼吸法强度。(每回合每名人格最多3次) 暴击命中时，以50%的概率在下回合使自身获得1层突刺威力提升(每回合每名人格最多2次，包括E.G.O技能与反击技能) 基础技能正面命中并暴击时，令该硬币对目标施加的负面状态额外+1。(每回合每名人格最多1次，不包括E.G.O技能，包括反击技能)",
+   "icons": [
+    "icons/9428.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9429",
+   "name": "捕鲸枪义腿",
+   "system": "呼吸",
+   "system_raw": "呼吸法",
+   "tier": 2,
+   "price": 219,
+   "sin": "傲慢",
+   "limited": "定义为恶",
+   "limited_synth": false,
+   "effect": "回合结束时，使呼吸法强度与层数之和最高的1名友方单位在下回合获得2层迅捷，2层攻击等级提升与2层伤害强化。 属于裴廓德号的友方单位最大速度值+1。",
+   "icons": [
+    "icons/9429.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9430",
+   "name": "照亮前方的汽灯",
+   "system": "呼吸",
+   "system_raw": "呼吸法",
+   "tier": 4,
+   "price": 411,
+   "sin": "暴食",
+   "limited": "定义为恶合成",
+   "limited_synth": true,
+   "effect": "波次的首个回合开始时，使全体友方单位增加5级呼吸法强度并获得5层呼吸法 回合结束时，呼吸法强度与层数之和最高的1名友方单位在下回合获得2层迅捷，3层攻击等级提升与3层伤害强化 属于裴廓德号的友方单位技能威力+2，最大速度值+2",
+   "icons": [
+    "icons/9430.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9431",
+   "name": "损坏的小提琴",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 3,
+   "price": 243,
+   "sin": "色欲",
+   "limited": "宅邸的副产物",
+   "limited_synth": false,
+   "effect": "[第5、第6顺位人格专属] 若现存体力不高于45%，则拼点胜利时使自身获得1层攻击等级提升与1层体力恢复提升(每回合每名单位最多2次) 若现存体力不高于20%，则改为使用技能时使自身获得1层攻击等级提升与1层体力恢复提升(每回合每名单位最多2次)",
+   "icons": [
+    "icons/9431.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9432",
+   "name": "宅邸模型八音盒",
+   "system": "沉沦",
+   "system_raw": "沉沦",
+   "tier": 3,
+   "price": 249,
+   "sin": "色欲",
+   "limited": "宅邸的副产物",
+   "limited_synth": false,
+   "effect": "回合结束时，若自身陷入混乱，则解除自身的混乱，下回合开始时使全体敌方单位增加4级沉沦／4=负面强度并对其施加4层沉沦／4=负面(每场战斗最多1次；不包括强制混乱；若是集中遭遇战，则改为所有部位) 击杀敌方单位时，对沉沦／4=负面层数最低的1名敌方单位施加2层沉沦／4=负面(每回合最多3次；若是集中遭遇战，则改为1个部位)",
+   "icons": [
+    "icons/9432.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9433",
+   "name": "首席管家的秘籍",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 3,
+   "price": 212,
+   "sin": "嫉妒",
+   "limited": "某个世界",
+   "limited_synth": false,
+   "effect": "波次的首个回合开始时，选择速度值最低的1名敌方单位(若是异想体，则随机1个部位)，从下回合起，5回合内对其施加5层束缚／4=负面。 拼点胜利时，若自身的速度值高于目标，则使自身恢复相当于速度差的理智值，并使拼点胜利的技能增加相当于速度差一半的攻击等级(仅适用于拼点胜利的技能。最多增加3级)。",
+   "icons": [
+    "icons/9433.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9434",
+   "name": "手镜",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 3,
+   "price": 404,
+   "sin": "暴食",
+   "limited": "某个世界合成",
+   "limited_synth": true,
+   "effect": "波次的首个回合开始时，选择速度值最低的2名敌方单位(若是异想体，则改为随机2个部位。单个敌方单位不会叠加)，下回合开始时对其施加5层束缚／4=负面与3层防御等级降低／4=负面。 敌方单位解除混乱时，若其未拥有混乱阈值，则在其现存体力66%处生成1条混乱阈值(每场战斗最多3次)。 友方单位增加震颤／4=负面强度或施加震颤／4=负面层数的攻击技能(包括对自身或友方单位施加)使敌方单位陷入混乱时(不包括E.G.O技能)，下回合使其他敌方单位(若是异想体，则改为部位)增加共计相当于目",
+   "icons": [
+    "icons/9434.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9435",
+   "name": "管家式束缚法",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 2,
+   "price": 148,
+   "sin": "忧郁",
+   "limited": "心意相悖",
+   "limited_synth": false,
+   "effect": "回合开始时，对上回合解除混乱的敌方单位施加1层束缚／4=负面 现存体力比例最高的友方单位攻击命中时，若目标陷入混乱，则每层混乱阶段使造成的伤害+7.5%",
+   "icons": [
+    "icons/9435.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9436",
+   "name": "折射玻璃管",
+   "system": "沉沦",
+   "system_raw": "沉沦",
+   "tier": 4,
+   "price": 392,
+   "sin": "嫉妒",
+   "limited": "心意相悖",
+   "limited_synth": false,
+   "effect": "常规遭遇战中，命中沉沦／4=负面强度与沉沦／4=负面层数之和不低于10点的敌方单位时，若目标的理智值为-45点， 则对其造成(其沉沦／4=负面强度/2)点忧郁伤害(每个技能最多1次)  集中遭遇战中，命中沉沦／4=负面强度与沉沦／4=负面层数之和不低于10点的敌方单位时， 对目标造成(其沉沦／4=负面强度/2)点忧郁伤害(每个技能最多1次)",
+   "icons": [
+    "icons/9436.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9437",
+   "name": "拉·曼却领自由通行券",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 3,
+   "price": 239,
+   "sin": "怠惰",
+   "limited": "梦之终焉，重新开园的拉·曼却领，无尽的游行",
+   "limited_synth": false,
+   "effect": "攻击命中流血／4=负面，特殊流血与破裂／4=负面之和不低于10点的敌方单位时，使自身增加1级呼吸法强度并使自身获得1层呼吸法(每个技能最多2次)",
+   "icons": [
+    "icons/9437.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9438",
+   "name": "胜利之证",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 3,
+   "price": 248,
+   "sin": "傲慢",
+   "limited": "梦之终焉，重新开园的拉·曼却领，无尽的游行",
+   "limited_synth": false,
+   "effect": "击杀敌方单位时，使理智值最低的1名友方单位恢复3点理智值。 攻击结束后，若有流血／4=负面，特殊流血与破裂／4=负面之和不低于10点的敌方单位阵亡，则下回合使1名友方单位获得2层攻击等级提升(优先指定击杀该敌方单位的友方单位)。",
+   "icons": [
+    "icons/9438.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9439",
+   "name": "吞噬一切的魔方",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 2,
+   "price": 195,
+   "sin": "暴食",
+   "limited": "梦之终焉，重新开园的拉·曼却领，无尽的游行",
+   "limited_synth": false,
+   "effect": "友方单位阵亡时，获得其1、2技能对应的罪孽碎片各1个。 攻击结束后，若敌方单位阵亡，则随机获得1个罪孽碎片(每个技能最多1次)",
+   "icons": [
+    "icons/9439.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9440",
+   "name": "游行的面具",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 4,
+   "price": 394,
+   "sin": "嫉妒",
+   "limited": "梦之终焉，重新开园的拉·曼却领，无尽的游行",
+   "limited_synth": false,
+   "effect": "属于血魔的全体友方单位基础技能的硬币威力+1 遭遇战中新的敌方单位增援时，战斗开始时使其增加3级流血／4=负面强度并对其施加3层流血／4=负面。 若友方单位中存在<血魔>，则新的敌方单位增援时触发全体敌方单位的流血／4=负面1次，并使全体敌方单位的流血／4=负面层数减少1层",
+   "icons": [
+    "icons/9440.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9701",
+   "name": "火热多汁琵琶腿",
+   "system": "烧伤",
+   "system_raw": "烧伤",
+   "tier": 3,
+   "price": 259,
+   "sin": "暴怒",
+   "limited": "地狱鸡",
+   "limited_synth": false,
+   "effect": "通过技能效果对敌方单位施加烧伤／4=负面时，额外施加3层烧伤／4=负面(每回合最多3次)",
+   "icons": [
+    "icons/9701.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9702",
+   "name": "干巴柴涩鸡胸肉",
+   "system": "破裂",
+   "system_raw": "破裂",
+   "tier": 3,
+   "price": 264,
+   "sin": "暴食",
+   "limited": "地狱鸡",
+   "limited_synth": false,
+   "effect": "通过技能效果对敌方单位施加破裂／4=负面时，额外施加3层破裂／4=负面(每回合最多3次)",
+   "icons": [
+    "icons/9702.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9703",
+   "name": "探戈鸡酱料",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 3,
+   "price": 275,
+   "sin": "色欲",
+   "limited": "地狱鸡",
+   "limited_synth": false,
+   "effect": "若自身的速度值高于目标，则使自身的拼点威力+（速度值/3）（最多3）。",
+   "icons": [
+    "icons/9703.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9704",
+   "name": "脏污的针与线",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 2,
+   "price": 208,
+   "sin": "色欲",
+   "limited": "地狱鸡",
+   "limited_synth": false,
+   "effect": "每回合中首次使用技能对敌方单位造成伤害后，使其增加(伤害量/3)级流血／4=负面强度。",
+   "icons": [
+    "icons/9704.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9705",
+   "name": "锐利的针与线",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 3,
+   "price": 271,
+   "sin": "色欲",
+   "limited": "地狱鸡",
+   "limited_synth": false,
+   "effect": "每回合中首次使用技能对敌方单位造成伤害后，对其额外造成(伤害量/2)点固定伤害。",
+   "icons": [
+    "icons/9705.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9706",
+   "name": "沾染油污的扳手",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 1,
+   "price": 148,
+   "sin": "暴怒",
+   "limited": "去·海·边",
+   "limited_synth": false,
+   "effect": "打击技能造成的伤害+10% 打击技能最后一枚硬币命中时，使目标增加2级震颤／4=负面强度(每回合最多1次)。",
+   "icons": [
+    "icons/9706.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9707",
+   "name": "闪光废料",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 2,
+   "price": 191,
+   "sin": "怠惰",
+   "limited": "去·海·边",
+   "limited_synth": false,
+   "effect": "若友方单位带有护盾时受到敌方单位攻击，则反弹3点固定伤害。(护盾没有受到伤害时不反弹伤害)",
+   "icons": [
+    "icons/9707.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9708",
+   "name": "废料蟹脑髓泡酒",
+   "system": "破裂",
+   "system_raw": "破裂",
+   "tier": 3,
+   "price": 268,
+   "sin": "色欲",
+   "limited": "去·海·边",
+   "limited_synth": false,
+   "effect": "友方单位增加破裂／4=负面强度或施加破裂／4=负面层数的技能攻击带有破裂／4=负面的敌方单位时，造成的伤害+(目标的破裂／4=负面层数×1.25)%(最多+50%)。 友方单位解除混乱时，使其恢复其体力上限20%的体力(每场战斗最多2次)。",
+   "icons": [
+    "icons/9708.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9709",
+   "name": "毛球帽",
+   "system": "呼吸",
+   "system_raw": "呼吸法",
+   "tier": 1,
+   "price": 150,
+   "sin": "怠惰",
+   "limited": "20区的奇迹",
+   "limited_synth": false,
+   "effect": "回合结束时，友方单位每有1个攻击技能造成了伤害，下回合使其增加1级呼吸法强度。 若是集中遭遇战，则改为增加3级呼吸法强度。",
+   "icons": [
+    "icons/9709.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9710",
+   "name": "巨大的礼物袋",
+   "system": "呼吸",
+   "system_raw": "呼吸法",
+   "tier": 2,
+   "price": 198,
+   "sin": "暴食",
+   "limited": "20区的奇迹",
+   "limited_synth": false,
+   "effect": "回合开始时，使现存体力最低的友方单位增加2级呼吸法强度并使其获得2层呼吸法与2层守护。",
+   "icons": [
+    "icons/9710.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9711",
+   "name": "悲伤的毛绒玩偶",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 3,
+   "price": 250,
+   "sin": "忧郁",
+   "limited": "20区的奇迹",
+   "limited_synth": false,
+   "effect": "友方单位造成的伤害+（该单位理智值的绝对值/1.5）%（最低0%） 当拥有加算硬币技能的友方单位解除混乱时，使其恢复全部理智值（不对侵蚀的单位生效）。 回合开始时，对拥有的技能全部为减算硬币技能的友方单位施加3层麻痹／4=负面。",
+   "icons": [
+    "icons/9711.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9712",
+   "name": "黑色账簿",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 2,
+   "price": 195,
+   "sin": "暴食",
+   "limited": "肉斩骨断",
+   "limited_synth": false,
+   "effect": "关卡的首个回合开始时，根据敌方单位个数，随机获得相应个数的E.G.O资源。 若参与本场战斗的属于剑契组或黑云会的友方单位不低于4名(以参战人员为基准)，则改为获得持有量最少的E.G.O资源。",
+   "icons": [
+    "icons/9712.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9713",
+   "name": "锈蚀的刀柄",
+   "system": "斩击",
+   "system_raw": "斩击",
+   "tier": 3,
+   "price": 205,
+   "sin": "嫉妒",
+   "limited": "肉斩骨断",
+   "limited_synth": false,
+   "effect": "回合开始时，使全体友方单位获得1层斩击威力提升。 属于剑契组成员或黑云会的友方单位改为获得2层斩击威力提升。",
+   "icons": [
+    "icons/9713.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9714",
+   "name": "破碎的刀刃",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 3,
+   "price": 244,
+   "sin": "色欲",
+   "limited": "肉斩骨断",
+   "limited_synth": false,
+   "effect": "本场战斗中，首次通过攻击技能效果使敌方单位增加流血／4=负面强度或施加特殊流血时，额外对其施加2层流血／4=负面（每场战斗最多1次）。 若为属于黑云会的友方单位，则改为首次对敌方单位造成伤害时，额外使其增加4级流血／4=负面强度并对其施加4层流血／4=负面。",
+   "icons": [
+    "icons/9714.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9715",
+   "name": "损坏的刀刃",
+   "system": "呼吸",
+   "system_raw": "呼吸法",
+   "tier": 3,
+   "price": 244,
+   "sin": "傲慢",
+   "limited": "肉斩骨断",
+   "limited_synth": false,
+   "effect": "友方单位对敌方单位造成暴击时，对目标额外造成（自身的呼吸法强度/3）点傲慢伤害。 若该友方单位属于剑契组成员，则改为暴击时对目标额外造成（自身的呼吸法强度/2）点傲慢伤害。",
+   "icons": [
+    "icons/9715.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9716",
+   "name": "红色流苏",
+   "system": "斩击",
+   "system_raw": "斩击",
+   "tier": 3,
+   "price": 253,
+   "sin": "暴怒",
+   "limited": "肉斩骨断",
+   "limited_synth": false,
+   "effect": "若敌方单位的斩击抗性不高于1.5，则使其斩击抗性+0.3",
+   "icons": [
+    "icons/9716.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9717",
+   "name": "壮观",
+   "system": "斩击",
+   "system_raw": "斩击",
+   "tier": 4,
+   "price": 400,
+   "sin": "色欲",
+   "limited": "肉斩骨断合成",
+   "limited_synth": true,
+   "effect": "回合开始时，若属于黑云会的友方单位不低于3名，则触发该效果。(以参战人员为基准) 回合开始时，使全体友方单位获得2层斩击威力提升并使其造成的斩击伤害+35%。 回合开始时，属于黑云会的友方单位首次造成伤害时，额外使目标增加4级流血／4=负面强度并对其施加4层流血／4=负面。（每回合最多1次）",
+   "icons": [
+    "icons/9717.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9718",
+   "name": "不动",
+   "system": "斩击",
+   "system_raw": "斩击",
+   "tier": 4,
+   "price": 400,
+   "sin": "傲慢",
+   "limited": "肉斩骨断合成",
+   "limited_synth": true,
+   "effect": "回合开始时，若属于剑契组成员的友方单位不低于3名，则触发该效果。(以参战人员为基准) 回合开始时，使全体友方单位获得2层斩击威力提升并使其造成的斩击伤害+35%。 属于剑契组成员的友方单位造成暴击时，对目标额外造成(自身的呼吸法强度)点傲慢伤害。",
+   "icons": [
+    "icons/9718.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9719",
+   "name": "损坏的竹笠",
+   "system": "呼吸",
+   "system_raw": "呼吸法",
+   "tier": 4,
+   "price": 432,
+   "sin": "忧郁",
+   "limited": "肉斩骨断",
+   "limited_synth": false,
+   "effect": "回合开始时，若属于剑契组成员的友方单位不低于3名，则触发该效果。(以参战人员为基准) 全体友方单位造成的斩击伤害+50%。 属于剑契组成员，且带有呼吸法的友方单位暴击率固定为100%。 属于剑契组成员的友方单位暴击倍率增加至1.5倍",
+   "icons": [
+    "icons/9719.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9720",
+   "name": "陈旧的长袍",
+   "system": "斩击",
+   "system_raw": "斩击",
+   "tier": 4,
+   "price": 432,
+   "sin": "怠惰",
+   "limited": "肉斩骨断",
+   "limited_synth": false,
+   "effect": "回合开始时，若属于剑契组的人格的友方单位不低于3名，则触发该效果。(以参战人员为基准) 全体友方单位造成的斩击伤害+50%。 属于剑契组的友方单位1技能的硬币威力+1，若该技能为单硬币技能，则改为硬币威力+3。 [剑契组头领默尔索专属] 技能“肉斩”的拼点最终威力-36，技能“骨断”造成的伤害+50%。",
+   "icons": [
+    "icons/9720.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9721",
+   "name": "银色的表壳",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 2,
+   "price": 196,
+   "sin": "色欲",
+   "limited": "时间杀人时间",
+   "limited_synth": false,
+   "effect": "增加震颤／4=负面强度，施加震颤／4=负面层数或施加特殊震颤的攻击技能(不包括E.G.O技能)对敌方单位造成的伤害+10% 若该技能本回合首次使敌方单位震颤引爆／4=负面，则下回合对其施加2层震颤／4=负面(每回合最多1次)",
+   "icons": [
+    "icons/9721.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9722",
+   "name": "褪色的表壳",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 2,
+   "price": 205,
+   "sin": "忧郁",
+   "limited": "时间杀人时间",
+   "limited_synth": false,
+   "effect": "与速度值高于自身的敌方单位拼点时，使自身的拼点威力+1。 对速度值高于自身的敌方单位造成伤害时，下回合使该敌方单位增加3级震颤／4=负面强度并对其施加2层震颤／4=负面。(每回合最多1次)",
+   "icons": [
+    "icons/9722.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9723",
+   "name": "警告函",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 2,
+   "price": 198,
+   "sin": "傲慢",
+   "limited": "时间杀人时间",
+   "limited_synth": false,
+   "effect": "回合结束时，对速度值最高的1名敌方单位在下回合施加1层束缚／4=负面。(若是异想体，则改为1个部位) 若目标带有震颤／4=负面或特殊震颤，则改为施加2层束缚／4=负面。 友方单位攻击带有束缚／4=负面的目标时，造成的伤害+(5+(目标的束缚／4=负面层数×2.5))%(最多+15%)",
+   "icons": [
+    "icons/9723.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9724",
+   "name": "蚀刻的指针",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 2,
+   "price": 202,
+   "sin": "暴食",
+   "limited": "时间杀人时间",
+   "limited_synth": false,
+   "effect": "波次的首个回合开始时，使速度值最低的3名敌方单位增加(9-当前速度值)级震颤／4=负面强度(最少3级) 对回合开始时带有的震颤／4=负面或特殊震颤强度不低于12级的敌方单位造成的伤害+10%",
+   "icons": [
+    "icons/9724.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9725",
+   "name": "锈蚀的指针",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 2,
+   "price": 207,
+   "sin": "嫉妒",
+   "limited": "时间杀人时间",
+   "limited_synth": false,
+   "effect": "波次的首个回合开始时，使速度值最高的1名敌方单位增加(9-当前速度值)级震颤／4=负面强度(最少3级)并对其施加相当于该数值一半的震颤／4=负面层数(向上取整，若是异想体，则改为1个部位) 受到回合开始时带有的震颤／4=负面或特殊震颤强度不低于12级的敌方单位的伤害-10%",
+   "icons": [
+    "icons/9725.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9726",
+   "name": "涓滴之杯",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 3,
+   "price": 245,
+   "sin": "嫉妒",
+   "limited": "时间杀人时间",
+   "limited_synth": false,
+   "effect": "拥有增加震颤／4=负面强度，施加震颤／4=负面层数或施加特殊震颤攻击技能(不包括E.G.O技能)的友方单位与敌方单位拼点胜利时，使目标增加2级震颤／4=负面强度并对其施加2层震颤／4=负面(每回合最多2次） 属于圣愚的友方单位改为增加3级震颤／4=负面强度并对其施加3层震颤／4=负面(每回合最多3次) 该友方单位与攻击等级高于自身的敌方单位拼点时，使该友方单位的拼点威力+2，拼点胜利后造成的伤害+20%",
+   "icons": [
+    "icons/9726.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9727",
+   "name": "预支时间收据",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 3,
+   "price": 250,
+   "sin": "暴怒",
+   "limited": "时间杀人时间",
+   "limited_synth": false,
+   "effect": "对速度值高于自身2点及以上的敌方单位造成的伤害+(5+速度差×2.5)%(最多+15%) 回合结束时，若本回合通过攻击技能(不包括E.G.O技能)对速度值高于自身2点及以上的敌方单位造成了伤害，则下回合对该敌方单位施加2层束缚／4=负面与1层威力降低／4=负面(每回合最多1次)",
+   "icons": [
+    "icons/9727.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9728",
+   "name": "怀表：Type L",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 4,
+   "price": 400,
+   "sin": "色欲",
+   "limited": "时间杀人时间合成",
+   "limited_synth": true,
+   "effect": "回合开始时，若拥有增加震颤／4=负面强度，施加震颤／4=负面层数或施加特殊震颤的攻击技能的友方单位不低于5名，则在本场战斗期间触发该效果(不包括E.G.O技能，不包括待命人员)。 友方单位增加震颤／4=负面强度，施加震颤／4=负面层数或施加特殊震颤的3技能加算硬币威力+2，造成的伤害+25%。 - 减算硬币技能改为基础威力+(8/硬币数)，而非加算硬币威力(最少1点，向下取整) ",
+   "icons": [
+    "icons/9728.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9729",
+   "name": "怀表：Type E",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 4,
+   "price": 400,
+   "sin": "怠惰",
+   "limited": "时间杀人时间合成",
+   "limited_synth": true,
+   "effect": "回合开始时，若拥有增加震颤／4=负面强度，施加震颤／4=负面层数或施加特殊震颤的攻击技能的友方单位不低于5名，则在本场战斗期间触发该效果(不包括E.G.O技能，不包括待命人员)。 友方单位增加震颤／4=负面强度，施加震颤／4=负面层数或施加特殊震颤的3技能加算硬币威力+2，造成的伤害+25%。 - 减算硬币技能改为基础威力+(8/硬币数)，而非加算硬币威力(最少1点，向下取整) ",
+   "icons": [
+    "icons/9729.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9730",
+   "name": "怀表：Type Y",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 4,
+   "price": 400,
+   "sin": "嫉妒",
+   "limited": "时间杀人时间合成",
+   "limited_synth": true,
+   "effect": "回合开始时，若拥有增加震颤／4=负面强度，施加震颤／4=负面层数或施加特殊震颤的攻击技能的友方单位不低于5名，则在本场战斗期间触发该效果(不包括E.G.O技能，不包括待命人员)。 友方单位增加震颤／4=负面强度，施加震颤／4=负面层数或施加特殊震颤的3技能加算硬币威力+2，造成的伤害+25%。 - 减算硬币技能改为基础威力+(8/硬币数)，而非加算硬币威力(最少1点，向下取整) ",
+   "icons": [
+    "icons/9730.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9731",
+   "name": "怀表：Type P",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 4,
+   "price": 400,
+   "sin": "忧郁",
+   "limited": "时间杀人时间合成",
+   "limited_synth": true,
+   "effect": "回合开始时，若拥有增加震颤／4=负面强度，施加震颤／4=负面层数或施加特殊震颤的攻击技能的友方单位不低于5名，则在本场战斗期间触发该效果(不包括E.G.O技能，不包括待命人员)。 友方单位增加震颤／4=负面强度，施加震颤／4=负面层数或施加特殊震颤的3技能加算硬币威力+2，造成的伤害+25%。 - 减算硬币技能改为基础威力+(8/硬币数)，而非加算硬币威力(最少1点，向下取整) ",
+   "icons": [
+    "icons/9731.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9732",
+   "name": "经济舱折扣券",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 1,
+   "price": 151,
+   "sin": "暴食",
+   "limited": "WARP快车谋杀案",
+   "limited_synth": false,
+   "effect": "回合结束时，使速度值最低且不高于5的1名友方单位在下回合获得1层迅捷。",
+   "icons": [
+    "icons/9732.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9733",
+   "name": "罐装冰淇淋",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 2,
+   "price": 195,
+   "sin": "怠惰",
+   "limited": "WARP快车谋杀案",
+   "limited_synth": false,
+   "effect": "友方单位通过自身的攻击技能效果失去体力时，下回合开始时使其恢复相当于该攻击技能效果失去体力一半的体力。(向下取整) 友方单位通过E.G.O技能效果恢复体力时，使其恢复的体力+12.5%。(向下取整)",
+   "icons": [
+    "icons/9733.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9734",
+   "name": "E型次元短剑",
+   "system": "充能",
+   "system_raw": "充能",
+   "tier": 3,
+   "price": 250,
+   "sin": "忧郁",
+   "limited": "WARP快车谋杀案",
+   "limited_synth": false,
+   "effect": "获得充能层数或特殊充能的1技能拼点威力+1，造成的伤害+5%。 若该技能为单硬币技能，则改为拼点威力+1，造成的伤害+12.5% 属于W公司的友方单位通过嫉妒技能(包括E.G.O技能)对敌方单位造成伤害时，对该敌方单位施加2层体力恢复降低／4=负面。(不可叠加)",
+   "icons": [
+    "icons/9734.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9735",
+   "name": "便携式力场电池",
+   "system": "充能",
+   "system_raw": "充能",
+   "tier": 3,
+   "price": 250,
+   "sin": "傲慢",
+   "limited": "WARP快车谋杀案",
+   "limited_synth": false,
+   "effect": "获得充能层数或特殊充能的1技能拼点威力+2。 友方单位使用获得充能层数的1技能时，使其获得2层充能与1层充能力场。(每回合最多1次) 本场战斗中，属于W公司的友方单位受到除技能直接伤害以外的体力伤害时，使其获得5层充能力场。(每回合最多1次)",
+   "icons": [
+    "icons/9735.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9736",
+   "name": "生物发电电池",
+   "system": "充能",
+   "system_raw": "充能",
+   "tier": 2,
+   "price": 203,
+   "sin": "色欲",
+   "limited": "WARP快车谋杀案",
+   "limited_synth": false,
+   "effect": "带有充能层数或特殊充能的友方单位每次拼点时，使其增加1级攻击等级。(最多6级，攻击后重置) 回合结束时，使充能与特殊充能层数之和不低于10层的友方单位在下回合获得1层迅捷。充能与特殊充能层数之和不低于18层，则额外获得3层攻击等级提升。",
+   "icons": [
+    "icons/9736.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9737",
+   "name": "心脏反应模块",
+   "system": "充能",
+   "system_raw": "充能",
+   "tier": 2,
+   "price": 197,
+   "sin": "暴食",
+   "limited": "WARP快车谋杀案",
+   "limited_synth": false,
+   "effect": "带有充能层数或特殊充能的友方单位拼点失败时，使其获得相当于其充能层数与特殊充能之和的护盾。(每回合最多1次) 若其现存体力不高于50%，则改为获得(其充能层数与特殊充能之和×2)点护盾。(每回合最多1次) 本场战斗中，属于多裂纹事务所的友方单位受到体力伤害时，下回合使其恢复上回合失去体力33%的体力(向下取整)",
+   "icons": [
+    "icons/9737.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9738",
+   "name": "义体关节伺服电机",
+   "system": "充能",
+   "system_raw": "充能",
+   "tier": 2,
+   "price": 207,
+   "sin": "嫉妒",
+   "limited": "WARP快车谋杀案",
+   "limited_synth": false,
+   "effect": "根据友方单位本回合使用的获得充能层数或特殊充能的基础攻击技能数，下回合使其获得相应层数的迅捷与充能。(最多2次) 属于多裂纹事务所的友方单位通过基础攻击技能获得或消耗充能层数时，使其额外获得1层充能(最多2层)",
+   "icons": [
+    "icons/9738.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9739",
+   "name": "血液结晶",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 2,
+   "price": 195,
+   "sin": "暴怒",
+   "limited": "WARP快车谋杀案",
+   "limited_synth": false,
+   "effect": "回合结束时，若自身带有流血／4=负面，则使自身的流血／4=负面强度减半并使自身恢复(减少的流血／4=负面强度×自身的流血／4=负面层数)点体力。(向下取整，每次最多恢复体力上限10%的体力)",
+   "icons": [
+    "icons/9739.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9740",
+   "name": "自动关节",
+   "system": "充能",
+   "system_raw": "充能",
+   "tier": 4,
+   "price": 400,
+   "sin": "忧郁",
+   "limited": "WARP快车谋杀案合成",
+   "limited_synth": true,
+   "effect": "回合开始时，若拥有获得充能层数或特殊充能的攻击技能的友方单位不低于5名，则在本场战斗期间触发该效果。(不包括E.G.O技能，不包括待命人员) 消耗充能层数或特殊充能的基础攻击技能硬币威力+1，造成的伤害+(该技能消耗的充能层数与特殊充能之和×4)%。(最多+40%) - 减算硬币技能改为基础威力+(4/硬币数)，而非硬币威力(最少1点，向下取整) 回合结束时，带有充能层数或特殊充能的友方单位根据本场战斗中使用的消耗充能层数或特殊充能的基础攻击技能数，下回合使其获得相应层数的迅",
+   "icons": [
+    "icons/9740.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9741",
+   "name": "过度充能电池",
+   "system": "充能",
+   "system_raw": "充能",
+   "tier": 4,
+   "price": 400,
+   "sin": "傲慢",
+   "limited": "WARP快车谋杀案合成",
+   "limited_synth": true,
+   "effect": "回合开始时，若拥有获得充能层数或特殊充能的攻击技能的友方单位不低于5名，则在本场战斗期间触发该效果。(不包括E.G.O技能，不包括待命人员) 消耗充能层数或特殊充能的基础攻击技能硬币威力+1，造成的伤害+(该技能消耗的充能层数与特殊充能之和×4)%。(最多+40%) - 减算硬币技能改为基础威力+(4/硬币数)，而非硬币威力(最少+1，向下取整) 带有充能层数或特殊充能的友方单位基础攻击技能拼点时，使其拼点威力+2。拼点胜利时使其获得3层充能，拼点失败时使其失去6层充能。 嫉",
+   "icons": [
+    "icons/9741.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9742",
+   "name": "永动伺服电机",
+   "system": "充能",
+   "system_raw": "充能",
+   "tier": 4,
+   "price": 400,
+   "sin": "忧郁",
+   "limited": "WARP快车谋杀案合成",
+   "limited_synth": true,
+   "effect": "回合开始时，若拥有获得充能层数或特殊充能的攻击技能的友方单位不低于5名，则在本场战斗期间触发该效果。(不包括E.G.O技能，不包括待命人员) 消耗充能层数或特殊充能的基础攻击技能硬币威力+1，造成的伤害+(该技能消耗的充能层数与特殊充能之和×4)%。(最多+40%) - 减算硬币技能改为基础威力+(4/硬币数)，而非硬币威力(最少1点，向下取整) 带有充能层数或特殊充能的友方单位基础攻击技能拼点时，使其拼点威力+1。回合开始时，本场战斗中每拼点胜利1次，使其获得2层攻击等级提",
+   "icons": [
+    "icons/9742.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9743",
+   "name": "心动力宝石",
+   "system": "充能",
+   "system_raw": "充能",
+   "tier": 4,
+   "price": 400,
+   "sin": "傲慢",
+   "limited": "WARP快车谋杀案合成",
+   "limited_synth": true,
+   "effect": "回合开始时，若拥有获得充能层数或特殊充能的攻击技能的友方单位不低于5名，则在本场战斗期间触发该效果。(不包括E.G.O技能，不包括待命人员) 消耗充能层数或特殊充能的基础攻击技能硬币威力+1，造成的伤害+(该技能消耗的充能层数与特殊充能之和×4)%。(最多+40%) - 减算硬币技能改为基础威力+(4/硬币数)，而非硬币威力(最少1点，向下取整) 充能层数与特殊充能之和不低于15层的友方单位使用消耗充能层数或特殊充能的3技能时，若攻击后有剩余的充能层数或特殊充能，则消耗所有剩",
+   "icons": [
+    "icons/9743.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9744",
+   "name": "孝心",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 2,
+   "price": 203,
+   "sin": "色欲",
+   "limited": "紫罗兰的正午",
+   "limited_synth": false,
+   "effect": "通过基础攻击技能效果使敌方单位增加流血／4=负面强度或施加特殊流血时，对其施加2层流血／4=负面(每回合全体友方单位总计最多3次) 目标每带有1层流血／4=负面，使自身造成的伤害+1%(最多+20%)",
+   "icons": [
+    "icons/9744.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9745",
+   "name": "错位的晶体管",
+   "system": "充能",
+   "system_raw": "充能",
+   "tier": 2,
+   "price": 207,
+   "sin": "嫉妒",
+   "limited": "紫罗兰的正午",
+   "limited_synth": false,
+   "effect": "基础攻击技能消耗的充能层数或特殊充能变为1.5倍 基础攻击技能每消耗1层充能或特殊充能，使其造成的伤害+2%(最多+20%)",
+   "icons": [
+    "icons/9745.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9746",
+   "name": "精神污染加速气体",
+   "system": "沉沦",
+   "system_raw": "沉沦",
+   "tier": 2,
+   "price": 192,
+   "sin": "忧郁",
+   "limited": "紫罗兰的正午",
+   "limited_synth": false,
+   "effect": "增加沉沦／4=负面强度，施加沉沦／4=负面层数或施加特殊沉沦的攻击技能拼点后造成伤害时，命中时使目标增加相当于拼点次数的沉沦／4=负面强度(最多3级，每回合最多3次)",
+   "icons": [
+    "icons/9746.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9747",
+   "name": "泄露的脑啡肽",
+   "system": "沉沦",
+   "system_raw": "沉沦",
+   "tier": 2,
+   "price": 195,
+   "sin": "忧郁",
+   "limited": "紫罗兰的正午",
+   "limited_synth": false,
+   "effect": "减少或消耗敌方单位的沉沦／4=负面层数时，有(目标的沉沦／4=负面强度)%的概率在其减少或消耗前立刻对其施加1层沉沦／4=负面(每回合最多3次，最多100%概率) - 基础概率增加(最大共鸣数×2)%(最多+12%) - 若该最大共鸣为忧郁或嫉妒共鸣，则令施加的沉沦／4=负面层数额外+1层",
+   "icons": [
+    "icons/9747.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9748",
+   "name": "苦难",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 3,
+   "price": 267,
+   "sin": "傲慢",
+   "limited": "紫罗兰的正午",
+   "limited_synth": false,
+   "effect": "拼点胜利时，恢复相当于拼点次数的理智值(最多3点) 若该单位的理智值不低于45点，则下回合使其获得(拼点次数/2)层攻击等级提升(最多3层)",
+   "icons": [
+    "icons/9748.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9749",
+   "name": "荆棘头冠",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 3,
+   "price": 270,
+   "sin": "傲慢",
+   "limited": "紫罗兰的正午",
+   "limited_synth": false,
+   "effect": "回合开始时，使理智值最低的1名友方单位恢复8点理智值(陷入恐慌或E.G.O侵蚀除外) 若该友方单位理智值为最大值，则本回合内使其拼点威力+1 本回合该友方单位的理智值恢复效率／4=特殊+1，理智值减少效率／4=特殊-1",
+   "icons": [
+    "icons/9749.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9750",
+   "name": "安息",
+   "system": "沉沦",
+   "system_raw": "沉沦",
+   "tier": 3,
+   "price": 250,
+   "sin": "傲慢",
+   "limited": "紫罗兰的正午",
+   "limited_synth": false,
+   "effect": "友方单位通过自身的基础攻击技能效果使自身消耗理智值时，使理智值消耗量减少1点 若目标带有沉沦／4=负面，则该攻击技能每有1枚硬币朝向正面，使其造成的伤害+2%(最多+16%)",
+   "icons": [
+    "icons/9750.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9751",
+   "name": "蛇蜕",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 2,
+   "price": 188,
+   "sin": "暴食",
+   "limited": "1号线",
+   "limited_synth": false,
+   "effect": "回合开始时，使全体友方单位获得2层防御等级提升。 友方单位的攻击等级+(自身的防御等级提升层数/4) 。(最多+10)",
+   "icons": [
+    "icons/9751.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9752",
+   "name": "虚假的光相",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 4,
+   "price": 391,
+   "sin": "傲慢",
+   "limited": "1号线",
+   "limited_synth": false,
+   "effect": "攻击命中时，使自身获得1层禅那。(每个技能最多2次) 若本回合自身受到敌方单位的技能攻击，则令获得的禅那额外+1层。",
+   "icons": [
+    "icons/9752.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9753",
+   "name": "节拍器",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 2,
+   "price": 207,
+   "sin": "怠惰",
+   "limited": "2号线",
+   "limited_synth": false,
+   "effect": "回合数为奇数时，使全体友方单位获得1层伤害强化。回合数为偶数时，使全体友方单位获得1层守护。",
+   "icons": [
+    "icons/9753.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9754",
+   "name": "枷锁",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 4,
+   "price": 396,
+   "sin": "暴食",
+   "limited": "2号线",
+   "limited_synth": false,
+   "effect": "关卡开始时，使全体友方单位的体力上限增加(当前阶层×2)%(最多20%)",
+   "icons": [
+    "icons/9754.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9755",
+   "name": "轻蔑的视线的轻蔑",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 2,
+   "price": 208,
+   "sin": "暴怒",
+   "limited": "3号线",
+   "limited_synth": false,
+   "effect": "[第6顺位友方单位专属] 战斗开始时，每有1个指定自身为目标的敌方单位的攻击技能，使自身造成的伤害+10%(最多+20%) 战斗开始时，若自身被2个及以上技能指定为目标，则对指定自身的全体敌方单位造成(指定自身的技能数)点固定体力与理智伤害。(最多3点，不会对友方单位造成伤害)",
+   "icons": [
+    "icons/9755.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9756",
+   "name": "未孵化的火种",
+   "system": "烧伤",
+   "system_raw": "烧伤",
+   "tier": 4,
+   "price": 393,
+   "sin": "暴怒",
+   "limited": "3号线",
+   "limited_synth": false,
+   "effect": "受到致死伤害时，攻击期间内体力固定为1点。该攻击结束后使自身恢复体力上限20%的体力(每场战斗最多1次)。",
+   "icons": [
+    "icons/9756.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9757",
+   "name": "对羊接地插头",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 2,
+   "price": 203,
+   "sin": "嫉妒",
+   "limited": "4号线",
+   "limited_synth": false,
+   "effect": "战斗中受到攻击时，下回合对攻击者施加1层麻痹／4=负面。(每回合每名单位最多1次)",
+   "icons": [
+    "icons/9757.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9758",
+   "name": "王的残渣",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 4,
+   "price": 397,
+   "sin": "傲慢",
+   "limited": "4号线",
+   "limited_synth": false,
+   "effect": "回合开始时若有解除待命的人格，则使其恢复10点理智值，获得2层攻击等级提升与2层拼点威力提升，并获得其1、2、3技能对应的E.G.O资源各1个。",
+   "icons": [
+    "icons/9758.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9759",
+   "name": "熄灭的提灯",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 1,
+   "price": 152,
+   "sin": "怠惰",
+   "limited": "20区的奇迹复刻",
+   "limited_synth": false,
+   "effect": "[第7顺位友方单位专属] 技能或硬币效果对自身施加的震颤／4=负面层数额外+1层 - 若攻击目标陷入混乱、士气低落或陷入恐慌，则改为额外+2层",
+   "icons": [
+    "icons/9759.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9760",
+   "name": "熄灭的烛台",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 2,
+   "price": 205,
+   "sin": "忧郁",
+   "limited": "20区的奇迹复刻",
+   "limited_synth": false,
+   "effect": "[第1顺位友方单位专属] 回合开始时，若有敌方单位陷入混乱、士气低落或陷入恐慌，则对全体敌方单位施加1层攻击等级降低／4=负面与1层防御等级降低／4=负面(每回合最多3次) 攻击陷入混乱、士气低落或陷入恐慌的敌方单位时，对其施加1层攻击等级降低／4=负面与1层防御等级降低／4=负面(每回合最多3次)",
+   "icons": [
+    "icons/9760.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9761",
+   "name": "影子怪物",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 3,
+   "price": 251,
+   "sin": "暴怒",
+   "limited": "20区的奇迹复刻合成",
+   "limited_synth": true,
+   "effect": "[第1、第2、第7、第8顺位友方单位专属] 技能或硬币效果对自身施加的震颤／4=负面层数额外+1层 - 若攻击目标陷入混乱、士气低落或陷入恐慌，则改为额外+2层 回合开始时，若有敌方单位陷入混乱、士气低落或陷入恐慌，则对全体敌方单位施加2层攻击等级降低／4=负面与2层防御等级降低／4=负面(每回合最多3次) 攻击陷入混乱、士气低落或陷入恐慌的敌方单位时，对其施加1层攻击等级降低／4=负面与1层防御等级降低／4=负面(每回合全体友方单位共计最多3次)",
+   "icons": [
+    "icons/9761.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9762",
+   "name": "包装盒",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 1,
+   "price": 151,
+   "sin": "暴食",
+   "limited": "20区的奇迹复刻",
+   "limited_synth": false,
+   "effect": "友方单位技能命中时，使目标增加1级某1种随机效果的强度，该效果可能为烧伤／4=负面、流血／4=负面、震颤／4=负面、破裂／4=负面或沉沦／4=负面(每回合最多3次) 友方单位击杀敌方单位时，随机使1名友方单位获得1层某1种随机效果，该效果可能为呼吸法、充能、迅捷、攻击等级提升或防御等级提升(每回合最多3次)",
+   "icons": [
+    "icons/9762.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9763",
+   "name": "包装缎带",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 3,
+   "price": 249,
+   "sin": "暴怒",
+   "limited": "20区的奇迹复刻",
+   "limited_synth": false,
+   "effect": "回合开始时，使全体友方单位获得1层某1种随机效果，该效果可能为“暴怒~嫉妒伤害强化” 回合开始时，对全体敌方单位施加1层某1种随机效果，该效果可能为“暴怒~嫉妒易损”",
+   "icons": [
+    "icons/9763.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9764",
+   "name": "礼物",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 4,
+   "price": 398,
+   "sin": "暴食",
+   "limited": "20区的奇迹复刻合成",
+   "limited_synth": true,
+   "effect": "友方单位技能命中时，使目标增加1级某2种随机效果的强度，该效果可能为烧伤／4=负面、流血／4=负面、震颤／4=负面、破裂／4=负面或沉沦／4=负面(每回合最多3次) 友方单位技能命中时，随机使2名友方单位获得1层某1种随机效果，该效果可能为呼吸法、充能、迅捷、攻击等级提升或防御等级提升(每回合最多3次) 回合开始时，使全体友方单位获得1层某2种随机效果，该效果可能为“暴怒~嫉妒伤害强化” 回合开始时，对全体敌方单位施加1层某2种随机效果，该效果可能为“暴怒~嫉妒易损”",
+   "icons": [
+    "icons/9764.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9765",
+   "name": "快乐的毛绒玩偶",
+   "system": "呼吸",
+   "system_raw": "呼吸法",
+   "tier": 4,
+   "price": 399,
+   "sin": "怠惰",
+   "limited": "20区的奇迹复刻合成",
+   "limited_synth": true,
+   "effect": "回合结束时，友方单位每有1个攻击技能造成了伤害，下回合使其增加2级呼吸法强度。 - 若是集中遭遇战，则改为增加4级呼吸法强度 回合开始时，使现存体力最低的1名友方单位增加2级呼吸法强度并使其获得2层呼吸法与2层守护 友方单位造成的伤害+(该单位理智值的绝对值)%(最少+0%) 当拥有加算硬币技能的友方单位解除混乱时，使其恢复全部理智值(不对侵蚀的单位生效)。 回合开始时，对拥有的技能全部为减算硬币技能的友方单位施加5层麻痹／4=负面。",
+   "icons": [
+    "icons/9765.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9766",
+   "name": "默示契约更新",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 3,
+   "price": 255,
+   "sin": "傲慢",
+   "limited": "由子弹画下的句点",
+   "limited_synth": false,
+   "effect": "若没有存活的委托目标／4=负面，则对友方单位攻击的首个敌方单位施加委托目标／4=负面。(每回合最多1次)",
+   "icons": [
+    "icons/9766.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9767",
+   "name": "黑焰烟斗",
+   "system": "突刺",
+   "system_raw": "突刺",
+   "tier": 3,
+   "price": 252,
+   "sin": "傲慢",
+   "limited": "由子弹画下的句点",
+   "limited_synth": false,
+   "effect": "[第1顺位友方单位专属] 每回合使自身获得2层强壮并对自身施加1层易损／4=负面 若主要目标减少了防御等级，则攻击前使自身增加5级呼吸法强度 傲慢突刺技能造成的伤害+(50/硬币数)%。(包括E.G.O)",
+   "icons": [
+    "icons/9767.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9768",
+   "name": "平等",
+   "system": "突刺",
+   "system_raw": "突刺",
+   "tier": 3,
+   "price": 255,
+   "sin": "忧郁",
+   "limited": "由子弹画下的句点",
+   "limited_synth": false,
+   "effect": "若敌方单位的突刺抗性不高于1.5，则使其突刺抗性+0.3",
+   "icons": [
+    "icons/9768.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9769",
+   "name": "迅捷指挥",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 2,
+   "price": 249,
+   "sin": "嫉妒",
+   "limited": "由子弹画下的句点",
+   "limited_synth": false,
+   "effect": "回合结束时，若本回合有撤退的友方单位，则下回合开始时使速度值最高的1名友方单位获得2层强壮与1层伤害强化 战斗开始时，若本回合有待机解除的友方单位，则使待机解除的友方单位获得2层强壮与2层忍耐",
+   "icons": [
+    "icons/9769.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9770",
+   "name": "齿轮碎片",
+   "system": "呼吸",
+   "system_raw": "呼吸法",
+   "tier": 2,
+   "price": 207,
+   "sin": "色欲",
+   "limited": "由子弹画下的句点",
+   "limited_synth": false,
+   "effect": "回合开始时，若自身带有呼吸法，则使自身获得2层防御等级提升与1层忍耐 若自身带有呼吸法，则首个命中的硬币造成的伤害+10% 若该硬币命中时暴击，则使其暴击时造成的伤害+20%",
+   "icons": [
+    "icons/9770.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9771",
+   "name": "近身格斗术教材",
+   "system": "呼吸",
+   "system_raw": "呼吸法",
+   "tier": 3,
+   "price": 251,
+   "sin": "暴怒",
+   "limited": "由子弹画下的句点",
+   "limited_synth": false,
+   "effect": "若可消耗弹药／4=特殊的技能未消耗弹药／4=特殊，则本回合与下回合使自身获得1层强壮(每回合最多1次) 获得弹药／4=特殊时，本回合与下回合使3技能造成的伤害+50% 使用消耗弹药／4=特殊的技能时，使自身增加3级呼吸法强度并施加1层呼吸法",
+   "icons": [
+    "icons/9771.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9772",
+   "name": "点火手套",
+   "system": "烧伤",
+   "system_raw": "烧伤",
+   "tier": 3,
+   "price": 151,
+   "sin": "嫉妒",
+   "limited": "LCB定期体检",
+   "limited_synth": false,
+   "effect": "增加烧伤／4=负面强度或施加特殊烧伤的基础攻击技能与敌方单位拼点胜利时，使其增加2级烧伤／4=负面强度(每回合每名友方单位最多2次) 施加烧伤／4=负面层数的基础攻击技能与敌方单位拼点胜利时，对其施加2层烧伤(每回合每名敌方单位最多3次) 增加烧伤／4=负面强度，施加烧伤／4=负面层数或施加特殊烧伤的基础攻击技能增加相当于其拥有量的攻击等级(最多3级) - 若该技能拥有量不低于3个，则额外增加2级攻击等级",
+   "icons": [
+    "icons/9772.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9773",
+   "name": "荆棘战斗靴",
+   "system": "破裂",
+   "system_raw": "破裂",
+   "tier": 3,
+   "price": 149,
+   "sin": "忧郁",
+   "limited": "LCB定期体检",
+   "limited_synth": false,
+   "effect": "施加破裂／4=负面层数的基础攻击技能与敌方单位拼点胜利时，对其施加3层破裂／4=负面(每回合每名敌方单位最多2次) 命中时，若目标敌方单位未带有破裂／4=负面，则增加破裂／4=负面强度的硬币效果改为施加破裂／4=负面层数(最多4层，每回合每名敌方单位最多2次，若是异想体则改为每个部位) 增加破裂／4=负面强度或施加破裂／4=负面层数的基础攻击技能增加相当于其拥有量的攻击等级(最多3级) - 若该技能拥有量不低于3个，则额外增加2级攻击等级",
+   "icons": [
+    "icons/9773.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9774",
+   "name": "重燃火花塞",
+   "system": "烧伤",
+   "system_raw": "烧伤",
+   "tier": 3,
+   "price": 248,
+   "sin": "色欲",
+   "limited": "LCB定期体检",
+   "limited_synth": false,
+   "effect": "施加烧伤／4=负面层数的基础攻击技能造成的伤害+20%，施加的烧伤／4=负面层数额外+1层。该技能命中带有烧伤／4=负面或特殊烧伤的敌方单位时，对其施加1层防御等级降低／4=负面(每回合每名友方单位最多2次) 回合开始时，使所有基础攻击技能均为增加烧伤／4=负面强度，施加烧伤／4=负面层数或施加特殊烧伤的技能的友方单位获得相当于其存活回合数的攻击等级提升(不包括登场回合，最多5层)",
+   "icons": [
+    "icons/9774.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9775",
+   "name": "强化剂Mk.4",
+   "system": "破裂",
+   "system_raw": "破裂",
+   "tier": 3,
+   "price": 254,
+   "sin": "暴怒",
+   "limited": "LCB定期体检",
+   "limited_synth": false,
+   "effect": "增加破裂／4=负面强度或施加破裂／4=负面层数的基础攻击技能的最后一枚硬币命中破裂／4=负面强度低于15级的敌方单位时，对其施加3层破裂／4=负面(每回合每名友方单位最多1次) 施加破裂／4=负面层数的基础攻击技能的拼点威力+1，造成的伤害+20%",
+   "icons": [
+    "icons/9775.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9776",
+   "name": "余火",
+   "system": "烧伤",
+   "system_raw": "烧伤",
+   "tier": 3,
+   "price": 257,
+   "sin": "暴怒",
+   "limited": "LCB定期体检",
+   "limited_synth": false,
+   "effect": "回合开始时，对全体敌方单位(若是异想体，则改为部位)施加1~2层烧伤／4=负面 带有烧伤／4=负面的敌方单位受到友方单位增加烧伤／4=负面强度，施加烧伤／4=负面层数或施加特殊烧伤的攻击技能(包括E.G.O技能)的攻击5次时，触发该敌方单位的烧伤／4=负面1次，并使其烧伤／4=负面层数减少1层(每回合每名敌方单位最多2次，若是异想体则改为每个部位)",
+   "icons": [
+    "icons/9776.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9777",
+   "name": "细枝",
+   "system": "破裂",
+   "system_raw": "破裂",
+   "tier": 3,
+   "price": 244,
+   "sin": "暴食",
+   "limited": "LCB定期体检",
+   "limited_synth": false,
+   "effect": "带有破裂／4=负面的敌方单位因受到友方单位增加破裂／4=负面强度或施加破裂／4=负面层数的攻击技能(包括E.G.O技能)的攻击而触发破裂／4=负面3次时，下回合对该敌方单位施加2层攻击等级降低／4=负面(每回合每名敌方单位最多3次，若是异想体则改为每个部位) 通过施加破裂／4=负面层数的基础攻击技能击杀敌方单位时，下回合随机对1名敌方单位施加层数相当于阵亡单位破裂／4=负面层数的破裂／4=负面(每回合最多2次)",
+   "icons": [
+    "icons/9777.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9778",
+   "name": "常规作战用装备",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 3,
+   "price": 252,
+   "sin": "色欲",
+   "limited": "LCB定期体检",
+   "limited_synth": false,
+   "effect": "属于边狱公司的友方单位的2技能攻击等级+1，造成的伤害+15%；3技能的攻击等级+2，造成的伤害+30% 若待命人员中属于边狱公司的友方单位不低于4名，则回合开始时随机使2名友方单位获得2层攻击等级提升",
+   "icons": [
+    "icons/9778.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9779",
+   "name": "作战批准卡",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 3,
+   "price": 252,
+   "sin": "嫉妒",
+   "limited": "LCB定期体检",
+   "limited_synth": false,
+   "effect": "战斗中友方单位阵亡或撤退时，下回合开始时随机使全体友方单位获得共计3层攻击等级提升(每回合最多2次) - 若阵亡或撤退的友方单位数不低于3名，则改为下回合开始时随机使全体友方单位获得共计6层攻击等级提升(每回合最多2次) 回合开始时，使理智值最低的3名友方单位分别恢复15点，10点与5点理智值(不会重复生效，按理智值由低到高顺序，不对侵蚀或陷入恐慌的单位生效)",
+   "icons": [
+    "icons/9779.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9780",
+   "name": "高危作战用装备",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 4,
+   "price": 404,
+   "sin": "忧郁",
+   "limited": "LCB定期体检合成",
+   "limited_synth": true,
+   "effect": "属于边狱公司的友方单位的2技能的攻击等级+2，造成的伤害+20%；3技能的攻击等级+3，造成的伤害+40% 回合开始时，每有1名属于边狱公司的友方单位阵亡或待命，随机使1名友方单位获得2层攻击等级提升 战斗中友方单位阵亡或撤退时，下回合开始时随机使全体友方单位获得共计3层攻击等级提升(平均分配，每回合最多2次) - 若阵亡或撤退的友方单位数不低于3名，则改为下回合开始时随机使全体友方单位获得共计6层攻击等级提升 - 若阵亡或撤退的属于边狱公司的友方单位数不低于3名，则改为下回",
+   "icons": [
+    "icons/9780.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9781",
+   "name": "木质酒杯",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 3,
+   "price": 250,
+   "sin": "暴食",
+   "limited": "肉斩骨断复刻",
+   "limited_synth": false,
+   "effect": "拼点失败时，使自身获得1层守护并恢复3~6点理智值(每回合每名友方单位最多1次) 通过拼点失败的技能的不可摧毁的硬币／4=特殊效果(不包括E.G.O技能)攻击敌方单位时，加算硬币技能的加算硬币威力+(3/硬币数)，造成的伤害+20%(加算硬币威力最少+1)；减算硬币造成的伤害+40%。",
+   "icons": [
+    "icons/9781.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9782",
+   "name": "陈旧的刀柄",
+   "system": "斩击",
+   "system_raw": "斩击",
+   "tier": 3,
+   "price": 248,
+   "sin": "怠惰",
+   "limited": "肉斩骨断复刻",
+   "limited_synth": false,
+   "effect": "回合开始时，使所有友方单位获得1层色欲威力提升。 属于剑契组或黑云会的友方单位改为获得2层色欲威力提升与1层斩击威力提升。",
+   "icons": [
+    "icons/9782.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9783",
+   "name": "绝景",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 4,
+   "price": 408,
+   "sin": "色欲",
+   "limited": "肉斩骨断复刻合成",
+   "limited_synth": true,
+   "effect": "回合开始时，若属于黑云会的友方单位不低于3名，则触发该效果。 回合开始时，使全体友方单位获得2层色欲威力提升与1层斩击威力提升。 属于黑云会的友方单位的基础攻击技能硬币威力+(4/硬币数)(最少+1)，增加的流血／4=负面强度额外+1级，施加的流血／4=负面层数额外+1层，造成的伤害+(80/硬币数)% 属于黑云会的友方单位第一混乱阈值无效，回合开始时若现存体力低于50%，则使自身获得2层守护。本回合受到敌方单位伤害的属于黑云会的友方单位在下回合获得2层迅捷。",
+   "icons": [
+    "icons/9783.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9784",
+   "name": "琢磨",
+   "system": "斩击",
+   "system_raw": "斩击",
+   "tier": 4,
+   "price": 387,
+   "sin": "傲慢",
+   "limited": "肉斩骨断复刻合成",
+   "limited_synth": true,
+   "effect": "回合开始时，若属于剑契组的友方单位不低于3名，则触发该效果。 回合开始时，使全体友方单位获得2层斩击威力提升并使其造成的斩击伤害+35%。 属于剑契组的友方单位对敌方单位造成暴击时，对目标额外造成(自身的呼吸法强度/2)点傲慢伤害。 回合结束时，若属于剑契组的友方单位的呼吸法强度不低于30级，则使其消耗10级呼吸法强度并在下回合获得2层斩击伤害强化。",
+   "icons": [
+    "icons/9784.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9785",
+   "name": "丛云",
+   "system": "斩击",
+   "system_raw": "斩击",
+   "tier": 4,
+   "price": 400,
+   "sin": "色欲",
+   "limited": "肉斩骨断复刻",
+   "limited_synth": false,
+   "effect": "回合开始时，若属于黑云会的友方单位不低于3名，则触发该效果。 使用基础攻击技能的不可摧毁的硬币／4=特殊命中时造成的伤害+(40/硬币数)%(不包括E.G.O技能)，若该单位属于黑云会，则改为造成的伤害+(80/硬币数)% 使拥有斩击基础攻击技能的属于黑云会的友方单位获得2层斩击伤害强化，回合结束时属于黑云会的友方单位每失去10%的体力，下回合使其获得1层攻击等级提升与1层防御等级提升(最多5层) 若属于黑云会的友方单位阵亡，下回合使属于黑云会的全体友方单位获得2层伤害强化(",
+   "icons": [
+    "icons/9785.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9786",
+   "name": "强化纹身-中指",
+   "system": "打击",
+   "system_raw": "打击",
+   "tier": 2,
+   "price": 200,
+   "sin": "嫉妒",
+   "limited": "深夜清扫",
+   "limited_synth": false,
+   "effect": "打击技能的拼点威力+1 - 属于中指的友方单位改为拼点威力+1，硬币威力+1 - 属于中指的友方单位的主要目标带有报复对象／4=负面时，改为拼点威力+1，硬币威力+1，造成的伤害+10%",
+   "icons": [
+    "icons/9786.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9787",
+   "name": "异文符咒",
+   "system": "破裂",
+   "system_raw": "破裂",
+   "tier": 2,
+   "price": 212,
+   "sin": "暴怒",
+   "limited": "深夜清扫",
+   "limited_synth": false,
+   "effect": "自身的攻击技能击杀带有破裂／4=负面的目标(若是集中遭遇战，则改为破坏部位)时，将目标的破裂／4=负面强度平均施加给全体敌方单位(若是集中遭遇战，则改为所有部位)(每名敌方单位最多2级，向下取整) 自身的攻击技能击杀带有咒杀【迅捷】／4=负面的目标(若是集中遭遇战，则改为破坏部位)时，将目标的破裂／4=负面强度与层数平均施加给全体敌方单位(若是集中遭遇战，则改为所有部位)(每名敌方单位最多2点，向下取整)",
+   "icons": [
+    "icons/9787.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9788",
+   "name": "卯足",
+   "system": "破裂",
+   "system_raw": "破裂",
+   "tier": 2,
+   "price": 210,
+   "sin": "傲慢",
+   "limited": "深夜清扫",
+   "limited_synth": false,
+   "effect": "若自身的速度值高于目标，则令自身增加破裂／4=负面强度或施加破裂／4=负面层数时额外增加(速度值之差/3)级破裂／4=负面强度或额外施加(速度值之差/3)层破裂／4=负面",
+   "icons": [
+    "icons/9788.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9789",
+   "name": "忠义锁链",
+   "system": "打击",
+   "system_raw": "打击",
+   "tier": 3,
+   "price": 253,
+   "sin": "色欲",
+   "limited": "深夜清扫",
+   "limited_synth": false,
+   "effect": "友方单位受到攻击时，使与该友方单位属于同一阵营的全体友方单位造成的打击伤害+5%(每回合最多+15%) 属于中指的友方单位改为获得1层攻击等级提升并使造成的打击伤害+10%(每回合最多3次，每回合最多+30%)",
+   "icons": [
+    "icons/9789.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9790",
+   "name": "镌刻的异文",
+   "system": "破裂",
+   "system_raw": "破裂",
+   "tier": 3,
+   "price": 245,
+   "sin": "忧郁",
+   "limited": "深夜清扫",
+   "limited_synth": false,
+   "effect": "与带有破裂／4=负面的目标拼点时，使自身的拼点威力+(目标的破裂／4=负面强度/20)(最多+2) - 与带有咒杀【迅捷】／4=负面的目标拼点时，改为使自身的拼点威力+(目标的破裂／4=负面强度/15)(最多+3) 通过咒杀【迅捷】／4=负面效果造成伤害时，对目标造成(咒杀【迅捷】／4=负面伤害量/3)点固定伤害",
+   "icons": [
+    "icons/9790.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9791",
+   "name": "影织斗笠",
+   "system": "斩击",
+   "system_raw": "斩击",
+   "tier": 3,
+   "price": 251,
+   "sin": "暴食",
+   "limited": "深夜清扫",
+   "limited_synth": false,
+   "effect": "回合结束时，使属于黑兽-卯的友方单位在下回合获得2层迅捷 若自身的速度值高于目标或进行单方面攻击，则(速度值之差/3)每有1点，使自身造成的斩击伤害+10%(最多+30%) 若自身的速度值高于目标，则(速度值之差/3)每有1点，使自身受到的伤害-10%(最多-30%)",
+   "icons": [
+    "icons/9791.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9792",
+   "name": "永恒的缘分锁链",
+   "system": "打击",
+   "system_raw": "打击",
+   "tier": 4,
+   "price": 401,
+   "sin": "嫉妒",
+   "limited": "深夜清扫合成",
+   "limited_synth": true,
+   "effect": "回合开始时，若属于中指的友方单位不低于2名，则触发该效果(以参战人员为基准) 友方单位受到攻击时，使与该友方单位属于同一阵营的全体友方单位造成的打击伤害+5%(每回合最多+15%) 属于中指的友方单位改为获得1层攻击等级提升并使造成的打击伤害+10%(每回合最多3次，每回合最多+30%)  ",
+   "icons": [
+    "icons/9792.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9793",
+   "name": "漆字琉璃钿",
+   "system": "破裂",
+   "system_raw": "破裂",
+   "tier": 4,
+   "price": 407,
+   "sin": "暴食",
+   "limited": "深夜清扫合成",
+   "limited_synth": true,
+   "effect": "回合开始时，若拥有增加破裂／4=负面强度或施加破裂／4=负面层数的攻击技能的友方单位不低于5名，则在本场战斗期间触发该效果。(不包括E.G.O技能，不包括待命人员) 自身的攻击技能击杀带有破裂／4=负面的目标(若是集中遭遇战，则改为破坏部位)时，将目标的破裂／4=负面强度施加给全体敌方单位(若是集中遭遇战，则改为所有部位)(每名敌方单位最多3级) 自身的攻击技能击杀带有咒杀【迅捷】／4=负面的目标(若是集中遭遇战，则改为破坏部位)时，将目标的破裂／4=负面强度与层数施加给全体",
+   "icons": [
+    "icons/9793.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9794",
+   "name": "满满当当的燃料罐",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 3,
+   "price": 252,
+   "sin": "暴食",
+   "limited": "深夜清扫",
+   "limited_synth": false,
+   "effect": "[第2、第4顺位友方单位专属] 受到使体力降至0点的伤害时，有60%的概率不会受到伤害并使自身恢复30点体力(每场战斗最多1次) 以下情况不会触发避免阵亡与体力恢复效果 - 受到攻击时技能造成的伤害高于自身体力上限 - 自身带有体力恢复降低／4=负面效果",
+   "icons": [
+    "icons/9794.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9795",
+   "name": "落坠的一滴",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 4,
+   "price": 398,
+   "sin": "色欲",
+   "limited": "梦之终焉，重新开园的拉·曼却领，无尽的游行",
+   "limited_synth": false,
+   "effect": "回合开始时，若拥有消耗血宴／4=特殊的技能的友方单位不低于3名，则在本场战斗期间触发该效果。(不包括E.G.O技能，不包括待命人员) 战斗开始时，若消耗血宴／4=特殊的友方单位攻击目标的流血／4=负面强度不低于30级，则使其流血／4=负面强度减少至15级，并获得层数相当于减少的流血／4=负面强度的血宴／4=特殊。(每回合全体敌方单位共计最多1次，群体技能仅对主要目标生效) 该效果每获得10层血宴／4=特殊，下回合使拥有消耗血宴／4=特殊的技能的友方单位获得1层威力提升与1层伤",
+   "icons": [
+    "icons/9795.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9796",
+   "name": "憋闷的吐息",
+   "system": "呼吸",
+   "system_raw": "呼吸法",
+   "tier": 4,
+   "price": 400,
+   "sin": "嫉妒",
+   "limited": "5号线",
+   "limited_synth": false,
+   "effect": "若第5顺位友方单位的呼吸法／4=正面强度与呼吸法／4=正面层数之和不低于50级，则其技能拼点胜利或单方面攻击时，该技能中的所有硬币必定朝向正面(若是减算硬币，则改为反面)，并使该技能暴击时造成的伤害+80%(每场战斗最多1次，不包括E.G.O技能) 若编入的拥有增加呼吸法／4=正面强度或获得呼吸法／4=正面层数的攻击技能的友方单位不低于5名，则使第5顺位友方单位暴击时造成的伤害+60%(每额外编入1名符合以上条件的友方单位，使暴击时造成的伤害额外+20%，包括待命人员)",
+   "icons": [
+    "icons/9796.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9797",
+   "name": "注定破碎的火炮",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 4,
+   "price": 398,
+   "sin": "忧郁",
+   "limited": "5号线",
+   "limited_synth": false,
+   "effect": "回合开始时，每回合使自身获得2层火力并对自身施加2层易碎／4=负面 从第2回合起，每回合额外获得1层火力并额外施加1层易碎／4=负面(最多额外8层)",
+   "icons": [
+    "icons/9797.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9798",
+   "name": "贪欲之棘",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 4,
+   "price": 397,
+   "sin": "色欲",
+   "limited": "5号线",
+   "limited_synth": false,
+   "effect": "关卡开始时，获得100层血宴／4=特殊 回合开始时，对全体带有流血／4=负面的敌方单位(或部位)施加2层贪食棘／4=负面。 若全体敌方单位(或所有部位)均带有流血／4=负面，则对其施加4层贪食棘／4=负面。",
+   "icons": [
+    "icons/9798.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9799",
+   "name": "某种哲学",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 6,
+   "price": 999,
+   "sin": "怠惰",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "饰品合成概率固定为100%",
+   "icons": [
+    "icons/9799.png"
+   ],
+   "prototype_strength": 10.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9800",
+   "name": "富",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 6,
+   "price": 999,
+   "sin": "嫉妒",
+   "limited": "特殊事件",
+   "limited_synth": false,
+   "effect": "所有饰品的购买与强化费用固定为1。 每拥有500点经费，使全体友方单位获得1层攻击等级提升／4=正面(最多20层)",
+   "icons": [
+    "icons/9800.png"
+   ],
+   "prototype_strength": 10.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9801",
+   "name": "强韧丸",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 2,
+   "price": 201,
+   "sin": "怠惰",
+   "limited": "四大家族与欲念",
+   "limited_synth": false,
+   "effect": "回合开始时，使体力上限最高的1名友方单位获得(本场战斗其受到来自敌方单位技能攻击的伤害次数)层防御等级提升(最多6层)。",
+   "icons": [
+    "icons/9801.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9802",
+   "name": "电击斧",
+   "system": "充能",
+   "system_raw": "充能",
+   "tier": 2,
+   "price": 202,
+   "sin": "嫉妒",
+   "limited": "四大家族与欲念",
+   "limited_synth": false,
+   "effect": "消耗充能层数的技能攻击命中时，使目标增加1级破裂／4=负面强度(每个技能最多3次) 根据编入的拥有施加破裂／4=负面或获得充能的攻击技能的友方单位数，相应强化本饰品效果(不包括E.G.O技能，包括待命人员)。 - 不低于6名 对敌方单位造成破裂／4=负面伤害时，使自身获得1层充能(每个技能最多3次) - 不低于8名 消耗充能层数的技能攻击命中时，对目标施加1层破裂／4=负面(每个技能最多3次)",
+   "icons": [
+    "icons/9802.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9803",
+   "name": "镜中花",
+   "system": "破裂",
+   "system_raw": "破裂",
+   "tier": 3,
+   "price": 255,
+   "sin": "暴食",
+   "limited": "不思观望",
+   "limited_synth": false,
+   "effect": "每回合开始时，使全体敌方单位增加3级破裂／4=负面强度并对其施加1层破裂／4=负面(若是集中遭遇战，则改为所有部位) 根据编入的拥有施加破裂／4=负面或获得呼吸法的攻击技能的友方单位数，相应强化本饰品效果(不包括E.G.O技能，包括待命人员)。 - 不低于6名 技能命中并触发破裂／4=负面伤害时，使自身获得1层呼吸法(每个技能最多3次) - 不低于10名 技能命中并暴击时，对目标施加1层破裂／4=负面(每个技能最多3次)",
+   "icons": [
+    "icons/9803.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9804",
+   "name": "水中月",
+   "system": "呼吸",
+   "system_raw": "呼吸法",
+   "tier": 3,
+   "price": 261,
+   "sin": "暴食",
+   "limited": "不思观望",
+   "limited_synth": false,
+   "effect": "攻击命中带有的破裂／4=负面强度不低于5级的敌方单位时，使自身增加1级呼吸法强度并使自身获得1层呼吸法(每个技能最多3次)。 根据编入的拥有施加破裂／4=负面或获得呼吸法的攻击技能的友方单位数，相应强化本饰品效果(不包括E.G.O技能，包括待命人员)。 技能攻击命中时，若目标的破裂／4=负面强度不低于20级，则使该技能暴击时造成的伤害+10%(每有1名编入且符合以上条件的友方单位，使该技能暴击时造成的伤害额外+3%) - 不低于12名 技能命中并暴击时，随机解除自身1种可解除",
+   "icons": [
+    "icons/9804.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9805",
+   "name": "灰色星座的加护",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 3,
+   "price": 261,
+   "sin": "傲慢",
+   "limited": "憎恶与绝望",
+   "limited_synth": false,
+   "effect": "[第1顺位友方单位专属]  关卡开始时，使自身获得加护（饰品）／3=加护／4=正面",
+   "icons": [
+    "icons/9805.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9806",
+   "name": "未被选中之人",
+   "system": "沉沦",
+   "system_raw": "沉沦",
+   "tier": 2,
+   "price": 197,
+   "sin": "嫉妒",
+   "limited": "憎恶与绝望",
+   "limited_synth": false,
+   "effect": "友方单位受到攻击时，使攻击者增加3级沉沦／4=负面强度  友方单位阵亡时，下回合使全体友方单位获得2层强壮(每回合最多1次)",
+   "icons": [
+    "icons/9806.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9807",
+   "name": "泪锋之剑",
+   "system": "沉沦",
+   "system_raw": "沉沦",
+   "tier": 3,
+   "price": 254,
+   "sin": "忧郁",
+   "limited": "憎恶与绝望",
+   "limited_synth": false,
+   "effect": "友方单位的技能命中时，若目标的理智值不高于-20点，则对目标造成(目标的沉沦／4=负面强度)点忧郁伤害(每个技能最多1次)  - 若该技能为突刺技能，则对目标额外造成(目标的沉沦／4=负面层数/2)点固定伤害(每个技能最多1次)",
+   "icons": [
+    "icons/9807.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9808",
+   "name": "魔法少女的爱之礼物",
+   "system": "充能",
+   "system_raw": "充能",
+   "tier": 2,
+   "price": 201,
+   "sin": "色欲",
+   "limited": "憎恶与绝望",
+   "limited_synth": false,
+   "effect": "友方单位获得或消耗充能层数或特殊充能的技能命中时，随机使1名友方单位恢复3点体力或理智值(不包括体力或理智值为最大值的友方单位)  友方单位解除恐慌或E.G.O侵蚀时，使其恢复20点理智值",
+   "icons": [
+    "icons/9808.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9809",
+   "name": "可用之处已尽，郁积的憎恶",
+   "system": "充能",
+   "system_raw": "充能",
+   "tier": 3,
+   "price": 247,
+   "sin": "暴怒",
+   "limited": "憎恶与绝望",
+   "limited_synth": false,
+   "effect": "通过攻击技能消耗充能层数时，下回合使自身获得(消耗的充能层数/2)层攻击等级提升(每回合最多10层，包括特殊充能)  回合结束时，若本回合有友方单位失去了理智值，则下回合使其获得1层强壮并对其施加1层易损／4=负面",
+   "icons": [
+    "icons/9809.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9810",
+   "name": "精神屏蔽力场",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 2,
+   "price": 205,
+   "sin": "暴食",
+   "limited": "憎恶与绝望",
+   "limited_synth": false,
+   "effect": "关卡开始时，使全体友方单位获得2层精神屏蔽力场",
+   "icons": [
+    "icons/9810.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9811",
+   "name": "价值处置",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 2,
+   "price": 203,
+   "sin": "怠惰",
+   "limited": "憎恶与绝望",
+   "limited_synth": false,
+   "effect": "战斗中友方单位阵亡时，获得所有属性的罪孽碎片各2个  战斗开始时，若本回合有解除待命的友方单位，则使理智值最低的2名友方单位恢复10点理智值(每回合最多1次，不包括陷入恐慌或E.G.O侵蚀的友方单位)",
+   "icons": [
+    "icons/9811.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9812",
+   "name": "交织的时间",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 2,
+   "price": 147,
+   "sin": "暴怒",
+   "limited": "时间杀人时间复刻",
+   "limited_synth": false,
+   "effect": "使敌方单位振幅转换／4=特殊或振幅纠缠／4=特殊时，使其震颤引爆／4=负面(每回合每名友方单位最多1次)",
+   "icons": [
+    "icons/9812.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9813",
+   "name": "紧急授予型搜查官徽章",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 2,
+   "price": 172,
+   "sin": "嫉妒",
+   "limited": "时间杀人时间复刻",
+   "limited_synth": false,
+   "effect": "[第3顺位友方单位专属] 受到体力减少至0点的伤害时，体力不会低于1点，立即恢复体力上限80%的体力并解除自身的混乱(每场战斗每名友方单位最多1次，向上取整) 本E.G.O饰品触发时，下回合起，本场战斗期间每回合开始时使自身获得2层强壮并对自身施加1层易损／4=负面 若自身属于T公司员工，则自身获得时间租赁时，使自身额外获得1层 若自身属于T公司员工，则目标带有时间延付／4=负面时，使自身攻击技能造成的伤害+10%",
+   "icons": [
+    "icons/9813.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9814",
+   "name": "强制纠缠定序器",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 3,
+   "price": 243,
+   "sin": "怠惰",
+   "limited": "时间杀人时间复刻",
+   "limited_synth": false,
+   "effect": "回合开始时，使震颤／4=负面层数最高的1名友方单位的震颤／4=负面以震颤-分配／4=负面振幅纠缠／4=特殊",
+   "icons": [
+    "icons/9814.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9816",
+   "name": "超精密时间加速装置",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 4,
+   "price": 393,
+   "sin": "怠惰",
+   "limited": "时间杀人时间复刻",
+   "limited_synth": false,
+   "effect": "[第1顺位友方单位专属] 适用于拥有增加震颤／4=负面强度，施加震颤／4=负面层数或触发震颤引爆／4=负面的基础攻击技能的友方单位 关卡开始时，使自身获得5层超精密时间加速",
+   "icons": [
+    "icons/9816.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9817",
+   "name": "蓝星碎片",
+   "system": "沉沦",
+   "system_raw": "沉沦",
+   "tier": 3,
+   "price": 246,
+   "sin": "忧郁",
+   "limited": "",
+   "limited_synth": false,
+   "effect": "士气低落或陷入恐慌的敌方单位技能的最终威力-1(没有理智值的敌方单位改为带有的沉沦／4=负面强度不低于25级时触发) - 增加沉沦／4=负面强度，施加沉沦／4=负面层数或施加特殊沉沦的技能对该敌方单位造成伤害时，对其施加2层防御等级降低／4=负面(每回合最多2次)",
+   "icons": [
+    "icons/9817.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9818",
+   "name": "被遗落的次元护手",
+   "system": "充能",
+   "system_raw": "充能",
+   "tier": 3,
+   "price": 252,
+   "sin": "嫉妒",
+   "limited": "WARP快车谋杀案复刻",
+   "limited_synth": false,
+   "effect": "消耗充能层数或特殊充能的技能对敌方单位造成伤害时，本回合使其物理抗性中最低的抗性+0.1(每回合最多1次)",
+   "icons": [
+    "icons/9818.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9819",
+   "name": "血炎刀",
+   "system": "烧伤",
+   "system_raw": "烧伤",
+   "tier": 2,
+   "price": 201,
+   "sin": "暴怒",
+   "limited": "切磋琢春",
+   "limited_synth": false,
+   "effect": "战斗的首个回合开始时，使拥有使自身增加烧伤／4=负面强度的基础攻击技能的友方单位增加5级烧伤／4=负面强度并使其恢复8点理智值 属于黑兽-酉的友方单位恢复体力至多恢复至体力上限的49%，但受到的伤害与恢复-50%",
+   "icons": [
+    "icons/9819.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9820",
+   "name": "黑铁马胄",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 2,
+   "price": 205,
+   "sin": "暴食",
+   "limited": "切磋琢春",
+   "limited_synth": false,
+   "effect": "回合开始时，使防御等级最高的1名友方单位获得(其防御等级/3)点护盾(优先使属于黑兽-午的单位获得，最多15点护盾) 带有护盾的友方单位拼点胜利时，使敌方单位增加(自身的速度值/2)级震颤／4=负面强度，并在下回合使自身获得2层迅捷与2层防御等级提升(每回合每名友方单位最多1次)",
+   "icons": [
+    "icons/9820.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9821",
+   "name": "蒙蔽心扉的红布",
+   "system": "斩击",
+   "system_raw": "斩击",
+   "tier": 3,
+   "price": 259,
+   "sin": "傲慢",
+   "limited": "切磋琢春",
+   "limited_synth": false,
+   "effect": "[第1顺位友方单位专属] 其他友方单位单方面攻击命中敌方单位时，下回合使自身获得1层攻击等级提升(每回合每名友方单位最多1次，每回合最多6次) 其他友方单位进行战场撤退／4=特殊时，下回合使自身获得1层斩击威力提升与1层斩击伤害强化(每回合最多1次) 符合所有条件时，下回合使自身获得1层威力提升(每回合最多1次)",
+   "icons": [
+    "icons/9821.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9822",
+   "name": "品德 - 智",
+   "system": "破裂",
+   "system_raw": "破裂",
+   "tier": 2,
+   "price": 202,
+   "sin": "忧郁",
+   "limited": "切磋琢春",
+   "limited_synth": false,
+   "effect": "[第6顺位友方单位专属] 使用增加破裂／4=负面强度或施加破裂／4=负面层数的攻击技能(包括E.G.O技能)拼点胜利时，下回合使自身获得2层防御等级提升(每回合最多1次) - 属于家主候选人的单位下回合额外获得1层迅捷",
+   "icons": [
+    "icons/9822.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9823",
+   "name": "品德 - 勇",
+   "system": "破裂",
+   "system_raw": "破裂",
+   "tier": 2,
+   "price": 202,
+   "sin": "暴食",
+   "limited": "切磋琢春",
+   "limited_synth": false,
+   "effect": "[第6顺位友方单位专属] 使用增加破裂／4=负面强度或施加破裂／4=负面层数的攻击技能(包括E.G.O技能)拼点胜利时，下回合使自身获得2层攻击等级提升(每回合最多1次) - 属于家主候选人的单位下回合额外获得3层攻击等级提升",
+   "icons": [
+    "icons/9823.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9824",
+   "name": "品德 - 仁",
+   "system": "破裂",
+   "system_raw": "破裂",
+   "tier": 2,
+   "price": 202,
+   "sin": "嫉妒",
+   "limited": "切磋琢春",
+   "limited_synth": false,
+   "effect": "[第6顺位友方单位专属] 使用增加破裂／4=负面强度或施加破裂／4=负面层数的攻击技能(包括E.G.O技能)拼点胜利时，使自身恢复15点体力(每回合最多1次) - 属于家主候选人的单位下回合额外获得1层守护",
+   "icons": [
+    "icons/9824.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9825",
+   "name": "切磋琢磨",
+   "system": "破裂",
+   "system_raw": "破裂",
+   "tier": 4,
+   "price": 399,
+   "sin": "忧郁",
+   "limited": "切磋琢春合成",
+   "limited_synth": true,
+   "effect": "[第6顺位友方单位专属] 使用增加破裂／4=负面强度或施加破裂／4=负面层数的攻击技能(包括E.G.O技能)拼点胜利时，使自身恢复20点体力并在下回合获得3层攻击等级提升与3层防御等级提升(每回合最多1次) - 若自身属于家主候选人，则下回合额外使包括自身在内的全体友方单位获得1层迅捷，1层守护与3层攻击等级提升",
+   "icons": [
+    "icons/9825.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9826",
+   "name": "绍兴酒",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 2,
+   "price": 199,
+   "sin": "暴食",
+   "limited": "切磋琢春",
+   "limited_synth": false,
+   "effect": "[第2顺位友方单位专属] 自身每失去1%的体力，使自身基础技能造成的伤害+1%(最多+10%)",
+   "icons": [
+    "icons/9826.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9827",
+   "name": "家人的怨恨",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 4,
+   "price": 201,
+   "sin": "色欲",
+   "limited": "极限模式节点-拉·曼却领之主",
+   "limited_synth": false,
+   "effect": "关卡内生成的血宴／4=特殊变为2倍 增加流血／4=负面强度，施加流血／4=负面层数与施加特殊流血的技能攻击后，使自身恢复造成伤害量30%的体力(最多20点) - 通过以上效果恢复体力时，下回合使自身获得1层强壮(最多2层) 共用消耗血宴总数／4=特殊层数每有50层，",
+   "icons": [
+    "icons/9827.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9828",
+   "name": "为了指挥官",
+   "system": "震颤",
+   "system_raw": "震颤",
+   "tier": 4,
+   "price": 201,
+   "sin": "暴怒",
+   "limited": "极限模式节点-插翅虎",
+   "limited_synth": false,
+   "effect": "[第1顺位友方单位专属] 使用消耗弹药／4=特殊的技能时，触发以下效果 - 下回合使自身获得3层迅捷(每回合最多1次) - 命中时使目标震颤引爆／4=负面，消耗其1层震颤／4=负面(每回合最多2次) - 拼点胜利后命中时，若目标带有烧伤／4=负面与震颤／4=负面(包括特殊震颤与特殊烧伤)，",
+   "icons": [
+    "icons/9828.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9829",
+   "name": "中指规矩",
+   "system": "打击",
+   "system_raw": "打击",
+   "tier": 4,
+   "price": 201,
+   "sin": "嫉妒",
+   "limited": "极限模式节点-即刻处刑时间",
+   "limited_synth": false,
+   "effect": "打击基础技能的硬币威力+1，属于中指的友方单位改为硬币威力+2 友方单位受到攻击时，下回合使全体友方单位获得2层攻击等级提升(每回合最多3次) 战斗中属于中指的友方单位不低于3名时，触发以下效果 战斗开始时，嫉妒共鸣数每有1点，获得1层强壮与1层守护(最多3层) 属于中指的友方单位使用嫉妒基础技能时，",
+   "icons": [
+    "icons/9829.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9830",
+   "name": "可米的小小礼物",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 4,
+   "price": 201,
+   "sin": "暴食",
+   "limited": "极限模式节点-仲春夜之梦2",
+   "limited_synth": false,
+   "effect": "使关卡的首个回合开始时与解除待命的全体友方单位获得3层备用糖果 若友方单位上回合未消耗备用糖果，则回合开始时使其获得1层饥饿（饰品）／4=负面／2=饥饿／3=饥饿（饰品）",
+   "icons": [
+    "icons/9830.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9840",
+   "name": "W公司制式帽子",
+   "system": "充能",
+   "system_raw": "充能",
+   "tier": 2,
+   "price": 204,
+   "sin": "嫉妒",
+   "limited": "WARP快车谋杀案复刻",
+   "limited_synth": false,
+   "effect": "使用获得充能层数或特殊充能的技能后，使自身获得相应层数的应急力场电池(每个友方单位最多7层)",
+   "icons": [
+    "icons/9840.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9841",
+   "name": "C型清扫人员装备套组",
+   "system": "充能",
+   "system_raw": "充能",
+   "tier": 4,
+   "price": 401,
+   "sin": "嫉妒",
+   "limited": "WARP快车谋杀案复刻合成",
+   "limited_synth": true,
+   "effect": "使用获得充能层数或特殊充能的技能后，使自身获得相应层数的应急力场电池(每个友方单位最多7层) 消耗充能层数或特殊充能的技能造成的伤害+(编队中拥有获得或消耗充能层数或特殊充能的友方单位数)%(包括编队中全体单位) 消耗充能层数或特殊充能的1技能的拼点威力+3，造成的伤害+15%  - 使用该技能时，使自身获得4层充能与1层充能力场(每回合每名友方单位最多1次) 属于W公司的友方单位获得以下效果 ",
+   "icons": [
+    "icons/9841.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9842",
+   "name": "由血而成之肉，由肉而成之血",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 3,
+   "price": 251,
+   "sin": "色欲",
+   "limited": "WARP快车谋杀案复刻",
+   "limited_synth": false,
+   "effect": "根据编入的拥有消耗血宴／4=特殊的攻击技能的友方单位数，相应强化本饰品效果(不包括E.G.O技能，包括编队中全体单位) 波次的首个回合开始时，获得(编入单位数×20)层血宴／4=特殊，使全体目标增加3级流血／4=负面强度并对其施加3层流血／4=负面(每波次最多获得100层血宴／4=特殊) 友方单位受到的流血／4=负面伤害-(编入单位数×10)%(受到的流血／4=负面伤害最少为1点，最多-40%) - 减少的伤害不会影响生成的血宴／4=特殊 ",
+   "icons": [
+    "icons/9842.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9843",
+   "name": "硬血长柄刀",
+   "system": "流血",
+   "system_raw": "流血",
+   "tier": 3,
+   "price": 247,
+   "sin": "色欲",
+   "limited": "WARP快车谋杀案复刻",
+   "limited_synth": false,
+   "effect": "根据编入的拥有消耗血宴／4=特殊的攻击技能的友方单位数，相应强化本饰品效果(不包括E.G.O技能，包括编队中全体单位) 关卡开始时，使全体友方单位获得(编入单位数-2)层硬血铸造(最多3层)",
+   "icons": [
+    "icons/9843.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9991",
+   "name": "黑暗的残影",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 1,
+   "price": 100,
+   "sin": "色欲",
+   "limited": "重复获得同一件饰品",
+   "limited_synth": false,
+   "effect": "视作1级E.G.O饰品，可在商店中进行售卖或作为合成材料使用。",
+   "icons": [
+    "icons/9991.png"
+   ],
+   "prototype_strength": 2.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9992",
+   "name": "微茫的残影",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 2,
+   "price": 200,
+   "sin": "色欲",
+   "limited": "重复获得同一件饰品",
+   "limited_synth": false,
+   "effect": "视作2级E.G.O饰品，可在商店中进行售卖或作为合成材料使用。",
+   "icons": [
+    "icons/9992.png"
+   ],
+   "prototype_strength": 4.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9993",
+   "name": "闪耀的残影",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 3,
+   "price": 300,
+   "sin": "色欲",
+   "limited": "重复获得同一件饰品",
+   "limited_synth": false,
+   "effect": "视作3级E.G.O饰品，可在商店中进行售卖或作为合成材料使用。",
+   "icons": [
+    "icons/9993.png"
+   ],
+   "prototype_strength": 6.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9994",
+   "name": "辉煌的残影",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 4,
+   "price": 400,
+   "sin": "色欲",
+   "limited": "重复获得同一件饰品",
+   "limited_synth": false,
+   "effect": "视作4级E.G.O饰品，可在商店中进行售卖或作为合成材料使用。",
+   "icons": [
+    "icons/9994.png"
+   ],
+   "prototype_strength": 8.0,
+   "strength_source": "tier_linear"
+  },
+  {
+   "id": "9995",
+   "name": "月之残影",
+   "system": null,
+   "system_raw": "泛用",
+   "tier": 5,
+   "price": 500,
+   "sin": "色欲",
+   "limited": "重复获得同一件饰品",
+   "limited_synth": false,
+   "effect": "视作5级E.G.O饰品，可在商店中进行售卖或作为合成材料使用。",
+   "icons": [
+    "icons/9995.png"
+   ],
+   "prototype_strength": 10.0,
+   "strength_source": "tier_linear"
+  }
+ ]
+}
