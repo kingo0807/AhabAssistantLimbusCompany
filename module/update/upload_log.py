@@ -164,9 +164,10 @@ def collect_logs(max_bytes: int = MAX_BYTES, note: str = "") -> bytes:
             except OSError as e:
                 log.debug(f"读取上一份日志失败（已忽略）: {e}")
         if backup_blob:
+            truncated = "（超预算，已截尾）" if backup_size and len(backup_blob) < backup_size else ""
             manifest.append(
                 f"logs/{backup_name}\t{len(backup_blob)} bytes "
-                f"(上一份日志 {backup_size} bytes，从最后一局开头截到文件尾)"
+                f"(上一份日志 {backup_size} bytes，整份带{truncated})"
             )
         manifest.append(f"logs/{log_name}\t{len(log_blob)} bytes (原文件 {len(raw)} bytes)")
         first_line = raw.split(b"\n", 1)[0].decode("utf-8", "replace").strip()

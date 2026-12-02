@@ -476,6 +476,13 @@ class Shop:
                 raise self.RestartGame()
 
             my_remaining_money = self._get_cost()
+            if my_remaining_money < 0:
+                # 余额 OCR 偶发读不到（2026-12-01 22:14 出现过一次，白跳过一次刷新），
+                # 重截一张图再读一次，还读不到才放弃
+                sleep(0.5)
+                while auto.take_screenshot() is None:
+                    continue
+                my_remaining_money = self._get_cost()
             if my_remaining_money >= 0:
                 # 让记账基准跟上（刷新、技能替换也会花钱，都在这之后发生）
                 self._shop_money = my_remaining_money
