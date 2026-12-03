@@ -58,7 +58,9 @@ def count_shelf_slots(image):
 
 class Shop:
     def __init__(self, team_setting: TeamSetting):
-        self.system = all_systems[team_setting.team_system]  # 队伍体系
+        self.system = all_systems[team_setting.team_system]  # 队伍体系（英文，如 burn）
+        # 体系名（中文）：档位表按中文体系名分组（烧伤/流血/…），和 self.system 的英文不同
+        self.system_zh = system_cn_zh.get(self.system, "")
         self.sinner_team = team_setting.sinner_order  # 选择的罪人序列
         # 获取舍弃的饰品体系列表
         self.shop_sell_list = []
@@ -196,8 +198,8 @@ class Shop:
             # 余额反而变多（进层收益/刷新后重排），只把基准更新掉，不当作消费
             self._shop_money = money
 
-    def _log_shelf_names(self):
-        """观测用：按 4 列 × 2 行固定网格读货架名字，打一行日志核对 OCR 准确率。
+    def _read_shelf(self):
+        """读货架：按 4 列 × 2 行固定网格读名字 + 档位，返回 [(slot, name, label, cx, cy, tier_sys)]。
 
         坐标取自 2026-11-25 的真实商店截图（1280x720，`shop_L1_*.png`）：
         第一列名字条左边缘 x=545、列距 153.5；第一行名字条顶部 y=328、行距 150；
@@ -205,16 +207,19 @@ class Shop:
         **之前按 3 列标定是错的**（第 4 列永远读不到、前 3 列还右移），2026-11-30 改回 4 列。
         只读 2 行：第三行的 y 已超出商品区、会读到底部队伍栏的血量数字
         （2026-11-24 实测 slot 6~8 读出来是 `4523845`/`45307` 这种）。
-        **不参与任何购买决策**，失败只记 debug。
+
+        返回的 `(cx, cy)` 是**卡片图标中心**，`_tier_buy` 直接点它；
+        OCR 或索引失败时返回空列表，调用方按「没有档位」处理。
         """
         if auto.screenshot is None:
-            return
+            return []
         w, h = auto.screenshot.size
         x0, y0 = 0.4258 * w, 0.4556 * h    # 545/1280, 328/720（名字条左上角）
         cell_w = 0.1199 * w                # 153.5/1280 列距
         cell_h = 0.2083 * h                # 150/720 行距
         name_w = 0.1047 * w                # 134/1280（8 字名「替换堂吉诃德的技能」要 134 才不切）
         name_h = 0.0361 * h                # 26/720
+        items = []
         for r in range(2):
             for c in range(4):
                 slot = r * 4 + c
@@ -226,13 +231,18 @@ class Shop:
                     continue
                 texts = auto.get_text_from_screenshot((bx0, by0, bx1, by1)) or []
                 name = "".join(t.strip() for t in texts).replace(" ", "")
-                label = self._shelf_label(name)
+                label, tier_sys = self._shelf_label_full(name)
+                # 卡片图标中心：x 用格宽居中（=价格币那一列），y 在名字条上方约 8% 图高
+                cx = int(x0 + c * cell_w + cell_w / 2)
+                cy = int(y0 + r * cell_h - 0.08 * h)
+                items.append((slot, name, label, cx, cy, tier_sys))
                 log.info(f"[商店] 商品 slot={slot} 名字={name if name else '空'} 档位={label or '-'}")
+        return items
 
-    def _shelf_label(self, name: str) -> str | None:
-        """名字 → 礼物档位 S/A/B。拿不到（没数据 / 匹配不上 / 该礼物没评级）返回 None。"""
+    def _shelf_label_full(self, name: str):
+        """名字 → (档位, 档位所属体系)。拿不到（没数据 / 匹配不上 / 没评级）返回 (None, None)。"""
         if not name or name == "空":
-            return None
+            return None, None
         if self._gift_index is None:
             try:
                 from module.mirror.shop_gift_index import default_index
@@ -242,21 +252,53 @@ class Shop:
                 log.debug(f"加载礼物索引失败（已忽略）: {type(e).__name__}: {e}")
                 self._gift_index = False
         if not self._gift_index:
-            return None
+            return None, None
         try:
             hits = self._gift_index.match(name)
             if not hits:
-                return None
-            return self._gift_index.label_of(hits[0][0])
+                return None, None
+            gift = hits[0][0]
+            return self._gift_index.label_of(gift), self._gift_index.system_of(gift)
         except Exception:
-            return None
+            return None, None
+
+    def _tier_buy(self, items) -> int:
+        """档位优先：**本体系**的 S/A 级货架礼物先买。返回买到的件数。
+
+        只碰「档位所属体系 == 本队体系」的礼物；泛用礼物没有档位，走后面的常规购买。
+        S 级排在 A 级前面，同档位按 slot 从左到右。
+        """
+        own = (self.system_zh or "").strip()
+        if not own or not items:
+            return 0
+        targets = [it for it in items if it[2] in ("S", "A") and it[5] == own]
+        if not targets:
+            return 0
+        targets.sort(key=lambda it: (0 if it[2] == "S" else 1, it[0]))
+        bought = 0
+        for slot, name, label, cx, cy, _sys in targets:
+            auto.mouse_click(cx, cy)
+            sleep(0.8)
+            if not auto.click_element("mirror/shop/purchase_assets.png", take_screenshot=True):
+                # 这一格没点开购买面板（可能已售出/买不起），跳过继续
+                auto.mouse_click_blank(times=2)
+                continue
+            sleep(0.5)
+            auto.click_element("mirror/road_in_mir/ego_gift_get_confirm_assets.png", take_screenshot=True)
+            sleep(0.5)
+            auto.mouse_click_blank(times=3)
+            bought += 1
+            self._log_shop_spend(f"档位{label} {name}")
+            log.info(f"[商店] 档位购买 {label}级 {name} slot={slot}")
+        return bought
 
     def buy_gifts(self):
-        # 观测：读一次货架名字（只为核对 OCR 准确率，不参与购买决策）
+        # 读一次货架（名字 + 档位 + 卡片坐标）：档位购买和日志用同一份，避免重复 OCR
         try:
-            self._log_shelf_names()
+            shelf_items = self._read_shelf()
         except Exception as e:
-            log.debug(f"读货架名字失败（已忽略）: {type(e).__name__}: {e}")
+            shelf_items = []
+            log.debug(f"读货架失败（已忽略）: {type(e).__name__}: {e}")
 
         def sort_points(points, complete=0, threshold=40):
             # 第一步：先按 X 坐标排好（左右顺序）
@@ -397,6 +439,15 @@ class Shop:
                             continue
                         else:
                             auto.mouse_click_blank()
+
+            # 档位优先：本体系的 S/A 级货架礼物先买（数据来自 S6 名字 + 档位表）。
+            # 泛用礼物没有档位，交给后面的常规购买流程。
+            try:
+                tier_bought = self._tier_buy(shelf_items)
+                if tier_bought:
+                    complete_count += tier_bought
+            except Exception as e:
+                log.debug(f"档位购买失败（已忽略）: {type(e).__name__}: {e}")
 
             if self.shopping_strategy is False or (
                 self.shopping_strategy and self.shopping_strategy_select in (2, 4, 5)
