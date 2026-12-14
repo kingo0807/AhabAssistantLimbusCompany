@@ -23,11 +23,13 @@ from module.update.check_update import update_manifest_url
 # 仍然直连局域网 NanoKVM Go（不走 Cloudflare 隧道），上限放宽到 12MB。
 # 设备端 aalc-serve.py 的 MAX_BYTES 同为 12MB，两边必须对齐。
 MAX_BYTES = 12 * 1024 * 1024
-# 日志部分上限：当前文件整份 + 上一份轮转日志的最后一局（原始字节）。
-# debugLog.log 按 5MB 切，跑图中途切过一次就只剩后半段，开局要从 .1 里捞；
-# 文本压缩率高，10MB 原始日志进 zip 后通常只有 1MB 左右，不会挤掉截图。
-LOG_MAX_BYTES = 10 * 1024 * 1024
-BACKUP_LOG_MAX_BYTES = 5 * 1024 * 1024
+# 日志部分：当前文件 + 最近几份轮转文件（原始字节）。
+# 2026-12-14：原来只带「当前 + 上一份最后 5MB」，等于最多 ~2 小时，半天的局必丢
+# （12-12 那包日志只剩 19:56~21:57，白天 9 局全被轮转挤掉）。改成最多 5 份、24MB 原始字节；
+# 文本压缩率约 6~8 倍，进 zip 后通常 3~4MB，不会挤掉截图。
+LOG_MAX_BYTES = 24 * 1024 * 1024
+LOG_FILES_MAX = 5                     # 当前文件 + 最多 4 份轮转
+LOG_ZIP_SOFT_CAP = 5 * 1024 * 1024    # 日志在 zip 里最多占这么多，剩下的留给截图
 # 截图张数：队伍先装（张数少，是核对人格的唯一依据），商店后装
 TEAM_CAPTURES = 2
 SHOP_CAPTURES = 5
@@ -77,18 +79,6 @@ def _newest_log_file() -> tuple[str, str] | None:
     return path, name
 
 
-def _fit_log(data: bytes, budget: int) -> bytes:
-    """超预算时保留头尾各一段：开头有 config/队伍信息，结尾是最新状态。"""
-    if len(data) <= budget:
-        return data
-    head = min(len(data) // 2, max(16 * 1024, int(budget * 0.2)))
-    tail = min(len(data) - head, max(0, budget - head))
-    if tail <= 0:
-        return data[:budget]
-    marker = "\n[...日志过长，中间部分已省略...]\n".encode("utf-8")
-    return data[:head] + marker + data[-tail:]
-
-
 def _read_records() -> bytes:
     """读镜牢战绩 CSV；没有或读失败时返回空（不影响日志上传）。"""
     try:
@@ -117,67 +107,67 @@ def _capture_candidates() -> list[tuple[str, str]]:
     return items
 
 
-def collect_logs(max_bytes: int = MAX_BYTES, note: str = "") -> bytes:
-    """打一个 zip：当前整份日志 + 上一份日志尾巴 + 战绩 CSV + 版本 + 备注 + 截图。
+def _log_files(newest: tuple[str, str]) -> list[tuple[str, str, int]]:
+    """当前日志 + 最近几份轮转（.1 .2 …），从新到旧，返回 [(zip 内名字, 路径, 字节数)]。"""
+    path, name = newest
+    files = [(name, path, os.path.getsize(path))]
+    for i in range(1, LOG_FILES_MAX):
+        candidate = f"{path}.{i}"
+        if not os.path.isfile(candidate):
+            continue
+        size = os.path.getsize(candidate)
+        if size <= 0:
+            continue
+        files.append((f"{name}.{i}", candidate, size))
+    return files
 
-    预算顺序：日志（当前 + 上一份尾巴，最多 8MB）→ 战绩 CSV / 版本 / 备注（几 KB）
-    → 队伍截图 → 商店截图。图片按顺序装到装不下为止，跳过了哪些、为什么跳过，
-    都写进包内的 upload_manifest.txt，不再静默丢弃。
+
+def collect_logs(max_bytes: int = MAX_BYTES, note: str = "") -> bytes:
+    """打一个 zip：最近几份日志 + 战绩 CSV + 版本 + 备注 + 截图。
+
+    预算顺序：日志（当前 + 最多 4 份轮转，原始字节 ≤24MB，zip 内 ≤5MB）
+    → 战绩 CSV / 版本 / 备注（几 KB）→ 队伍截图 → 商店截图。
+    图片按顺序装到装不下为止，跳过了哪些、为什么跳过，都写进包内的 upload_manifest.txt。
     """
     buf = io.BytesIO()
     manifest: list[str] = []
 
     newest = _newest_log_file()
-    log_blob = b""
-    log_name = ""
-    backup_blob = b""
-    backup_name = ""
-    backup_size = 0
-    log_budget = min(LOG_MAX_BYTES, max(64 * 1024, int(max_bytes * 0.85)))
+    log_entries: list[tuple[str, str, int]] = []
     if newest is not None:
-        path, log_name = newest
-        with open(path, "rb") as f:
-            raw = f.read()
-        # 当前文件整份带；debugLog.log 按 5MB 轮转，10MB 日志预算装得下。
-        # 不再按「一局开始」标记截：标记不一定在当前文件里，截了反而会把已完赛那局丢掉。
-        log_blob = _fit_log(raw, log_budget)
-        # 上一份日志从最后一局开头截起：跑图跨轮转时，开局那段在 .1 里。
-        rest = log_budget - len(log_blob)
-        if rest > 64 * 1024:
-            backup_path = path + ".1"
-            try:
-                if os.path.isfile(backup_path):
-                    backup_size = os.path.getsize(backup_path)
-                    with open(backup_path, "rb") as f:
-                        backup_raw = f.read()
-                    # 整份带，不再按「最后一次开始执行」截：
-                    # 2026-11-30 那包上一份日志 5.2MB（含三局 21:33/22:00/22:11），
-                    # 但 rfind 命中的是第 4 局刚写进 .1 的那行（22:16:11），
-                    # 截出来只剩 31 行，三局全丢。预算够（log_budget 10MB，
-                    # .log 194KB + .1 5MB = 5.2MB），没必要为省空间切掉整局。
-                    backup_blob = backup_raw
-                    limit = max(64 * 1024, min(rest, BACKUP_LOG_MAX_BYTES))
-                    if len(backup_blob) > limit:
-                        # 超预算时只留尾部，并在 manifest 里能看出被截过
-                        backup_blob = backup_blob[-limit:]
-                    backup_name = log_name + ".1.tail"
-            except OSError as e:
-                log.debug(f"读取上一份日志失败（已忽略）: {e}")
-        if backup_blob:
-            truncated = "（超预算，已截尾）" if backup_size and len(backup_blob) < backup_size else ""
-            manifest.append(
-                f"logs/{backup_name}\t{len(backup_blob)} bytes "
-                f"(上一份日志 {backup_size} bytes，整份带{truncated})"
-            )
-        manifest.append(f"logs/{log_name}\t{len(log_blob)} bytes (原文件 {len(raw)} bytes)")
-        first_line = raw.split(b"\n", 1)[0].decode("utf-8", "replace").strip()
-        manifest.append(f"日志首行\t{first_line[:160]}")
+        try:
+            log_entries = _log_files(newest)
+        except OSError as e:
+            log.debug(f"枚举日志文件失败（已忽略）: {e}")
 
     with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as zf:
-        if backup_blob:
-            zf.writestr("logs/" + backup_name, backup_blob)
-        if log_name:
-            zf.writestr("logs/" + log_name, log_blob)
+        # 日志从新到旧装：当前文件 → .1 → .2 …，直到原始字节或 zip 预算用完
+        remaining = LOG_MAX_BYTES
+        for index, (zip_name, path, size) in enumerate(log_entries):
+            if remaining <= 0:
+                manifest.append(f"logs/{zip_name}\t{size} bytes\t跳过：日志字节预算已用完")
+                continue
+            if buf.tell() >= LOG_ZIP_SOFT_CAP:
+                manifest.append(f"logs/{zip_name}\t{size} bytes\t跳过：zip 日志预算已满")
+                continue
+            try:
+                with open(path, "rb") as f:
+                    data = f.read()
+            except OSError as e:
+                log.debug(f"读取日志 {zip_name} 失败（已忽略）: {e}")
+                continue
+            truncated = False
+            budget = min(remaining, size)
+            if len(data) > budget:
+                data = data[-budget:]
+                truncated = True
+            remaining -= len(data)
+            zf.writestr("logs/" + zip_name + (".tail" if truncated else ""), data)
+            note_txt = "（超预算，只留尾部）" if truncated else ""
+            manifest.append(f"logs/{zip_name}\t{len(data)} bytes (原文件 {size} bytes{note_txt})")
+            if index == 0:
+                first_line = data.split(b"\n", 1)[0].decode("utf-8", "replace").strip()
+                manifest.append(f"日志首行\t{first_line[:160]}")
 
         # 镜牢战绩：队伍 / 卡包 / 每层耗时，几 KB，无条件带
         records = _read_records()
