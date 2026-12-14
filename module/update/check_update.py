@@ -6,6 +6,7 @@ import time
 from enum import Enum
 from threading import Thread
 from typing import Callable
+from urllib.parse import quote
 
 import requests  # 导入requests模块，用于发送HTTP请求
 from markdown_it import MarkdownIt
@@ -80,6 +81,7 @@ class UpdateThread(QThread):
         self.fallback_download_url = None
 
         self.new_version = ""
+        self.github_assets_url: str | None = None
         # 记录本次检查后“当前版本是否已追平最新版本”，供资源同步门禁读取。
         self.is_current_version_latest = False
 
@@ -157,6 +159,9 @@ class UpdateThread(QThread):
             version = data["version_name"]
             # 同步记录本次检查得到的最新版本号与比较结果，供资源同步门禁直接复用。
             current_version, latest_version = self._set_version_gate_state(version)
+            # 发布工作流使用同一个 tag 命名安装包，确认更新时可直接下载。
+            tag = quote(version, safe="")
+            self.github_assets_url = f"https://github.com/{self.user}/{self.repo}/releases/download/{tag}/AALC_{tag}.7z"
             # 第二步：整理更新日志正文，去掉图片，生成可展示文本。
             content = self._build_release_note_content(data["release_note"])
 
@@ -172,10 +177,10 @@ class UpdateThread(QThread):
                 current_version, latest_version = self._set_version_gate_state(version)
                 # 回退到 GitHub 后同样整理更新日志正文。
                 content = self._build_release_note_content(data["body"])
-                assets_url = self.get_download_url_from_assets(data["assets"])
+                self.github_assets_url = self.get_download_url_from_assets(data["assets"])
 
                 # 若当前回退源未携带可下载资产，则按“当前无需更新”处理。
-                if assets_url is None:
+                if self.github_assets_url is None:
                     self.updateSignal.emit(UpdateStatus.SUCCESS)
                     return
 
@@ -382,7 +387,13 @@ def handle_update_status(
         if not show_update_dialog:
             return
 
-        messages_box = MessageBoxUpdate(update_thread.title, update_thread.content, self.window())
+        # 联网检查期间用户可能移动了窗口，创建模态弹窗前再校正一次位置。
+        window = self.window()
+        ensure_visible = getattr(window, "ensure_window_visible", None)
+        if callable(ensure_visible):
+            ensure_visible()
+
+        messages_box = MessageBoxUpdate(update_thread.title, update_thread.content, window)
         if messages_box.exec():
             # 如果用户确认更新，则从指定的URL下载更新资源
             assets_url = update_thread.get_assets_url()
@@ -579,6 +590,10 @@ def update(assets_url, fallback_url=None):
         log.error(f"下载失败，请检查网络: {e}（已接收 {received / 1048576:.1f} MB）")
     except OSError as e:
         log.error(f"文件操作失败: {e}")
+    finally:
+        # 无论下载成功、失败还是中途结束，都通知主窗口隐藏进度环，
+        # 避免进度环以最终百分比常驻界面、遮挡页面右下角的操作按钮。
+        mediator.download_finished.emit()
 
 
 def start_update_thread(assets_url, fallback_url=None):
