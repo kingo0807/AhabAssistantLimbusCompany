@@ -215,7 +215,7 @@ class Shop:
             return []
         w, h = auto.screenshot.size
         x0, y0 = 0.4258 * w, 0.4556 * h    # 545/1280, 328/720（名字条左上角）
-        cell_w = 0.1199 * w                # 153.5/1280 列距
+        cell_w = 0.1328 * w                # 170/1280 列距（12-12 截图实测：153.5 会让第 4 列偏 50px）
         cell_h = 0.2083 * h                # 150/720 行距
         name_w = 0.1047 * w                # 134/1280（8 字名「替换堂吉诃德的技能」要 134 才不切）
         name_h = 0.0361 * h                # 26/720
@@ -232,8 +232,9 @@ class Shop:
                 texts = auto.get_text_from_screenshot((bx0, by0, bx1, by1)) or []
                 name = "".join(t.strip() for t in texts).replace(" ", "")
                 label, tier_sys = self._shelf_label_full(name)
-                # 卡片图标中心：x 用格宽居中（=价格币那一列），y 在名字条上方约 8% 图高
-                cx = int(x0 + c * cell_w + cell_w / 2)
+                # 卡片图标中心：x 用名字条中心（12-12 截图实测比格中心更贴图标），
+                # y 在名字条上方约 8% 图高（=图标区中心）
+                cx = int(x0 + c * cell_w + name_w / 2)
                 cy = int(y0 + r * cell_h - 0.08 * h)
                 items.append((slot, name, label, cx, cy, tier_sys))
                 log.info(f"[商店] 商品 slot={slot} 名字={name if name else '空'} 档位={label or '-'}")
