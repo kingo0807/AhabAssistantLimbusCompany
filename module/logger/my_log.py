@@ -148,7 +148,7 @@ class Logger(metaclass=SingletonMeta):
             debug_file_handler = SettingConcurrentRotatingFileHandler(
                 "./logs/debugLog.log",
                 maxBytes=5 * 1024 * 1024,  # 每份 5 MB
-                backupCount=10,  # 最多保留 10 份
+                backupCount=20,  # 最多保留 20 份（约 100MB，够 7~10 天）
                 encoding="utf-8",
             )
             file_formatter = deepcopy(console_formatter)
