@@ -143,8 +143,6 @@ if __name__ == "__main__":
         # 如果走到这说明刚才的 bind 突然成功了但又瞬间失败，通常直接退出即可
         sys.exit(1)
 
-    QTimer.singleShot(50, lambda: lang_manager.set_language(lang))
-
     # 5. 只读远程画面接口（给 MaixCAM2 板子/浏览器看游戏窗口，失败不影响主程序）
     try:
         from module.remote_view import start_view_server
