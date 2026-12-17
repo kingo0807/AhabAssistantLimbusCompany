@@ -58,44 +58,15 @@ def version_key(version: str) -> tuple[int, ...]:
     return tuple(int(part) for part in match.group(1).split("."))
 
 
-def github_token() -> str:
-    """私有仓库要用的 GitHub token：环境变量优先，其次两个固定文件。"""
-    for name in ("AALC_SYNC_TOKEN", "GITHUB_TOKEN"):
-        value = os.environ.get(name, "").strip()
-        if value:
-            return value
-    for path in ("/etc/aalc-sync.token", os.path.expanduser("~/.config/aalc-sync.token")):
-        try:
-            with open(path, "r", encoding="utf-8") as f:
-                value = f.read().strip()
-            if value:
-                return value
-        except OSError:
-            continue
-    return ""
-
-
-def _headers(extra: dict | None = None) -> dict:
-    headers = {"User-Agent": USER_AGENT}
-    token = github_token()
-    if token:
-        headers["Authorization"] = f"Bearer {token}"
-    if extra:
-        headers.update(extra)
-    return headers
-
-
 def http_json(url: str, timeout: int = 30):
-    request = urllib.request.Request(
-        url, headers=_headers({"Accept": "application/vnd.github+json"})
-    )
+    request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/vnd.github+json"})
     with urllib.request.urlopen(request, timeout=timeout) as response:
         return json.loads(response.read().decode("utf-8"))
 
 
-def download(url: str, dest: Path, timeout: int = 3600, accept: str = "") -> None:
+def download(url: str, dest: Path, timeout: int = 3600) -> None:
     """流式下载，每 20MB 打一行进度。"""
-    request = urllib.request.Request(url, headers=_headers({"Accept": accept} if accept else None))
+    request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     started = time.time()
     written = 0
     next_report = 20 * 1024 * 1024
@@ -143,19 +114,6 @@ def asset_url(repo: str, tag: str, name: str) -> str:
 def fetch_asset(repo: str, tag: str, name: str, dest: Path, proxies: list[str], timeout: int) -> str:
     """按代理顺序下载一个 release asset，返回实际成功的 URL。"""
     errors = []
-    if github_token():
-        # 私有仓库：网页直链不认 token（404），改走 API 资产接口
-        # （GET /releases/tags/{tag} 找 id → GET asset url，Accept: application/octet-stream）。
-        try:
-            release = http_json(f"https://api.github.com/repos/{repo}/releases/tags/{tag}")
-            asset = next((a for a in release.get("assets", []) if a.get("name") == name), None)
-            if asset is None:
-                raise RuntimeError(f"{tag} 里没有 {name}")
-            download(asset["url"], dest, timeout=timeout, accept="application/octet-stream")
-            return asset["url"]
-        except Exception as exc:
-            dest.unlink(missing_ok=True)
-            raise RuntimeError(f"API 资产下载失败：{exc!r}")
     for prefix in proxies:
         url = prefix + asset_url(repo, tag, name)
         try:
