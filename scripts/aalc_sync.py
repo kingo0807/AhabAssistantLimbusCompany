@@ -93,9 +93,9 @@ def http_json(url: str, timeout: int = 30):
         return json.loads(response.read().decode("utf-8"))
 
 
-def download(url: str, dest: Path, timeout: int = 3600) -> None:
+def download(url: str, dest: Path, timeout: int = 3600, accept: str = "") -> None:
     """流式下载，每 20MB 打一行进度。"""
-    request = urllib.request.Request(url, headers=_headers())
+    request = urllib.request.Request(url, headers=_headers({"Accept": accept} if accept else None))
     started = time.time()
     written = 0
     next_report = 20 * 1024 * 1024
@@ -143,9 +143,20 @@ def asset_url(repo: str, tag: str, name: str) -> str:
 def fetch_asset(repo: str, tag: str, name: str, dest: Path, proxies: list[str], timeout: int) -> str:
     """按代理顺序下载一个 release asset，返回实际成功的 URL。"""
     errors = []
-    # 私有仓库的资产只认 GitHub 直连（带 Authorization 头），反代拿不到登录态
-    candidates = [""] if github_token() else proxies
-    for prefix in candidates:
+    if github_token():
+        # 私有仓库：网页直链不认 token（404），改走 API 资产接口
+        # （GET /releases/tags/{tag} 找 id → GET asset url，Accept: application/octet-stream）。
+        try:
+            release = http_json(f"https://api.github.com/repos/{repo}/releases/tags/{tag}")
+            asset = next((a for a in release.get("assets", []) if a.get("name") == name), None)
+            if asset is None:
+                raise RuntimeError(f"{tag} 里没有 {name}")
+            download(asset["url"], dest, timeout=timeout, accept="application/octet-stream")
+            return asset["url"]
+        except Exception as exc:
+            dest.unlink(missing_ok=True)
+            raise RuntimeError(f"API 资产下载失败：{exc!r}")
+    for prefix in proxies:
         url = prefix + asset_url(repo, tag, name)
         try:
             download(url, dest, timeout=timeout)
