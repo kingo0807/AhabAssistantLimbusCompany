@@ -1,8 +1,6 @@
-修启动崩溃：name 'QTimer' is not defined。
+修「检查更新」每次都报一条 ERROR 的问题。
 
-- 12-14 同步上游时，上游把 main.py 里「延迟 50ms 再 set_language」那行连同 QTimer 的 import 一起删了
-  （改成先 reload_translator、建完窗口再 retranslate_registered）；合并冲突时旧行被保留下来，
-  import 却没了 → 启动即 NameError。删掉那行旧调用，语言初始化走上游的新流程。
-- 只删一行，没动别的。
-
-其余功能不变。
+- 症状：每次检查更新都打一条「从自建更新源检查更新失败:'UpdateThread' object has no attribute 'user'，尝试回退」。
+- 原因：12-14 同步上游带进来的那两行用了 self.user / self.repo（上游的 UpdateThread 有，我们没有）；
+  异常被兜住后走了回退分支，更新还能用，但每次都多报一条错、主路径被跳过。
+- 修法：删掉那两行（自建源这条路用不到 github_assets_url）。只删了 4 行，别的没动。

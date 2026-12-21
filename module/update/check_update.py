@@ -6,7 +6,6 @@ import time
 from enum import Enum
 from threading import Thread
 from typing import Callable
-from urllib.parse import quote
 
 import requests  # 导入requests模块，用于发送HTTP请求
 from markdown_it import MarkdownIt
@@ -159,9 +158,6 @@ class UpdateThread(QThread):
             version = data["version_name"]
             # 同步记录本次检查得到的最新版本号与比较结果，供资源同步门禁直接复用。
             current_version, latest_version = self._set_version_gate_state(version)
-            # 发布工作流使用同一个 tag 命名安装包，确认更新时可直接下载。
-            tag = quote(version, safe="")
-            self.github_assets_url = f"https://github.com/{self.user}/{self.repo}/releases/download/{tag}/AALC_{tag}.7z"
             # 第二步：整理更新日志正文，去掉图片，生成可展示文本。
             content = self._build_release_note_content(data["release_note"])
 
