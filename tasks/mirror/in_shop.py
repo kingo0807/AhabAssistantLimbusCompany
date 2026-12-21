@@ -294,13 +294,6 @@ class Shop:
         return bought
 
     def buy_gifts(self):
-        # 读一次货架（名字 + 档位 + 卡片坐标）：档位购买和日志用同一份，避免重复 OCR
-        try:
-            shelf_items = self._read_shelf()
-        except Exception as e:
-            shelf_items = []
-            log.debug(f"读货架失败（已忽略）: {type(e).__name__}: {e}")
-
         def sort_points(points, complete=0, threshold=40):
             # 第一步：先按 X 坐标排好（左右顺序）
             points.sort(key=lambda p: p[0])
@@ -372,6 +365,13 @@ class Shop:
             # 自动截图
             if auto.take_screenshot() is None:
                 continue
+            # 货架（名字 + 档位 + 卡片坐标）每轮循环都重读：刷新会把商品整批换掉，
+            # 只读一次的话刷新后 _tier_buy 还拿旧名字点旧坐标（V1.6.46 修）
+            try:
+                shelf_items = self._read_shelf()
+            except Exception as e:
+                shelf_items = []
+                log.debug(f"读货架失败（已忽略）: {type(e).__name__}: {e}")
             if self.shopping_strategy is False or (
                 self.shopping_strategy and self.shopping_strategy_select in (0, 1, 5)
             ):
