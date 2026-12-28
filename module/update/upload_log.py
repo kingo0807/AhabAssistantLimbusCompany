@@ -34,6 +34,8 @@ LOG_ZIP_SOFT_CAP = 8 * 1024 * 1024    # 日志在 zip 里最多占这么多，�
 # 截图张数：队伍先装（张数少，是核对人格的唯一依据），商店后装
 TEAM_CAPTURES = 2
 SHOP_CAPTURES = 5
+# 卡住/异常现场图（stall_*）：战斗超时、选包未确认等，最多带 2 张
+STALL_CAPTURES = 2
 # 镜牢战绩 CSV：几 KB，无条件带（超长时只带尾部）
 RECORD_PATH = os.path.join("records", "mirror_runs.csv")
 RECORD_MAX_BYTES = 512 * 1024
@@ -97,13 +99,15 @@ def _read_records() -> bytes:
 
 
 def _capture_candidates() -> list[tuple[str, str]]:
-    """[(路径, zip 内文件名)]：队伍截图在前、商店截图在后，各自最新的优先。"""
+    """[(路径, zip 内文件名)]：队伍截图在前、然后现场图、商店截图在后，各自最新的优先。"""
     try:
         from module.update.shop_capture import latest_captures
     except Exception as e:
         log.debug(f"读取截图失败（已忽略）: {e}")
         return []
     items = list(latest_captures(limit=TEAM_CAPTURES, prefix="team_"))
+    # stall_* 是 2026-11 加的「现场图」，之前没进候选，等于存了也传不上来
+    items.extend(latest_captures(limit=STALL_CAPTURES, prefix="stall_"))
     items.extend(latest_captures(limit=SHOP_CAPTURES, prefix="shop_"))
     return items
 

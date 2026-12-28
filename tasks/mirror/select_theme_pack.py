@@ -4,6 +4,7 @@ from module.automation import TextMatchResult, auto
 from module.config import cfg, theme_list
 from module.decorator.decorator import begin_and_finish_time_log
 from module.logger import log
+from module.update.shop_capture import capture_stall
 from tasks.base.back_init_menu import back_init_menu
 from utils.path_manager import path_manager
 
@@ -36,6 +37,9 @@ def _drag_select_pack(pack, *, timeout: float = 6.0, interval: float = 0.5) -> b
             if confirmed_frames >= 3:
                 return True
         sleep(min(interval, max(0, deadline - monotonic())))
+    # 12-25 日志里开局选包大量判「未确认」，但看不出当时是什么界面，失败时留一张现场图。
+    # capture_stall 自己吞异常，不会影响主流程。
+    capture_stall("theme_pack")
     log.info("未能确认卡包选择成功，重试")
     return False
 
