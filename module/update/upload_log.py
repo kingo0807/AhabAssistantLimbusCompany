@@ -21,16 +21,17 @@ from module.update.check_update import update_manifest_url
 
 # 2026-11-14：一局镜牢的日志 + 商店截图 + 队伍截图 + 战绩 CSV 一起传，8MB 不够。
 # 仍然直连局域网 NanoKVM Go（不走 Cloudflare 隧道），上限放宽到 12MB。
-# 设备端 aalc-serve.py 的 MAX_BYTES 同为 12MB，两边必须对齐。
-MAX_BYTES = 12 * 1024 * 1024
+# 2026-12-28：12-25 一天就写满 50MB 本地日志，故放大到 64MB（设备 /srv 还有 12G 空）；
+# 设备端 aalc-serve.py 的 MAX_BYTES 同为 64MB，两边必须对齐。
+MAX_BYTES = 64 * 1024 * 1024
 # 日志部分：当前文件 + 最近几份轮转文件（原始字节）。
 # 2026-12-14：原来只带「当前 + 上一份最后 5MB」，等于最多 ~2 小时，半天的局必丢
 # （12-12 那包日志只剩 19:56~21:57，白天 9 局全被轮转挤掉）。
-# 日志文本压缩率实测约 20 倍（6.7MB → 0.33MB），所以 50MB 原始日志进 zip 只有 ~2.5MB，
-# 卡不住 12MB 的总上限；真正的限制是本地只留 20 份轮转（100MB）。
-LOG_MAX_BYTES = 50 * 1024 * 1024
-LOG_FILES_MAX = 10                    # 当前文件 + 最多 9 份轮转
-LOG_ZIP_SOFT_CAP = 8 * 1024 * 1024    # 日志在 zip 里最多占这么多，剩下的留给截图
+# 日志文本压缩率实测约 20 倍（6.7MB → 0.33MB），500MB 原始日志进 zip 约 25MB。
+# 2026-12-28：本地轮转备份数 20 → 100（my_log.py），这里同步放宽到 101 份 / 500MB / zip 48MB。
+LOG_MAX_BYTES = 500 * 1024 * 1024
+LOG_FILES_MAX = 101                   # 当前文件 + 最多 100 份轮转
+LOG_ZIP_SOFT_CAP = 48 * 1024 * 1024   # 日志在 zip 里最多占这么多，剩下的留给截图
 # 截图张数：队伍先装（张数少，是核对人格的唯一依据），商店后装
 TEAM_CAPTURES = 2
 SHOP_CAPTURES = 5
@@ -227,8 +228,8 @@ def upload_logs(note: str = "", timeout: int = 0) -> tuple[bool, str]:
         return False, "没有可上传的日志"
 
     if timeout <= 0:
-        # 按 6 KB/s 保守估，30 秒起步、最多 150 秒
-        timeout = min(150, max(30, len(payload) // 6144 + 15))
+        # 按 6 KB/s 保守估，30 秒起步、最多 600 秒（包放大到 64MB）
+        timeout = min(600, max(30, len(payload) // 6144 + 15))
     log.info(f"上传 {len(payload)/1024:.0f} KB，超时按 {timeout} 秒")
 
     name = datetime.now().strftime("%Y%m%d-%H%M%S")
