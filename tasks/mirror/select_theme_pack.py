@@ -10,35 +10,30 @@ from utils.path_manager import path_manager
 
 
 def _drag_select_pack(pack, *, timeout: float = 6.0, interval: float = 0.5) -> bool:
-    # 拖拽一次，连续三次截图均未识别到卡包及选包页标志且识别到后续页面，才返回 True。
+    # 拖拽一次，之后只看「卡包列表是不是真的切走了」：连续三次截图都读不到卡包缩略图就返回 True。
+    # 2026-12-30 R-005：上游 57e10e2b 的判据还要求同时看到后续页面标志（legend_assets / event_effect_button /
+    # select_encounter_reward_card_assets）。12-20、12-25 的日志里，第 1 层选完包后进的过渡页这三个标志
+    # 一个都匹配不上（legend 最高 0.40），于是被误判成「未能确认卡包选择成功」→ 回主界面 → 90 秒超时 →
+    # 重启游戏。重启后直接就从第 1 层寻路继续、到第 2 层才再选包，说明拖拽其实早就成功了（选中的卡包已生效）。
+    # 所以这里退回 e0d84d93 的判据：卡包列表稳定消失就算成功，不再要求看到后续页面标志。
     auto.mouse_drag_down(pack[0], pack[1])
     deadline = monotonic() + timeout
-    confirmed_frames = 0
+    left_frames = 0
     while monotonic() < deadline:
         screenshot = auto.take_screenshot(interval=interval)
         if monotonic() >= deadline:
             break
         if screenshot is None:
-            confirmed_frames = 0
+            left_frames = 0
         else:
             packs = auto.find_element(
                 "mirror/theme_pack/theme_pack_features.png", find_type="image_with_multiple_targets"
             )
-            selected = (
-                not packs
-                and not auto.find_element("mirror/theme_pack/feature_theme_pack_assets.png")
-                and (
-                    auto.find_element("mirror/road_in_mir/legend_assets.png")
-                    or auto.find_element("mirror/road_in_mir/event_effect_button.png", threshold=0.75)
-                    or auto.find_element("mirror/road_in_mir/select_encounter_reward_card_assets.png")
-                )
-            )
-            confirmed_frames = confirmed_frames + 1 if selected else 0
-            if confirmed_frames >= 3:
+            left_frames = left_frames + 1 if not packs else 0
+            if left_frames >= 3:
                 return True
         sleep(min(interval, max(0, deadline - monotonic())))
-    # 12-25 日志里开局选包大量判「未确认」，但看不出当时是什么界面，失败时留一张现场图。
-    # capture_stall 自己吞异常，不会影响主流程。
+    # 没确认拖拽生效时留一张现场图，方便定位下一次的卡住界面（capture_stall 自己吞异常）。
     capture_stall("theme_pack")
     log.info("未能确认卡包选择成功，重试")
     return False
