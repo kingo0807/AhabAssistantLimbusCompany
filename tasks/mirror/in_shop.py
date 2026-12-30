@@ -195,8 +195,12 @@ class Shop:
             self._shop_money = money
             log.info(f"[商店] {action} {last}->{money} (-{spent})")
         elif spent < 0:
-            # 余额反而变多（进层收益/刷新后重排），只把基准更新掉，不当作消费
-            self._shop_money = money
+            # 刚花过钱余额反而变大：先当 OCR 读高，**不把假余额抬成新基准**。
+            # 2026-12-25 19:38：关键词刷新后 646 被读成 9h9→949，若把基准改成 949，
+            # 下一笔普通刷新就记成 949->616 (-333)，实际只花了 90+30=120。
+            log.warning(
+                f"[商店] 余额读数异常 {action} {last}->{money}（反而变大，疑 OCR 误读；保持基准 {last}，本笔不记账）"
+            )
 
     def _read_shelf(self):
         """读货架：按 4 列 × 2 行固定网格读名字 + 档位，返回 [(slot, name, label, cx, cy, tier_sys)]。
@@ -536,8 +540,14 @@ class Shop:
                     continue
                 my_remaining_money = self._get_cost()
             if my_remaining_money >= 0:
-                # 让记账基准跟上（刷新、技能替换也会花钱，都在这之后发生）
-                self._shop_money = my_remaining_money
+                if self._shop_money >= 0 and my_remaining_money > self._shop_money:
+                    # 刚花过钱余额反而变大 → 疑 OCR 读高（2026-12-25 19:38 的 9h9→949）
+                    log.warning(
+                        f"[商店] 余额读数异常 {self._shop_money}->{my_remaining_money}（反而变大，疑 OCR 误读；保持基准 {self._shop_money}）"
+                    )
+                else:
+                    # 让记账基准跟上（刷新、技能替换也会花钱，都在这之后发生）
+                    self._shop_money = my_remaining_money
 
             if my_remaining_money < 0:
                 log.warning("无法读取剩余金钱，跳过本次刷新")
