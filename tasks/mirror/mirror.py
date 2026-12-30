@@ -39,6 +39,42 @@ from tasks.teams.team_formation import check_team, load_team_code_in_game, selec
 from utils.image_utils import ImageUtils
 
 
+# M8 队伍身份：队伍界面 12 格人格名（6 列 × 2 行）的 OCR 裁剪框，1280×720 基准坐标。
+# 列心 x、姓名带 y0/y1 来自 2026-12-30 的离线实测（12-20 破裂队、12-25 流血队 12/12 都有字，12 格约 4.2 秒）。
+_TEAM_NAME_COLS = (330, 460, 593, 725, 858, 990)
+_TEAM_NAME_ROWS = ((285, 332), (485, 532))
+
+
+def read_team_identity() -> list[str]:
+    """从当前的队伍界面 OCR 出 12 个人格名（读不出的格子写「未知」）。
+
+    只做日志用：任何异常都吞掉，最坏返回空列表（调用方就不打这一行）。
+    """
+    try:
+        if auto.take_screenshot() is None:
+            return []
+        width, height = auto.screenshot.size
+        scale_x = width / 1280
+        scale_y = height / 720
+        names: list[str] = []
+        for y0, y1 in _TEAM_NAME_ROWS:
+            for cx in _TEAM_NAME_COLS:
+                crop = (
+                    int((cx - 75) * scale_x),
+                    int(y0 * scale_y),
+                    int((cx + 75) * scale_x),
+                    int(y1 * scale_y),
+                )
+                texts = auto.get_text_from_screenshot(crop) or []
+                # 字段值里不能有空格（下游按空格/斜杠解析）；OCR 原文里的全角空格也去掉
+                name = "".join(str(t).strip() for t in texts).replace(" ", "").replace("　", "")
+                names.append(name or "未知")
+        return names
+    except Exception as e:
+        log.debug(f"队伍身份 OCR 失败（已忽略）: {e}")
+        return []
+
+
 # 输出时间统计
 def to_log_with_time(msg, elapsed_time):
     # 将总秒数转换为小时、分钟和秒
@@ -274,11 +310,12 @@ class Mirror:
         self.run_start_time = run_start_time
 
         # 每局开头记一行口径：模式 / 队伍 / 体系 / 备注 / 版本，事后看日志不用再猜
+        # 2026-12-30 M8：尾部追加 编队={team_number}（游戏里实际选中的编队号，配置现成、不用 OCR）
         _team_now = cfg.config.teams.get(f"{self.team_order}")
         log.info(
             f"[镜牢] 开始 模式={'困难' if self.hard_mode else '普通'} 队伍={self.team_order} "
             f"体系={self.system} 备注={getattr(_team_now, 'remark_name', '') or ''} "
-            f"版本={_read_aalc_version()}"
+            f"版本={_read_aalc_version()} 编队={self.team_number}"
         )
 
         if auto.click_element("home/drive_assets.png") or auto.find_element("home/window_assets.png"):
@@ -1243,6 +1280,12 @@ class Mirror:
         team_setting = cfg.config.teams.get(str(self.team_order))
         # 选完队伍后截一张队伍图，用于核对这一局用的是哪些人格；失败静默，不影响流程
         capture_team(self.team_order, getattr(team_setting, "remark_name", "") or "")
+        # M8 队伍身份：这一局实际用的是哪 12 个人格（配置里的 体系/备注 和实际编队可能对不上）
+        _team_names = read_team_identity()
+        if _team_names:
+            log.info(
+                f"[镜牢] 队伍身份 队伍={self.team_order} 编队={self.team_number} 人格={'/'.join(_team_names)}"
+            )
         # 加载编队码（如果启用）
         if team_setting and team_setting.use_team_code and team_setting.team_code:
             if not load_team_code_in_game(team_setting.team_code):
