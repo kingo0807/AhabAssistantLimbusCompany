@@ -37,6 +37,14 @@ shutil.copy("README.md", os.path.join("dist", "AALC", "README.md"))
 shutil.copy("LICENSE", os.path.join("dist", "AALC", "LICENSE"))
 shutil.copytree("assets", os.path.join("dist", "AALC", "assets"), dirs_exist_ok=True)
 
+# 队伍自定义主题包权重预设（2026-12-30 卡包会话的 LMM 版）：
+# 程序启动时读的是安装根的 theme_pack_weight/（module/__init__.py: THEME_PACK_WEIGHT_PATH）
+shutil.copytree(
+    os.path.join("assets", "config", "theme_pack_weight"),
+    os.path.join("dist", "AALC", "theme_pack_weight"),
+    dirs_exist_ok=True,
+)
+
 # 生成翻译文件
 os.makedirs(os.path.join("dist", "AALC", "i18n"), exist_ok=True)
 for ts_file in os.listdir("./i18n"):
